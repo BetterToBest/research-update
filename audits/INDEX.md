@@ -250,12 +250,12 @@ The last part of the release step (S93 part 5, checklist item F10).
 
 Sections (line): What landed 5 · 1. The Hub's generated blocks 15 · 2. The history page (US policy eras) 28 · 3. The corrections log 70 · 4. The root indexes 74 · 5. The findings page's history note 83 · Checks run 93 · The history study's report 97 · Left for later steps 101
 
-## 2026-11-27-results-repo-disabled.md (71 lines)
+## 2026-11-27-results-repo-disabled.md (74 lines)
 The results repository disabled by GitHub (Nov 26-27, 2026): cause, what survives, and the plan
 
 On or before Nov 26, GitHub disabled `BetterToBest/compassionism-sim-results` for a terms-of-service matter and gave no reason.
 
-Sections (line): What happened 3 · The likely cause (an inference; GitHub has not s 6 · What survives (other repositories) 11 · What is inside the disabled repository 17 · Standing rules from today 24 · Steps (ledger H) 30 · Draft ticket text for Duke (S105) 40 · Duke's answers and the next moves (Nov 27, later 49 · Recovery result and a compute candidate (Nov 27, 68
+Sections (line): What happened 3 · The likely cause (an inference; GitHub has not s 6 · What survives (other repositories) 11 · What is inside the disabled repository 17 · Standing rules from today 24 · Steps (ledger H) 30 · Draft ticket text for Duke (S105) 40 · Duke's answers and the next moves (Nov 27, later 49 · Recovery result and a compute candidate (Nov 27, 68 · Correction (Nov 28) 72
 
 ## 2026-11-28-gitlab-mirrors.md (43 lines)
 GitLab mirrors of the BetterToBest repositories (S109, D41)
@@ -270,6 +270,13 @@ S106 part 1: the recovered Zenodo draft, checked against what the published page
 Zenodo draft 24615619 (Duke's account, unpublished) holds 58 files: 56 archives, `SHA256SUMS` and `SHA256SUMS-20261128T043653Z.txt`.
 
 Sections (line): What was checked 3 · Job scripts: recovered, after all 9 · Recovered (55 folders) 12 · Not recovered 16 · Sessions to reopen for the missing folders (ledg 22 · Next 25
+
+## 2026-11-28-s111-recovery.md (39 lines)
+S111: recovering the missing results folders from old sessions (opened Nov 28, 2026)
+
+The published record (DOI 10.5281/zenodo.24615619) holds 55 folders and the job scripts.
+
+Sections (line): What is missing, and why it is worth a few minut 3 · What I can and cannot do from a session 9 · Sessions asked first (wave 1, sent Nov 28) 16 · Wave 2 (not sent: Duke's call, because each wake 24 · Results 37
 
 ## 2026-11-engine-round-2.md (41 lines)
 Engine round 2: six improvements after S39 and S55 (Nov 9, 2026)
@@ -359,6 +366,7 @@ Sections (line): Items 7 · What changes now 30
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
 - `s103/` (folder, 12 files)
+- `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
 - `s87-reading/` (folder, 4 files)
