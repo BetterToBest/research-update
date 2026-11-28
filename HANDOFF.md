@@ -1,15 +1,16 @@
-# Handoff (Nov 28, 2026): S109 done (GitLab copies of every repository)
+# Handoff (Nov 28, 2026): S102 done (WIR Bank figures; claims ledger rebuilt)
 
 ## Step status
-**S109 done.** Eight public repositories are pull mirrors in GitLab group BetterToBest-group (ID 148851118), each `main` equal to GitHub's at 07:5x UTC Nov 28; GitLab shows them private because the group is private. `research-provenance` (private on GitHub, one commit, five zip files) was copied once through GitLab's commits API: a snapshot, it does not follow GitHub. compassionism-sim-results is not mirrored (disabled). Record: `audits/2026-11-28-gitlab-mirrors.md`. Optional second static host for the Hub waits on the Hub having its own domain.
-**S110 done** last session; **S108 on hold** (Duke, Nov 28): wait for GitHub's answer on the disabled repository.
+**S102 done.** The WIR Bank figures (62,000 businesses, $4.5 billion) are in none of WIR's annual reports 2022-2024 (they give no count of firms or turnover): marked unsourced with a dated note, corrections entry, PDF rebuilt. The sentence is in `cco-ptf-integrated-framework.html`, not the economic modeling paper. The claims ledger is rebuilt: 23,118 rows (was 11,173), new review rules marked S102 in `tools/claims_review.py`.
+**S110 done**, **S109 done**; **S108 on hold** (wait for GitHub's answer on the disabled repository).
 
 ## What shipped
-- research-update: GitLab mirror record (`audits/2026-11-28-gitlab-mirrors.md`), [PR 233](https://github.com/BetterToBest/research-update/pull/233): **open**, its `links` check was queued; merge it when green (first action next session, with PRs 192 and 193).
-- Last session's two compassionism-simulation PRs were not touched this session: [PR 192](https://github.com/BetterToBest/compassionism-simulation/pull/192) (manifest's OSF entry) and [PR 193](https://github.com/BetterToBest/compassionism-simulation/pull/193) (dated notes where pages link the disabled repository). Both were open with `checks` running.
+- research-hub [PR 43](https://github.com/BetterToBest/research-hub/pull/43) (WIR note, merged `4ec016e`) and [PR 44](https://github.com/BetterToBest/research-hub/pull/44) (claims ledger, merged `278eb6e`).
+- compassionism-simulation [PR 192](https://github.com/BetterToBest/compassionism-simulation/pull/192) merged `b7db305`; research-update [PR 233](https://github.com/BetterToBest/research-update/pull/233) merged `16a9c55`.
+- compassionism-simulation [PR 193](https://github.com/BetterToBest/compassionism-simulation/pull/193): **open**. Its `checks` failed because the generated `ECONOMIST-REVIEW.md` dropped the hand-added results-repository note; fixed by moving the note into `dev/tools/review_rows.py` (commit `5cd587f`, `--check` passes locally). CI had not run on the fix when the session ended: merge it when green (first action next session).
 
 ## In flight
-Nothing computing. Merge compassionism-simulation PRs 192 and 193 when `checks` pass (first action next session; attach that repository with add_repo).
+Nothing computing.
 
 ## Decisions waiting
 - D40 (where big studies run). S107 waits.
@@ -17,7 +18,7 @@ Nothing computing. Merge compassionism-simulation PRs 192 and 193 when `checks` 
 - Duke: revoke the GitLab token (gitlab.com personal access tokens page); it is saved on this environment.
 
 ## Next step
-**S102** (sonnet, medium): Hub claims ledger rebuilt and the WIR Bank figures sourced (the WIR part first). S107 waits on D40; S108 on hold.
+Merge PR 193 when green, then **S107** only once D40 is answered; otherwise the next startable step in PLAN.md's Order table (S108 on hold).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -93,3 +94,4 @@ Nothing computing. Merge compassionism-simulation PRs 192 and 193 when `checks` 
 - A branch pushed under another name than the local one trips the stop hook ("unpushed commits"): name the local branch as the remote one.
 - A merged PR can leave a later commit on its branch behind: check `git log origin/main` before assuming a pushed commit landed; branch from main for the missing change.
 - GitLab: `request_credential` saves a token for API calls only; git push over HTTPS to gitlab.com does not get it (Basic auth fails). Create mirrors with `POST /api/v4/projects` (`import_url`, `mirror=true`, `visibility=public`); a project in a private group comes out private. A private GitHub repository needs a GitHub token to pull-mirror: copy it through the commits API (base64 `actions`).
+- Regenerating `ECONOMIST-REVIEW.md` (`review_rows.py`, even with `--help`) drops any hand-added text: edit the generator. The claims ledger can be rebuilt with `python3 tools/class_claims.py --triage ../research-update/audits/refine/triage.csv` (11 seconds); a hand edit of `data/claims.csv` is overwritten, so add a rule in `tools/claims_review.py`. WIR's old press-release URLs 404; `gb.wir.ch/de/<year>/...` pages work.
