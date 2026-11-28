@@ -1,24 +1,23 @@
-# Handoff (Nov 28, 2026): S102 done (WIR Bank figures; claims ledger rebuilt)
+# Handoff (Nov 28, 2026): the results repository is gone; recovery done; the project moves on without it
 
-## Step status
-**S102 done.** The WIR Bank figures (62,000 businesses, $4.5 billion) are in none of WIR's annual reports 2022-2024 (they give no count of firms or turnover): marked unsourced with a dated note, corrections entry, PDF rebuilt. The sentence is in `cco-ptf-integrated-framework.html`, not the economic modeling paper. The claims ledger is rebuilt: 23,118 rows (was 11,173), new review rules marked S102 in `tools/claims_review.py`.
-**S110 done**, **S109 done**; **S108 on hold** (wait for GitHub's answer on the disabled repository).
+## Where things stand
+- **GitHub disabled compassionism-sim-results** on Nov 26 (terms of service; most likely the study batches run on Actions runners). Duke's ticket is open. **Do not wait for it**: GitHub's answers to such tickets often take weeks. Nothing below depends on it. If it comes back, take one read-only copy and deposit it (S105); never run anything there again.
+- **No study computing on GitHub Actions in any repository** (CLAUDE.md, Landing work). Every remaining workflow is checks, builds, releases or deploys.
+- **Recovered:** two old S93 sessions still had sparse clones. **58 folders** (56 tarballs, about 2.6 GiB compressed, each with a SHA-256) are in Duke's **unpublished Zenodo draft 24615619**. The job scripts (`runner/`) were not recovered.
+- **Set up in the Claude Code environment (Duke, Nov 28):** Zenodo, OSF and Kaggle credentials. Do not ask Duke to paste tokens; read them from the environment (`env | grep -i -E 'zenodo|osf|kaggle'` to find the names, never print the values).
+- **Decisions:** D39 answered (Zenodo for the record, account `AuthorDukeJohnson`; OSF copy). D41 answered (GitLab group `BetterToBest-group`, ID 148851118). D40 open: Kaggle is the leading free candidate now that Duke has an account (`bettertobestresearch`); Oracle Cloud Always Free and RunPod ($4.03 left) are the others.
+- Full record, rules, prompts and candidates: `audits/2026-11-27-results-repo-disabled.md`.
 
-## What shipped
-- research-hub [PR 43](https://github.com/BetterToBest/research-hub/pull/43) (WIR note, merged `4ec016e`) and [PR 44](https://github.com/BetterToBest/research-hub/pull/44) (claims ledger, merged `278eb6e`).
-- compassionism-simulation [PR 192](https://github.com/BetterToBest/compassionism-simulation/pull/192) merged `b7db305`; research-update [PR 233](https://github.com/BetterToBest/research-update/pull/233) merged `16a9c55`.
-- compassionism-simulation [PR 193](https://github.com/BetterToBest/compassionism-simulation/pull/193): **open**. Its `checks` failed because the generated `ECONOMIST-REVIEW.md` dropped the hand-added results-repository note; fixed by moving the note into `dev/tools/review_rows.py` (commit `5cd587f`, `--check` passes locally). CI had not run on the fix when the session ended: merge it when green (first action next session).
-
-## In flight
-Nothing computing.
-
-## Decisions waiting
-- D40 (where big studies run). S107 waits.
-- I22: reopen old sessions for the 13 missing release folders: optional; wait for GitHub first.
-- Duke: revoke the GitLab token (gitlab.com personal access tokens page); it is saved on this environment.
-
-## Next step
-Merge PR 193 when green, then **S107** only once D40 is answered; otherwise the next startable step in PLAN.md's Order table (S108 on hold).
+## Next steps, in order (Duke's weekly usage resets Thursday; spend it on these)
+1. **S106 part 1** (sonnet, high): inventory Zenodo draft 24615619 against every results folder the published reports, tables and preregistrations name (grep compassionism-simulation `dev/reports/`, `dev/runs/`, `data/`, and this repository's `prereg/` for `<study>-<7-char commit>` folder names). Download and check each tarball's own `SHA256SUMS`. Write `audits/2026-11-results-inventory.md`: recovered, missing (with the study and the session that made it), and which of S103 part 2's folders are missing. Give Duke the list of old sessions to reopen with the recovery prompt (the record's "Duke's answers" section; add to draft 24615619, never a new one). **Do not publish yet.**
+2. **Duke:** reopen the sessions the inventory names (round-2 folders `r2-*-104691f` from S64, the supply study, the screen and others) and run the recovery prompt in each. Every folder found saves a rerun.
+3. **S108** (opus, high, free): rebuild the job scripts S103 part 2 needs, checked on seeds 1-5 against the published tables. Folders recovered in step 2 that S103 needs skip their reruns.
+4. **S107** (opus, high): the runner, first on Kaggle (free CPU notebooks, 4 cores, 16 GB, batch runs up to 12 hours, 20 GB of saved output). Read Kaggle's terms for this use first. One shard as a test: its guard test must match exactly. Then propose D40 = Kaggle in the ledger with the measured time per shard. Anything paid gets a cost decision first.
+5. **S103 part 2** on S107's runner, for whatever the recovery did not supply.
+6. **S106 part 2:** README, manifest (`data/results-manifest.json` in compassionism-simulation), metadata (creator Duke Johnson, CC BY 4.0, links to the repositories); publish draft 24615619 for a DOI; copy to OSF. Publishing is permanent, so only after part 1 and the recoveries.
+7. **S110:** dated notes where published pages link the disabled repository; DOIs replace the links.
+8. Cheap, any time, no results needed: **S109** (sonnet, low: GitLab mirrors), **S102** (sonnet, medium: Hub claims ledger, WIR Bank figures), **S42/S43** (Hub manifest files, publications page).
+9. **S105** (Duke): if GitHub answers, ask for read-only access or an export only (ticket text in the record).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
