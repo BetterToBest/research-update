@@ -285,6 +285,13 @@ Written so that a later session can carry on if GitHub does not reinstate `Bette
 
 Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
 
+## 2026-11-29-s107-runner.md (44 lines)
+S107: a study runner for any Linux machine; Kaggle's terms; RunPod (Nov 29, 2026)
+
+Duke asked to use Kaggle for this step in place of RunPod.
+
+Sections (line): Summary 3 · 1. Kaggle's terms (read Nov 29 from kaggle.com,  8 · The question for Kaggle support (Duke sends it;  14 · 2. The runner (`runner/vm/run-shards.sh`, compas 19 · 3. The test: one whole published shard, rerun an 28 · 4. Where big studies run (the open compute decis 34
+
 ## 2026-11-29-s108-job-scripts.md (121 lines)
 S108: the recovered job scripts, checked against the published results (Nov 29, 2026)
 
