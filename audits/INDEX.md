@@ -285,6 +285,13 @@ Written so that a later session can carry on if GitHub does not reinstate `Bette
 
 Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
 
+## 2026-11-29-s103-part2-plan.md (37 lines)
+Audit plan, part 2: the record studies whose jobs were recovered
+
+Part 1 (`audits/2026-11-26-s103-audit.md`, plan `audits/2026-11-26-s103-plan.md`) covered the six studies whose jobs were in compassionism-simulation.
+
+Sections (line): The defects (as in part 1) 7 · Tools 12 · Method, folder by folder (order of PLAN.md) 15 · Order and scope 26 · What follows (as part 1) 35
+
 ## 2026-11-29-s107-runner.md (48 lines)
 S107: a study runner for any Linux machine; Kaggle's terms; RunPod (Nov 29, 2026)
 
