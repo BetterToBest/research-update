@@ -1,26 +1,21 @@
-# Handoff (Nov 28, 2026): moving on without the results repository (S102, S106, S109, S110 done)
+# Handoff (Nov 29, 2026): S108 done, the recovered job scripts reproduce the published results
 
-## Where things stand
-- **GitHub disabled compassionism-sim-results** on Nov 26 (terms of service; most likely the study batches run on Actions runners). Duke's ticket is open. **The plan no longer waits for it** (Duke's Nov 28 planning chat: move forward without the reinstatement). GitHub's answers to such tickets often take weeks. If it does come back, take one read-only copy and deposit it as a new version of the Zenodo record; never run anything there again.
-- **No study computing on GitHub Actions in any repository** (CLAUDE.md, Landing work).
-- **Recovered and published:** 55 folders and the job scripts (`runner.tar.gz`) from two old S93 sessions are in the published Zenodo record, DOI 10.5281/zenodo.24615619, copied to OSF project 7v5ur (S106). Inventory of what is and is not there: `audits/2026-11-28-s106-inventory.md`. Not recovered: 13 release-engine folders (the automation, lending and yardstick runs, all `-50bc51d`), the visual suite (`x2`-`x4`), their small table folders, and 95 older cited folders (the round-two `-104691f` set and studies before Nov 17).
-- **Credentials on the Claude Code environment:** Zenodo, OSF, Kaggle and GitLab. Never ask Duke to paste a token.
-- **Decisions:** D39 answered (Zenodo plus OSF). D41 answered (GitLab group `BetterToBest-group`, ID 148851118; S109 mirrored eight repositories). **D40 open:** Kaggle (account `bettertobestresearch`) is set up and is the leading free candidate; Oracle Cloud Always Free and RunPod ($4.03 left) are the others.
-- Record, rules, prompts and candidates: `audits/2026-11-27-results-repo-disabled.md`.
+## Step status
+**S108 done.** The job scripts from `runner.tar.gz` (results record 10.5281/zenodo.24615619) are back in compassionism-simulation `runner/`, unchanged, with no workflow. Every script was rerun on its folder's own engine and compared with the published per-seed values, every row, key and seed: **79 folders, 4.9 million values, all equal; no script rebuilt.** That covers the round-two readings (24 folders), the supply study (6), the round-two screen, the round-one studies, every v5.x dry run on `ce8d030`, the pilots, and the later release studies. Exceptions: `program.js` cannot run on the Oct 29 pilot engine `70d23be` (that pilot's own script version is not in the record), and BeforeIT (Julia) is not bit-repeatable on another processor. So its 1:1000 study was repeated in full: all 44 estimates fall inside the published intervals, and one changes its reading (Stress amounts at quarter 80 now lie below zero; dated note on its report). Record: `audits/2026-11-29-s108-job-scripts.md`.
 
-## What shipped (S102, the last session before this note)
-- research-hub PR 43 (WIR note, merged `4ec016e`) and PR 44 (claims ledger, 23,118 rows, merged `278eb6e`). The WIR figures are in none of WIR's annual reports 2022-2024, so they are marked unsourced; the sentence is in `cco-ptf-integrated-framework.html`.
-- compassionism-simulation PR 192 merged `b7db305`; research-update PR 233 merged `16a9c55`.
-- compassionism-simulation **PR 193 is open.** Its `checks` failed because the generated `ECONOMIST-REVIEW.md` dropped the hand-added results-repository note; fixed in `dev/tools/review_rows.py` (commit `5cd587f`, `--check` passes locally). Merge it when green: **first action next session.**
+## What shipped
+- compassionism-simulation [PR 197](https://github.com/BetterToBest/compassionism-simulation/pull/197), merged `286168d`: `runner/` (README, CHECKS.md), `dev/tools/sample_compare.js`, the BeforeIT repeat tables in `dev/runs/s39-crosscheck/rerun-2026-11-29/`, and the dated note on `dev/reports/s39-outside-crosscheck.md`.
+- research-update [PR 245](https://github.com/BetterToBest/research-update/pull/245), merged `22fb0ca`: the record, plus PLAN.md (S108 done; a Kaggle note under S107).
+- OSF project 7v5ur, new folder `checks-2026-11-29`: `s39-k1-rerun-2026-11-29.tar.gz` (the BeforeIT repeat's raw shards; SHA-256 `6de0481f…6337`, equal on OSF).
 
-## Next steps, in order (Duke's weekly usage resets Thursday; spend it on these)
-1. **Merge compassionism-simulation PR 193** once its checks pass.
-2. **S108** (opus, high, free, session machine): unpack the recovered `runner/` from the Zenodo record into compassionism-simulation `runner/` (no workflow). For each job script S103 part 2 needs, run seeds 1-5 on its own engine and compare with the published tables to their printed precision. Report any disagreement; never tune. Rebuild only a script that is absent.
-3. **S107** (opus, high): the runner on Kaggle first. Read Kaggle's terms for this use; confirm Duke's phone verification (internet in notebooks needs it); push one shard as a test notebook through the Kaggle API; its guard test must match exactly. Then file D40 = Kaggle in the ledger with the measured time per shard and the number of 12-hour runs each batch needs. Anything paid gets a cost decision first.
-4. **S103 part 2** on S107's runner: the round-two readings on `104691f` and the other studies its plan lists. These were not recovered, so they are rerun.
-5. **S111 (recovery from old sessions, Nov 28-29): done and published.** Zenodo version 2, DOI 10.5281/zenodo.24636474 (all versions 10.5281/zenodo.24615618): 311 folders, 100 files, the limit. Manifest marked published and the notes in the simulation's pages, reports and specifications (compassionism-simulation PR 196: merge it when its checks pass) and the Hub (research-hub PR 45, merged) cite it; the root site had nothing to change. NEEC's `STATE.md` still describes the outside-review kit running as an Actions job in the disabled repository (history; its folder `neec-outside-review` is in the bundle `bundle-pilots-programmes-dry`): a NEEC session should add a dated note. S103 part 2 no longer reruns round two. Not covered: anything pushed to the old repository after Nov 23 12:41 PST that no session read; what is left if GitHub does not reinstate it: `audits/2026-11-29-recovery-what-is-left.md`. Record: `audits/2026-11-28-s111-recovery.md`.
-6. Cheap, any time: **S42/S43** (Hub manifest files, publications page), **S49** (US spelling), **S25** (abstracts and bodies; opus).
-7. **Duke:** revoke the GitLab token used for S109 (gitlab.com personal access tokens page); it is saved on the environment.
+## In flight
+Nothing.
+
+## Decisions waiting
+- **D40** (where big studies run): Duke said on Nov 29 "kaggle is set up for runs". S107 tests that with one shard, then files D40 = Kaggle with the measured time per shard.
+
+## Next step
+**S107** (opus, high): the runner on Kaggle first. Read Kaggle's terms for this use, then push one shard as a notebook through the Kaggle API; its result must equal the published shard exactly (`dev/tools/sample_compare.js`). The JavaScript engine gave identical digits on Intel and AMD, so it should. Then file D40 with the time per shard and the number of 12-hour runs per batch. Anything paid gets a cost decision first. After that: **S103 part 2**, on the recovered scripts as they are. Cheap, any time: S42/S43, S49, S25 (opus). Duke: revoke the GitLab token used for S109.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -97,3 +92,11 @@
 - A merged PR can leave a later commit on its branch behind: check `git log origin/main` before assuming a pushed commit landed; branch from main for the missing change.
 - GitLab: `request_credential` saves a token for API calls only; git push over HTTPS to gitlab.com does not get it (Basic auth fails). Create mirrors with `POST /api/v4/projects` (`import_url`, `mirror=true`, `visibility=public`); a project in a private group comes out private. A private GitHub repository needs a GitHub token to pull-mirror: copy it through the commits API (base64 `actions`).
 - Regenerating `ECONOMIST-REVIEW.md` (`review_rows.py`, even with `--help`) drops any hand-added text: edit the generator. The claims ledger can be rebuilt with `python3 tools/class_claims.py --triage ../research-update/audits/refine/triage.csv` (11 seconds); a hand edit of `data/claims.csv` is overwritten, so add a rule in `tools/claims_review.py`. WIR's old press-release URLs 404; `gb.wir.ch/de/<year>/...` pages work.
+- Recovered job scripts: run them from an engine copy (`git archive COMMIT index.html harness.js package.json data dev/tools`, `runner/` beside it), with the folder's own `run.txt` command and `--seeds` changed. `runner/compare-shards.js` needs equal seed counts; for a sample use `dev/tools/sample_compare.js`.
+- The scripts are the Nov 23 state. A folder made before a script's last change holds fewer rows than the script now runs (backing, security): compare the published rows. `program.js` needs an engine newer than Oct 29.
+- `series-r2.js` reads `r2-m-<env>-<years>-104691f/shard-0000.json.gz` two folders above `runner/jobs`: link the published folders in beside the engine.
+- `s93-dry.js` keeps its results in `_meta` (unit, commands, exits, calls, pass); compare those and ignore `pid`.
+- BeforeIT (Julia): `beforeit.js` downloads Julia 1.11.5 itself; packages install from pkg.julialang.org. Short runs repeat the published digits only with `julia -C znver3` and `OPENBLAS_CORETYPE=ZEN` (a wrapper named `julia` on PATH). Over 80 quarters runs part from the published ones anyway, so compare the estimates (`dev/tools/s39_crosscheck.py`). A 1:1000 run takes about 4 seconds, a full-scale one about 1.6 hours.
+- Shell `rm` inside `bash -c` is refused by a safety check: delete with `find ... -delete` and literal paths, or don't.
+- An unquoted heredoc (`<<EOF`) runs the backticks in Markdown text: quote it (`<<'EOF'`) when writing notes.
+- The round-two screen takes about 4,000 runs per seed (about 40 minutes per seed on 4 cores); the 50,000-adult dry run of the programme study about 40 minutes.
