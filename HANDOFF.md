@@ -1,20 +1,20 @@
-# Handoff (Nov 29, 2026): S107 runner done; Kaggle on hold; D40 open
+# Handoff (Nov 29, 2026): S107 done (the runner); D40 open (Kaggle asked; RunPod test not yet run)
 
 ## Step status
-**S107, runner part done.** Duke asked for Kaggle in place of RunPod. Kaggle's Acceptable Use Policy (June 22, 2025) names "server farming" and "activity unrelated to ML data science" as abuse of its resources, and a study batch fits those closely. Duke chose to ask Kaggle in writing first, so no notebook was pushed. The runner was built for any Linux machine instead: `runner/vm/run-shards.sh` (pinned Node 22.22.0 checked by hash, a clean engine checkout, a hard time limit, the shard checks, `run.txt`, `SHA256SUMS`). Test: the published folder `r2-m-ref-20-50bc51d` (one shard, seeds 1-500) was rerun on the session machine and **equals the published shard exactly, 2,979,000 values, in 680 s** (GitHub's machine took 1,032 s). Batch size: the round-two set is about 420-630 core-hours, 9 to 14 twelve-hour runs on 4 cores. Duke then said RunPod's remaining credit ($4.03) can be used, but the session's RunPod tools cannot start pods. Record: `audits/2026-11-29-s107-runner.md` (Kaggle's clauses, the question for Kaggle support, the runner, the test, compute options and costs).
+**S107 done, apart from the RunPod test.** Duke asked for Kaggle in place of RunPod. Kaggle's Acceptable Use Policy names "server farming" and "activity unrelated to ML data science" as abuse of its resources, so Duke asked Kaggle in writing (sent Nov 29), and no notebook ran there. The runner `runner/vm/run-shards.sh` works on any Linux machine. It reran the published folder `r2-m-ref-20-50bc51d` (seeds 1-500, one shard) on the session machine, **exactly equal, 2,979,000 values, in 680 s**. The round-two set is 9 to 14 twelve-hour runs on 4 cores. RunPod test: Duke wants the session to start the pod itself. The RunPod tools cannot create pods, so a RunPod API key is saved for `api.runpod.io` (GraphQL) on the Default environment. The session's first call with it was refused by the auto-mode permission check, so no pod ran and nothing was charged. Record: `audits/2026-11-29-s107-runner.md` (section 5 for the RunPod part).
 
 ## What shipped
-- compassionism-simulation [PR 198](https://github.com/BetterToBest/compassionism-simulation/pull/198): `runner/vm/run-shards.sh`, `runner/vm/README.md` (with the RunPod console steps), and a line in `runner/README.md`.
-- research-update (branch `claude/nice-davinci-30ra9o`): the record, PLAN.md (S107 Order row and section), `audits/INDEX.md`, this handoff.
+- compassionism-simulation [PR 198](https://github.com/BetterToBest/compassionism-simulation/pull/198), merged `1e33486`: `runner/vm/run-shards.sh`, `runner/vm/README.md`, a line in `runner/README.md`.
+- research-update [PR 247](https://github.com/BetterToBest/research-update/pull/247), merged `fa1258e`: the record, PLAN.md, the audits index. This handoff and the record's section 5: the end-of-session PR.
 
 ## In flight
-Nothing.
+Nothing. (Kaggle support's answer goes to Duke's email.)
 
 ## Decisions waiting
-- **D40** (where big studies run), default proceeds: (a) Duke sends the Kaggle question (text in the record, section 1); (b) Duke says whether to run the RunPod test shard on the remaining credit (Duke deploys a 4-vCPU CPU pod with HTTP port 8000; about $0.05; the session fetches the folder through `POD_ID-8000.proxy.runpod.net`). Meanwhile, studies of up to a few hours run on the session machine with `runner/vm/run-shards.sh`; nothing paid and nothing on Kaggle until answered. A full batch on RunPod (about $13-25 at public CPU rates) exceeds the credit and needs its own cost decision.
+- **D40** (where big studies run). Default: studies of a few hours run on the session machine with `runner/vm/run-shards.sh`, and nothing runs on Kaggle until Kaggle answers in writing. RunPod test shard (about $0.05, authorized by Duke): it needs RunPod API calls from the session to be allowed. Duke either adds a permission rule for them (for example `Bash(curl * https://api.runpod.io/graphql*)`) or runs a session that asks before each call. A full RunPod batch (about $13-25) exceeds the $4.03 credit and needs its own cost decision.
 
 ## Next step
-**S103 part 2** (opus, high), on the recovered scripts as they are, through `runner/vm/run-shards.sh` on the session machine, folder by folder in the plan's order (run the long ones in the background, one per session). If Kaggle allows the use: one Kaggle notebook test (its result must equal a published shard exactly), then batches there. Cheap, any time: S42/S43, S49, S25 (opus). Duke: revoke the GitLab token used for S109.
+**S103 part 2** (opus, high): the record studies' audit on the recovered scripts, run through `runner/vm/run-shards.sh` on the session machine, folder by folder in the plan's order (long ones in the background, one per session). If the RunPod calls are allowed by then: the test shard first (create a 4-vCPU CPU pod by GraphQL `deployCpuPod`, its start command clones the engine and runs the runner, then serves the folder on port 8000; fetch, compare, delete the pod). Cheap, any time: S42/S43, S49, S25. Duke: revoke the GitLab token used for S109.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -100,6 +100,6 @@ Nothing.
 - An unquoted heredoc (`<<EOF`) runs the backticks in Markdown text: quote it (`<<'EOF'`) when writing notes.
 - The round-two screen takes about 4,000 runs per seed (about 40 minutes per seed on 4 cores); the 50,000-adult dry run of the programme study about 40 minutes.
 - Kaggle's pages (terms, AUP, docs) build their text in the browser: the fetch tool gets only titles. Render them with Playwright (`page.goto(url, {waitUntil: 'networkidle'})`, then `document.body.innerText`).
-- The RunPod tools in this session cover tags, queued pods, the catalogue and the balance only: no pod create, stop or list. `rest.runpod.io` is unreachable; `*.proxy.runpod.net` is reachable, so a pod Duke starts can serve its folder over HTTP port 8000.
+- The RunPod tools in this session cover tags, queued pods, the catalogue and the balance only: no pod create, stop or list. `rest.runpod.io` fails through the proxy (502); `api.runpod.io/graphql` answers, with the saved key. `*.proxy.runpod.net` is reachable, so a pod can serve its folder over HTTP port 8000. Auto mode refused a RunPod GraphQL call ("Undermining Oversight") even for a read-only query: do not work around it.
 - `r2.js` ignores `--gzip` (the old workflow compressed the shards afterwards); `run-shards.sh` compresses them itself, so leave `--gzip` out of `--cmd`.
 - `run-shards.sh` needs a full checkout of the engine commit: a `git archive` subset shows the missing tracked files as changes, and the engine's manifest records `dirty: true`.
