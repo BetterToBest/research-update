@@ -278,6 +278,13 @@ The published record (DOI 10.5281/zenodo.24615619) holds 55 folders and the job 
 
 Sections (line): What is missing, and why it is worth a few minut 3 · What I can and cannot do from a session 9 · Sessions asked first (wave 1, sent Nov 28) 16 · Wave 2 (not sent: Duke's call, because each wake 24 · Results 37
 
+## 2026-11-29-recovery-what-is-left.md (43 lines)
+Recovery of the disabled results repository: what is done, what is left (Nov 29, 2026)
+
+Written so that a later session can carry on if GitHub does not reinstate `BetterToBest/compassionism-sim-results`.
+
+Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
+
 ## 2026-11-engine-round-2.md (41 lines)
 Engine round 2: six improvements after S39 and S55 (Nov 9, 2026)
 
