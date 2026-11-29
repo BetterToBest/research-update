@@ -271,7 +271,7 @@ Zenodo draft 24615619 (Duke's account, unpublished) holds 58 files: 56 archives,
 
 Sections (line): What was checked 3 · Job scripts: recovered, after all 9 · Recovered (55 folders) 12 · Not recovered 16 · Sessions to reopen for the missing folders (ledg 22 · Next 25
 
-## 2026-11-28-s111-recovery.md (39 lines)
+## 2026-11-28-s111-recovery.md (59 lines)
 S111: recovering the missing results folders from old sessions (opened Nov 28, 2026)
 
 The published record (DOI 10.5281/zenodo.24615619) holds 55 folders and the job scripts.
