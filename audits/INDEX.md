@@ -285,6 +285,13 @@ Written so that a later session can carry on if GitHub does not reinstate `Bette
 
 Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
 
+## 2026-11-29-s108-job-scripts.md (121 lines)
+S108: the recovered job scripts, checked against the published results (Nov 29, 2026)
+
+The study job scripts were recovered in `runner.tar.gz` (results record, DOI 10.5281/zenodo.24615619; SHA-256 `a20c12d6…b799`, equal to the manifest).
+
+Sections (line): Summary 3 · Method 6 · 1. The scripts S103 part 2 needs: all equal 13 · 2. The other scripts (round-1, v5.x pilots and f 49 · 3. Rows a script runs that its folder lacks 107 · 4. The outside engine (BeforeIT.jl) and its inpu 110 · 5. What this means for later steps 117
+
 ## 2026-11-engine-round-2.md (41 lines)
 Engine round 2: six improvements after S39 and S55 (Nov 9, 2026)
 
