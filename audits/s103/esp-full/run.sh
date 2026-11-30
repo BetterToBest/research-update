@@ -14,7 +14,7 @@
 # (Reference, 20 years, all 500 seeds) rerun here must equal the published folder exactly, or nothing else runs.
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd); S103=$(cd "$HERE/.." && pwd); SELF=$HERE/run.sh
-W=${W:-$HOME/esp-check}
+W=${W:-${HOME:-/root}/esp-check}
 ENGINE=104691f3993ac6f37d6ff1b8ccd4690120cfe949     # the study's engine (every published round-2 folder)
 RUNNER=0d10e44a7efaac4b4eb5982ace3ee34b53fc0ec5     # compassionism-simulation main with the rebuilt job scripts (runner/jobs/r2.js)
 REPO=https://github.com/BetterToBest/compassionism-simulation
@@ -23,7 +23,9 @@ declare -A NODE_SHA=([x64]=9aa8e9d2298ab68c600bd6fb86a6c13bce11a4eca1ba9b39d79fa
 SEEDS=${SEEDS:-1-500}; CHUNK=${CHUNK:-25}
 PARITY=m-ref-20
 FOLDERS=${ONLY:-"s-ref-20 s-adv-20 s-str-20 f-ref-20 f-adv-20 f-str-20 s-ref-40 s-adv-40 s-str-40 f-ref-40 f-adv-40 f-str-40"}
-say(){ echo "[$(date -u +%FT%TZ)] $*" | tee -a "$W/progress.log"; }
+# Progress also goes to the machine's serial console when writable (root), so Oracle's "Console history" page shows it in a browser.
+toconsole(){ if [[ -w /dev/console ]]; then cat > /dev/console 2>/dev/null || true; else cat > /dev/null; fi; }
+say(){ echo "[$(date -u +%FT%TZ)] ESP-CHECK $*" | tee -a "$W/progress.log" | toconsole; }
 
 setup(){
   mkdir -p "$W"/{pub,out,state,logs}
@@ -73,10 +75,10 @@ pieces(){ local lo=${SEEDS%-*} hi=${SEEDS#*-} a; for ((a = lo; a <= hi; a += CHU
 run(){
   setup; say "start: $(cat "$W/machine.txt")"
   # Parity: the published main rows, Reference, 20 years, every seed of SEEDS; one piece, as published (one shard).
-  piece $PARITY ${SEEDS%-*} ${SEEDS#*-} || { say "PARITY FAILED: this machine does not reproduce the published folder; nothing else runs"; touch "$W/FAILED"; summary; return 1; }
+  piece $PARITY ${SEEDS%-*} ${SEEDS#*-} || { say "PARITY FAILED: this machine does not reproduce the published folder; nothing else runs"; touch "$W/FAILED"; summary_to_console; return 1; }
   say "parity passed: the published main rows (Reference, 20 years) reproduced exactly"
-  local f a b; for f in $FOLDERS; do while read -r a b; do piece $f $a $b || { touch "$W/FAILED"; summary; return 1; }; done < <(pieces); done
-  touch "$W/DONE"; say "all pieces done"; summary
+  local f a b; for f in $FOLDERS; do while read -r a b; do piece $f $a $b || { touch "$W/FAILED"; summary_to_console; return 1; }; done < <(pieces); done
+  touch "$W/DONE"; say "all pieces done"; summary_to_console
   crontab -l 2>/dev/null | grep -v 'esp-full/run.sh' | crontab - 2>/dev/null || true
 }
 
@@ -100,6 +102,7 @@ print('result file sha256:', hashlib.sha256(open(sys.argv[2], 'rb').read()).hexd
 print('----- end -----')
 PY
 }
+summary_to_console(){ summary | tee "$W/summary.txt" | toconsole; }
 
 status(){
   [[ -f $W/DONE ]] && echo "finished" || { [[ -f $W/FAILED ]] && echo "STOPPED ON A FAILURE (see below)" || { pgrep -f "esp-full/run.sh run" >/dev/null && echo "running" || echo "not running (start it again: bash $SELF start)"; }; }
