@@ -285,12 +285,19 @@ Written so that a later session can carry on if GitHub does not reinstate `Bette
 
 Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
 
-## 2026-11-29-s103-part2-plan.md (37 lines)
+## 2026-11-29-s103-part2-audit.md (102 lines)
+Audit record, part 2: the recovered record studies (Nov 29, 2026)
+
+S103 part 2.
+
+Sections (line): Summary 5 · Method 11 · 1. Round 2's readings (`r2-s-{ref,adv,str}-{20,4 19 · 2. The supply study (`s82-v6-{ref,adv,str}-{20,4 26 · 3. Round 2's financed rows (`r2-f-{ref,adv,str}- 39 · 4. The round-2 screen (`s70-screen-{s,f}-8b96cdd 54 · 5. The ESP corrections 61 · 6. What is left 98
+
+## 2026-11-29-s103-part2-plan.md (44 lines)
 Audit plan, part 2: the record studies whose jobs were recovered
 
 Part 1 (`audits/2026-11-26-s103-audit.md`, plan `audits/2026-11-26-s103-plan.md`) covered the six studies whose jobs were in compassionism-simulation.
 
-Sections (line): The defects (as in part 1) 7 · Tools 12 · Method, folder by folder (order of PLAN.md) 15 · Order and scope 26 · What follows (as part 1) 35
+Sections (line): The defects (as in part 1) 7 · Tools 12 · Method, folder by folder (order of PLAN.md) 15 · Order and scope 26 · What follows (as part 1) 35 · Change, the same day, after the reach of the fir 38
 
 ## 2026-11-29-s107-runner.md (48 lines)
 S107: a study runner for any Linux machine; Kaggle's terms; RunPod (Nov 29, 2026)
@@ -393,7 +400,7 @@ Sections (line): Items 7 · What changes now 30
 - `nvidia-2026-11-20-s85-results/` (folder, 4 files)
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
-- `s103/` (folder, 12 files)
+- `s103/` (folder, 16 files)
 - `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
