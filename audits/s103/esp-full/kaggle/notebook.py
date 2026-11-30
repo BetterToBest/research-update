@@ -3,7 +3,7 @@
 # result (pieces, ESP logs, traces, progress, summary) to /kaggle/working. make.py fills the three values below.
 import os, subprocess, shutil, glob
 SEEDS, ONLY, LIMIT = "@SEEDS@", "@ONLY@", "@LIMIT@"
-W = "/tmp/esp-check"; os.environ.update(W=W, SEEDS=SEEDS, ONLY=ONLY, CHUNK="25")
+W = "/tmp/esp-check"; lo = int(SEEDS.split("-")[0]); os.environ.update(W=W, SEEDS=SEEDS, ONLY=ONLY, CHUNK="25", PARITY_SEEDS=f"{lo}-{min(lo + 24, int(SEEDS.split('-')[1]))}")
 sh = lambda c: subprocess.run(c, shell=True)
 sh("nproc; free -g | head -2; grep -m1 'model name' /proc/cpuinfo")
 sh("cd /tmp && rm -rf research-update && git clone -q --depth 1 https://github.com/BetterToBest/research-update && git -C research-update rev-parse HEAD")
