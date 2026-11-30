@@ -1,0 +1,13 @@
+98ed6e413ee48a8eed1690af662b877d240b9fe3a23cadd21740a36e7998ef3a r2-m-ref-20-104691f.tar.gz https://osf.io/download/6b0b5d2995d61e37e24e7943/
+6c7d0bb1b27b55cb0dc4fb02f7cfe71345f54b654bf879110c10dec85253bf63 r2-s-ref-20-104691f.tar.gz https://osf.io/download/6b0b78588f51a95b73dfe50e/
+0b330d2b5ca2e194583c69c440051a61e9a1c1b3b0d64f93cdc6f900ec27cccf r2-s-ref-40-104691f.tar.gz https://osf.io/download/6b0b785b475d9cad5f3a2bf6/
+c620c0d9acc870ec8a79ed978d7161fdd87e3a46e0aa83b5ae93a20b937ce8db r2-s-adv-20-104691f.tar.gz https://osf.io/download/6b0b784edfdd74fd383a2b86/
+90236e0db0d493f7cd4e4e6ce5430eab328e2fbd942700b29aa7e15f74e7f2db r2-s-adv-40-104691f.tar.gz https://osf.io/download/6b0b7853501b1f71224e7982/
+d15365020499aa424763fc773c5ba40fb120f34db0ee682da67bc46eb9b7e5af r2-s-str-20-104691f.tar.gz https://osf.io/download/6b0b78608f51a95b73dfe515/
+ffd367164f1fce3d1f47f35bbfba22ce01f543139dd6123a060f53639cf9b4ed r2-s-str-40-104691f.tar.gz https://osf.io/download/6b0b7864dfdd74fd383a2b92/
+1d9422b9ce4fbe0b938d90f4020e9af5575fc8e370a38d0dc8f1ad6e8a947312 r2-f-ref-20-104691f.tar.gz https://osf.io/download/6b0b783b8f51a95b73dfe4fd/
+7c6fedbc64c86043b1dad6f9715f2d1d85b89d0d5f6e5d0214aa067e66eeef05 r2-f-ref-40-104691f.tar.gz https://osf.io/download/6b0b783f8f51a95b73dfe501/
+72e3069df400769d2497bf099bcf43cd38f2d84641db9e8d0672a61960155200 r2-f-adv-20-104691f.tar.gz https://osf.io/download/6b0b78328f51a95b73dfe4f9/
+ace0826ad65dcb471f8165b877e0b018c8dfeb1b26c23f28a83a25f5e76b03e3 r2-f-adv-40-104691f.tar.gz https://osf.io/download/6b0b78365afa0fedcb4e7a73/
+ea8b88dd7b254b064c464714b097d61ef396691bace780285e67fb4150b42048 r2-f-str-20-104691f.tar.gz https://osf.io/download/6b0b784555f73453ee4e796f/
+3b813fdd68d300e6a026a4274653c917e7a4258ff7312eed8dc861dffd59d0ab r2-f-str-40-104691f.tar.gz https://osf.io/download/6b0b784a501b1f71224e797d/
