@@ -1,4 +1,4 @@
-# Handoff (Nov 30, 2026): S103 done (part 2 item 5 finished)
+# Handoff (Nov 30, 2026): S103 done; its full-seed ESP check (D43) running on Kaggle
 
 ## Step status
 **S103 done.** Item 5 checked every record study on engines before the Nov 14 per-run reset (round 1, the open-access growth rule, the S5x studies, the October releases), each on its own engine with the reset backported, the ESP detector and the store's log. Nothing moves: 41 shard jobs on seeds 1-2 (1,839,285 values), 56 one-process commands on every seed (23,538,577 values), the October releases paired on seeds 1-2 (391,350 values); no ESP year, no borrowed path. One leftover: the low-share trace's probe fields (`sp_*`) in its no-programme rows came from the previous run; tables identical byte for byte; dated note on its report. Record: `audits/2026-11-30-s103-item5-audit.md`.
@@ -9,10 +9,11 @@
 - This handoff and PLAN.md: the end-of-session PR.
 
 ## In flight
-Nothing (scratch runs were in the session scratchpad).
+- **D43, the full-seed ESP check, runs on Kaggle (Duke's choice, Nov 30).** Kaggle support answered without ruling on the use; Duke chose to try it ("if they suspend the account, nothing is lost"). Slices of round 2's readings and financed rows (12 folders x 20 pieces of 25 seeds) run as private Kaggle CPU notebooks, at most two at a time, each stopping at 11.3 hours; Kaggle holds the state. A scheduled task ("ESP check on Kaggle", every 3 hours at :27, fresh session) runs `audits/s103/esp-full/kaggle/manage.py`, which collects finished slices, halts on any differing value or parity failure, and pushes the next. Test notebook: parity passed, every value equal; Kaggle is about 2.7 times slower than the session machine, so about 380 notebook-hours, roughly 8 to 9 days (started Nov 30, 18:27 UTC). That is about 42 notebooks, more than the "about 15" Duke's question to Kaggle described. When it prints ALL DONE (or HALT): `python3 audits/s103/esp-full/kaggle/manage.py --collect audits/s103/esp-full/results`, write the record (dated note on the part-2 audit, section 6), delete the scheduled task, and close D43.
+- **Oracle (fallback, idle).** Duke's Oracle account (home region Chicago) has an `esp-check` network and an `esp-check` storage bucket with a write link and a read link (expire Jan 14, 2027); no machine: ARM capacity was out in all three Chicago domains for two hours (Nov 30). `audits/s103/esp-full/run.sh` and its README run the whole check on one always-on machine. The API key Duke pasted was held only in that session's scratch folder; Duke is asked to delete it (fingerprint 6b:48:...).
 
 ## Decisions waiting
-- **D43** (full-seed ESP check, about 105 hours of a 4-core machine). Default: leave it. Duke raised Oracle Always Free (4 ARM cores, 24 GB, always on, free) and Colab (browser-only, about 2 cores, sessions end) as places to run it; both belong to D40 (where big studies run). Oracle would first need one published shard rerun there to match exactly (ARM).
+- **D43** answered by Duke (Nov 30): run it, on Kaggle (see In flight). **D40** (where big studies run): Kaggle in use for this check; Oracle set up but out of capacity.
 
 ## Next step
 **S109** (sonnet, low): mirror the repositories into GitLab; nothing blocks it. S111 (old-session survey) follows.
