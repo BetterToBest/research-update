@@ -25,7 +25,10 @@ PARITY=m-ref-20
 FOLDERS=${ONLY:-"s-ref-20 s-adv-20 s-str-20 f-ref-20 f-adv-20 f-str-20 s-ref-40 s-adv-40 s-str-40 f-ref-40 f-adv-40 f-str-40"}
 # Progress also goes to the machine's serial console when writable (root), so Oracle's "Console history" page shows it in a browser.
 toconsole(){ if [[ -w /dev/console ]]; then cat > /dev/console 2>/dev/null || true; else cat > /dev/null; fi; }
-say(){ echo "[$(date -u +%FT%TZ)] ESP-CHECK $*" | tee -a "$W/progress.log" | toconsole; }
+# If $W/upload.url holds a write link to a storage bucket (an Oracle pre-authenticated request ending in /o/), the progress
+# log, the result block and the result file are copied there, so a session can read them without logging in to the machine.
+upload(){ [[ -s $W/upload.url ]] || return 0; local f; for f in "$@"; do [[ -f $f ]] && curl -fsS -m 120 -X PUT --data-binary @"$f" "$(cat "$W/upload.url")$(basename "$f")" > /dev/null 2>&1 || true; done; }
+say(){ echo "[$(date -u +%FT%TZ)] ESP-CHECK $*" | tee -a "$W/progress.log" | toconsole; upload "$W/progress.log"; }
 
 setup(){
   mkdir -p "$W"/{pub,out,state,logs}
@@ -102,7 +105,7 @@ print('result file sha256:', hashlib.sha256(open(sys.argv[2], 'rb').read()).hexd
 print('----- end -----')
 PY
 }
-summary_to_console(){ summary | tee "$W/summary.txt" | toconsole; }
+summary_to_console(){ summary | tee "$W/summary.txt" | toconsole; upload "$W/summary.txt" "$W/esp-check-result.tar.gz" "$W/progress.log"; }
 
 status(){
   [[ -f $W/DONE ]] && echo "finished" || { [[ -f $W/FAILED ]] && echo "STOPPED ON A FAILURE (see below)" || { pgrep -f "esp-full/run.sh run" >/dev/null && echo "running" || echo "not running (start it again: bash $SELF start)"; }; }
