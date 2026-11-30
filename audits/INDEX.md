@@ -313,6 +313,13 @@ The study job scripts were recovered in `runner.tar.gz` (results record, DOI 10.
 
 Sections (line): Summary 3 · Method 6 · 1. The scripts S103 part 2 needs: all equal 13 · 2. The other scripts (round-1, v5.x pilots and f 49 · 3. Rows a script runs that its folder lacks 107 · 4. The outside engine (BeforeIT.jl) and its inpu 110 · 5. What this means for later steps 117
 
+## 2026-11-30-s103-item5-plan.md (26 lines)
+Audit plan, part 2 item 5: the studies on engines before the per-run reset
+
+The published folders (OSF project 7v5ur, `recovered-results-2026-11-28`; tarball SHA-256 checked against OSF's) whose engine precedes the per-run reset and that are the record of a study:
+
+Sections (line): Which folders 5 · What each defect can reach here 14 · Seeds and runs 19
+
 ## 2026-11-engine-round-2.md (41 lines)
 Engine round 2: six improvements after S39 and S55 (Nov 9, 2026)
 
