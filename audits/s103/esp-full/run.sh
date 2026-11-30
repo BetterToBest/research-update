@@ -78,7 +78,8 @@ pieces(){ local lo=${SEEDS%-*} hi=${SEEDS#*-} a; for ((a = lo; a <= hi; a += CHU
 run(){
   setup; say "start: $(cat "$W/machine.txt")"
   # Parity: the published main rows, Reference, 20 years, every seed of SEEDS; one piece, as published (one shard).
-  piece $PARITY ${SEEDS%-*} ${SEEDS#*-} || { say "PARITY FAILED: this machine does not reproduce the published folder; nothing else runs"; touch "$W/FAILED"; summary_to_console; return 1; }
+  local ps=${PARITY_SEEDS:-$SEEDS}   # a slice run (Kaggle) checks parity on its first piece only
+  piece $PARITY ${ps%-*} ${ps#*-} || { say "PARITY FAILED: this machine does not reproduce the published folder; nothing else runs"; touch "$W/FAILED"; summary_to_console; return 1; }
   say "parity passed: the published main rows (Reference, 20 years) reproduced exactly"
   local f a b; for f in $FOLDERS; do while read -r a b; do piece $f $a $b || { touch "$W/FAILED"; summary_to_console; return 1; }; done < <(pieces); done
   touch "$W/DONE"; say "all pieces done"; summary_to_console
