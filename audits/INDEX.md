@@ -313,6 +313,20 @@ The study job scripts were recovered in `runner.tar.gz` (results record, DOI 10.
 
 Sections (line): Summary 3 · Method 6 · 1. The scripts S103 part 2 needs: all equal 13 · 2. The other scripts (round-1, v5.x pilots and f 49 · 3. Rows a script runs that its folder lacks 107 · 4. The outside engine (BeforeIT.jl) and its inpu 110 · 5. What this means for later steps 117
 
+## 2026-11-30-s103-item5-audit.md (61 lines)
+Audit record, part 2 item 5: the studies on engines before the per-run reset (Nov 30, 2026)
+
+S103 part 2, item 5.
+
+Sections (line): Summary 5 · Method 10 · Results 20 · 1. Shard jobs, seeds 1-2 (reset, detector and st 21 · 2. Studies run in one process per environment, e 32 · 3. The low-share trace's probe fields 45 · 4. The October releases, seeds 1-2, unpatched ag 48 · What is left 56
+
+## 2026-11-30-s103-item5-plan.md (29 lines)
+Audit plan, part 2 item 5: the studies on engines before the per-run reset
+
+The published folders (OSF project 7v5ur, `recovered-results-2026-11-28`; tarball SHA-256 checked against OSF's) whose engine precedes the per-run reset and that are the record of a study:
+
+Sections (line): Which folders 5 · What each defect can reach here 14 · Seeds and runs 19 · Change, the same day, before any comparison was  27
+
 ## 2026-11-engine-round-2.md (41 lines)
 Engine round 2: six improvements after S39 and S55 (Nov 9, 2026)
 
@@ -400,7 +414,7 @@ Sections (line): Items 7 · What changes now 30
 - `nvidia-2026-11-20-s85-results/` (folder, 4 files)
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
-- `s103/` (folder, 16 files)
+- `s103/` (folder, 17 files)
 - `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
