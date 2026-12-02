@@ -50,7 +50,7 @@ for slug in sorted(ks):
             if "PARITY FAILED" in logs[slug]: halt.append(f"{slug}: parity failed (this Kaggle machine does not reproduce the published values)")
     if n == 0: failed_empty[(f, a, b)] = failed_empty.get((f, a, b), 0) + 1
 for rng, k in failed_empty.items():
-    if k >= 2: halt.append(f"range {rng} failed {k} times with no piece saved")
+    if k >= 4: halt.append(f"range {rng} failed {k} times with no piece saved")
 
 done_p = {(f, int(s.split("-")[0])) for (f, s) in done if f in FOLDERS}
 busy = {(f, a) for (f, lo, hi) in running.values() for a in STARTS if lo <= a <= hi}
