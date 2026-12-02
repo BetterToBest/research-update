@@ -40,7 +40,7 @@ setup(){
   # Node at the checks' version, verified against nodejs.org's published SHA-256 (pinned above).
   local a; case "$(uname -m)" in aarch64|arm64) a=arm64;; x86_64) a=x64;; *) echo "unsupported machine $(uname -m)" >&2; exit 1;; esac
   if [[ ! -x $W/node/bin/node ]]; then local t=node-v$NODE_VERSION-linux-$a.tar.xz
-    curl -fsSL "https://nodejs.org/dist/v$NODE_VERSION/$t" -o "$W/$t"; echo "${NODE_SHA[$a]}  $W/$t" | sha256sum -c --quiet
+    curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors "https://nodejs.org/dist/v$NODE_VERSION/$t" -o "$W/$t"; echo "${NODE_SHA[$a]}  $W/$t" | sha256sum -c --quiet
     mkdir -p "$W/node"; tar -xJf "$W/$t" -C "$W/node" --strip-components=1; rm -f "$W/$t"; fi
   export PATH=$W/node/bin:$PATH; [[ "$(node -v)" == "v$NODE_VERSION" ]]
   # The engine: index.html, harness.js, package.json, data, dev/tools at ENGINE; runner/ at RUNNER; the S103 patches.
@@ -54,7 +54,7 @@ setup(){
   # then each folder's own SHA256SUMS.
   while read -r h n u; do local d=$W/pub/${n%.tar.gz}
     [[ -f $d/.ok ]] && continue
-    curl -fsSL "$u" -o "$W/pub/$n"; echo "$h  $W/pub/$n" | sha256sum -c --quiet
+    curl -fsSL --retry 6 --retry-delay 20 --retry-all-errors "$u" -o "$W/pub/$n"; echo "$h  $W/pub/$n" | sha256sum -c --quiet
     tar -xzf "$W/pub/$n" -C "$W/pub"; (cd "$d" && sha256sum -c --quiet SHA256SUMS); rm -f "$W/pub/$n"; touch "$d/.ok"
   done < "$HERE/published.txt"
   echo "$(nproc) cores, $(awk '/MemTotal/{printf "%.0f GB", $2/1048576}' /proc/meminfo), $(uname -m), $(grep -m1 -E 'model name|CPU part' /proc/cpuinfo | cut -d: -f2 | xargs); node $(node -v); research-update $(git -C "$HERE" rev-parse HEAD 2>/dev/null || echo unknown)" > "$W/machine.txt"
