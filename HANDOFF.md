@@ -1,4 +1,4 @@
-# Handoff (Dec 16, 2026): S103c done; the full-seed ESP check (D43) is closed
+# Handoff (Dec 16, 2026): S109 confirmed done (GitLab mirrors)
 
 ## Step status
 **S103c done.** The Kaggle check's reached engine calls are part F's least-favourable bound points 116-125 only, already corrected in part 2. Three checks: the reached call set in each folder equals the bound points part 2 found reached; the seeds reached per call equal part 2's 500-seed counts at the matching point in all six folders; and points 116-125 rerun alone here (seeds 1-50, every folder) match the Kaggle log line for line (9,947 lines, pool to full precision, none unexplained). No rerun was needed and no figure moves. Readings: no ESP year on any seed. 63.2 million values compared, 0 differing (the earlier "20.5 million" was one environment's share). Record: `audits/2026-11-29-s103-part2-audit.md` section 6 (Dec 16 note, no longer a draft); tools and outputs `audits/s103/esp-full/map/`.
@@ -17,7 +17,7 @@ Nothing. The "ESP check on Kaggle" scheduled task is disabled but not deleted: a
 - Duke's own items, none blocking: S105 (GitHub ticket), S12 (pick visuals), S89 (Reddit posts), S13 part 3 (Grok's prompted reply), delete the Oracle API key (fingerprint 6b:48:...).
 
 ## Next steps (research side, then NEEC)
-1. **S109** (sonnet, low): GitLab pull mirrors (Duke clicks; Claude writes the steps and checks each mirror's latest commit). The ledger shows S109 "done Nov 28" while PLAN.md shows it open; the S109 session checks the mirrors and sets both right.
+1. **S112** (sonnet, medium; in the ledger, not yet in PLAN.md: add its section first): the still-unchecked full-seed checks (the supply study's other rows; the round-2 screen's seeds 3-40) on the no-cost route.
 2. **S25** (opus, high; one paper per session): abstracts, then bodies, on the release figures. Nothing blocks it.
 3. **S43**, **S42** (sonnet, medium), **S44** (opus, high: fresh-eyes review; fold in S49's US spelling), **S45**, **S15-S16** (sonnet, medium; Duke submits to CoMSES).
 4. **S8** (sonnet, low): hand back to NEEC; then N-S70, N-S71, N-S72, N-S42, N-S44, N-S73, N-S43, N-S49, S26 as the NEEC ledger orders them. S19-S22 stay optional.
