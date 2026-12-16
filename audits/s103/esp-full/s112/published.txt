@@ -1,0 +1,8 @@
+4e7cd5e13051a39a3de2bfd2a4d6b92fbac4fa32f83da1a32deb39968e0934ae s70-screen-f-8b96cdd.tar.gz https://osf.io/download/6b0b5db0aa9a2836c53a2bd0/
+6e74975ac116901cf59758fdf542c7d82d5bc5be9a256a78c1c601d0f66cc3be s70-screen-s-8b96cdd.tar.gz https://osf.io/download/6b0b5dc6a2e0b2668bdfe565/
+f3e72616fe262ee9b92f26bc5cebfbcabea70440dc9a8cf71597da940d876c1b s82-v6-adv-20-aa2a4e0.tar.gz https://osf.io/download/6b0b786e20ad482d763a2b94/
+01c5ec8d09ba47edcdfa28332fc23b64c61a629684dd50869ad014deb1e52034 s82-v6-adv-40-aa2a4e0.tar.gz https://osf.io/download/6b0b7877d3f8c4f0d1dfe4fc/
+5aae114bfebb3a247d2ec301b25d7192c458b653fcd7421963660470bcf095be s82-v6-ref-20-aa2a4e0.tar.gz https://osf.io/download/6b0b787fd3eabd96fa3a2bd4/
+c1e102789c540555b06ca1ab9d1d3a2c179ddaa458992f42a8cedf9628a7676f s82-v6-ref-40-aa2a4e0.tar.gz https://osf.io/download/6b0b7889501b1f71224e799a/
+462475b030e85a0f547c5d3699d21c9cdbd68e1cab6d73f5b430d4e94d220179 s82-v6-str-20-aa2a4e0.tar.gz https://osf.io/download/6b0b7891edf019a7f74e791d/
+b0c38d03094211c20d3833e530e5c939f295e746083f14409ab81c88169e6f98 s82-v6-str-40-aa2a4e0.tar.gz https://osf.io/download/6b0b789adf8b1f002e4e791b/
