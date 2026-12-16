@@ -35,3 +35,6 @@ With SSH instead (optional): `sudo bash /root/research-update/audits/s103/esp-fu
 - Any `differing` above 0, or a parity failure: the machine does not reproduce the published values; nothing from it is used, and the check falls back to the default (leave it).
 
 Local test (Nov 30, x86 session machine, `SEEDS=1-2`, `ONLY="s-ref-20 f-ref-40"`): parity passed; every value equal (11,724 main-row, 17,736 readings, 23,344 financed values); ESP years only on the financed folder (its bound points, as known); 6, 101 and 238 seconds.
+
+## S112: the round-2 screen and the supply study (`s112/`)
+Same method for the two studies still checked on seeds 1-2 only: `s112/run.sh` (pieces; screen seeds 3-40 in pieces of 2, supply seeds 1-500 in pieces of 25 over rows 0-46 and 52-230, rows 47-51 having been rerun corrected), `notebook.py`, `make.py`, `manage.py` (Kaggle slices, at most two at a time; the first piece of a slice is its parity check, and any differing value stops everything). Engines by full commit id (supply `aa2a4e0c...`, screen `8b96cdd1...`), job scripts at compassionism-simulation `02fe302`, published folders pinned in `s112/published.txt`. Local test, Dec 16: screen block F seed 3 (points 0-7), block S seed 3 (677 s), supply 40-year reference seed 3 (rows 0-3, 52-53): every value equal, no ESP year.
