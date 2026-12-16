@@ -5,8 +5,8 @@
 Still unchecked on every seed (stated in their reports' notes): the supply study's rows other than 47-51, and the round-2 screen's seeds 3-40.
 
 ## What shipped
-- compassionism-simulation PR 202: dated note on the round-2 robustness report (its "seeds 1 and 2" sentence superseded). Checks were running at handoff; see the PR for its merge.
-- research-update PR 262: the audit note, PLAN row S103c done, the mapping tools.
+- compassionism-simulation PR 202: dated note on the round-2 robustness report (its "seeds 1 and 2" sentence superseded), merged `02fe302`.
+- research-update PR 262 (merged `f9dae1a`): the audit note, PLAN row S103c done, the mapping tools.
 - PRs 193 and 201 in compassionism-simulation confirmed merged (`7d4048c`, `0d10e44`); 199 and 200 too.
 
 ## In flight
