@@ -1,0 +1,49 @@
+r2-f-adv-20 lines 1416 dupkeys 0 seeds 434 range 2 498
+   call 44 point 116 rows [1] seeds 431
+   call 52 point 120 rows [1] seeds 282
+r2-f-adv-40 lines 40153 dupkeys 0 seeds 500 range 1 500
+   call 44 point 116 rows [1] seeds 500
+   call 46 point 117 rows [1] seeds 2
+   call 48 point 118 rows [1] seeds 6
+   call 50 point 119 rows [1] seeds 47
+   call 52 point 120 rows [1] seeds 500
+   call 54 point 121 rows [1] seeds 20
+   call 56 point 122 rows [1] seeds 224
+   call 58 point 123 rows [1] seeds 500
+   call 60 point 124 rows [1] seeds 500
+   call 62 point 125 rows [1] seeds 500
+r2-f-ref-20 lines 250 dupkeys 0 seeds 175 range 2 498
+   call 44 point 116 rows [1] seeds 173
+   call 52 point 120 rows [1] seeds 23
+r2-f-ref-40 lines 31647 dupkeys 0 seeds 500 range 1 500
+   call 44 point 116 rows [1] seeds 500
+   call 50 point 119 rows [1] seeds 17
+   call 52 point 120 rows [1] seeds 500
+   call 58 point 123 rows [1] seeds 496
+   call 60 point 124 rows [1] seeds 500
+   call 62 point 125 rows [1] seeds 500
+r2-f-str-20 lines 1372 dupkeys 0 seeds 432 range 2 499
+   call 44 point 116 rows [1] seeds 429
+   call 52 point 120 rows [1] seeds 266
+r2-f-str-40 lines 23137 dupkeys 0 seeds 500 range 1 500
+   call 44 point 116 rows [1] seeds 500
+   call 46 point 117 rows [1] seeds 1
+   call 48 point 118 rows [1] seeds 10
+   call 50 point 119 rows [1] seeds 142
+   call 52 point 120 rows [1] seeds 500
+   call 58 point 123 rows [1] seeds 4
+   call 60 point 124 rows [1] seeds 19
+   call 62 point 125 rows [1] seeds 366
+r2-f-adv-20-104691f 20
+r2-f-adv-40-104691f 20
+r2-f-ref-20-104691f 20
+r2-f-ref-40-104691f 20
+r2-f-str-20-104691f 20
+r2-f-str-40-104691f 20
+r2-m-ref-20-104691f 12
+r2-s-adv-20-104691f 20
+r2-s-adv-40-104691f 20
+r2-s-ref-20-104691f 20
+r2-s-ref-40-104691f 20
+r2-s-str-20-104691f 20
+r2-s-str-40-104691f 20

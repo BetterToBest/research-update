@@ -285,12 +285,12 @@ Written so that a later session can carry on if GitHub does not reinstate `Bette
 
 Sections (line): Where the recovered results are 5 · What is known to be missing 11 · If GitHub reinstates the repository 20 · If GitHub does not reinstate it 25 · Lessons from the recovery 38
 
-## 2026-11-29-s103-part2-audit.md (102 lines)
+## 2026-11-29-s103-part2-audit.md (120 lines)
 Audit record, part 2: the recovered record studies (Nov 29, 2026)
 
 S103 part 2.
 
-Sections (line): Summary 5 · Method 11 · 1. Round 2's readings (`r2-s-{ref,adv,str}-{20,4 19 · 2. The supply study (`s82-v6-{ref,adv,str}-{20,4 26 · 3. Round 2's financed rows (`r2-f-{ref,adv,str}- 39 · 4. The round-2 screen (`s70-screen-{s,f}-8b96cdd 54 · 5. The ESP corrections 61 · 6. What is left 98
+Sections (line): Summary 5 · Method 11 · 1. Round 2's readings (`r2-s-{ref,adv,str}-{20,4 19 · 2. The supply study (`s82-v6-{ref,adv,str}-{20,4 26 · 3. Round 2's financed rows (`r2-f-{ref,adv,str}- 39 · 4. The round-2 screen (`s70-screen-{s,f}-8b96cdd 54 · 5. The ESP corrections 61 · 6. What is left 98 · Note, Dec 16, 2026: the full-seed ESP check (D43 103
 
 ## 2026-11-29-s103-part2-plan.md (44 lines)
 Audit plan, part 2: the record studies whose jobs were recovered
@@ -414,7 +414,7 @@ Sections (line): Items 7 · What changes now 30
 - `nvidia-2026-11-20-s85-results/` (folder, 4 files)
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
-- `s103/` (folder, 17 files)
+- `s103/` (folder, 18 files)
 - `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
