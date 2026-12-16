@@ -1,20 +1,22 @@
-# Handoff (Dec 16, 2026): S112 sizing done, runs not started
+# Handoff (Dec 16, 2026): S112 running on Kaggle
 
 ## Step status
-**S112 partly done.** Sized both open full-seed ESP checks on the session machine (`audits/2026-12-16-s112-sizing.md`): the round-2 screen's seeds 3-40 are about 39 core-hours (one Kaggle batch); the supply study's other rows, six folders, seeds 1-500, about 440 core-hours (about 110 hours on 4 cores, ten or eleven 12-hour batches; the 40-year half is an estimate). Engines are fetched by full commit id: supply `aa2a4e0c5b4a2b425596f4728051bd2d3cbcbdde`, screen `8b96cdd1c6c14c0bef834ccc8a0144cf86036098`. Nothing has run yet. Remaining: extend the Kaggle slice manager (`audits/s103/esp-full/kaggle/`) with a job table for these two studies, parity first, then run screen, supply 40-year, supply 20-year.
+**S112 partly done: job table built, runs started.** Screen (seeds 3-40) is the first study; then supply 40-year, then supply 20-year folders (158 pieces, about 330 Kaggle notebook-hours at the 2.7x first guess; the manager replaces the guess with measured pace). Parity: every piece compares all values with the published folder, so the first piece of each slice is the parity check; any differing value halts everything (`manage.py` exit 3). Local test on the session machine passed (screen F and S seed 3, supply 40-year reference seed 3: every value equal, no ESP year). Block S seed 3 took 677 s on 4 cores, above the sizing's 490 s.
 
 ## What shipped
-- research-update PR for the sizing note, PLAN row 25ze and the S112 section (see the merge below).
+- [research-update PR 267](https://github.com/BetterToBest/research-update/pull/267) (squash-merged): `audits/s103/esp-full/s112/` (`run.sh`, `notebook.py`, `make.py`, `manage.py`, `published.txt`) and a README note.
 
 ## In flight
-Nothing. The "ESP check on Kaggle" scheduled task is disabled but not deleted (auto mode refuses the delete; Duke can delete it).
+- Kaggle notebooks `esp-s112-scr-s-3-26` and `esp-s112-scr-s-27-40` (user bettertobestresearch), pushed Dec 16 about 12:40 UTC, status running. Engines: screen `8b96cdd1...`, supply `aa2a4e0c...`; job scripts at compassionism-simulation `02fe302`.
+- Scheduled task "ESP check on Kaggle (S112)" (every 3 hours) runs `s112/manage.py`, which collects and pushes the next slices (two at a time). It disables itself on HALT or ALL DONE.
+- Done when `manage.py` prints ALL DONE; then run `python3 audits/s103/esp-full/s112/manage.py --collect DIR`, write the audit note (per folder: values, differing, seeds with an ESP year), deposit results (S106 route), and rerun any seed with an ESP year outside rows 47-51 (supply) or anywhere (screen) with `S103_ESPFIX=1`, with dated notes on the reports.
 
 ## Decisions waiting
-- D44 and D45 answered Dec 16 (Kaggle first, then Oracle free, then RunPod; paid work needs a cost decision). D40 is superseded by them.
+- D44 and D45 answered Dec 16 (Kaggle first, then Oracle free, then RunPod; paid work needs a cost decision).
 - Duke's own items, none blocking: S105, S12, S89, S13 part 3, delete the Oracle API key (fingerprint 6b:48:...).
 
 ## Next steps
-1. **S112** again (sonnet, medium): build the job table and start the screen batch.
+1. **S112** again (sonnet, medium): check `manage.py` progress; collect and write up when ALL DONE.
 2. **S25** (opus, high; one paper per session), then **S43**, **S42**, **S44**, **S45**, **S15-S16**, **S8**, then NEEC steps as its ledger orders.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
@@ -35,3 +37,4 @@ Nothing. The "ESP check on Kaggle" scheduled task is disabled but not deleted (a
 - The Dec 16 results commit (`958f6e4`) put literal `\n` and the session-URL trailer in its message, against CLAUDE.md; it is merged and stays (no history rewrites). Write messages with real line breaks (a heredoc or `-F file`) and no URL.
 - Part F's `--procs=4` processes each number their engine calls from 1, and the ESP log does not name the process: a call number alone does not identify a point. Map with the process split (0-31, 32-63, 64-94, 95-125) and confirm with counts or a rerun (`audits/s103/esp-full/map/`).
 - Auto mode refuses `delete_trigger`; disable a scheduled task instead and leave the delete to Duke.
+- The supply check skips rows 47-51 on purpose (already rerun corrected), so its "seeds with an ESP year" counts exclude them.
