@@ -1,0 +1,7 @@
+----- ESP CHECK RESULT (copy from here) -----
+status: done
+machine: 4 cores, 31 GB, x86_64, Intel(R) Xeon(R) CPU @ 2.20GHz; node v22.22.0; research-update 0a4aad2b1fca18072b37befeb8f4cd5aa73c044f
+r2-m-ref-20-104691f  pieces 1  values 146550  differing 0  seeds with an ESP year 0  hours 0.0
+r2-s-ref-40-104691f  pieces 4  values 946000  differing 0  seeds with an ESP year 0  hours 6.9
+result file sha256: 2ae06c05833b521962fc659f6bbd23abffa5dd8a2872b2a7c236a99efd600eba
+----- end -----

@@ -1,0 +1,7 @@
+----- ESP CHECK RESULT (copy from here) -----
+status: done
+machine: 4 cores, 31 GB, x86_64, AMD EPYC 7B12; node v22.22.0; research-update 6ffff817b42f2fa5263064348668570a4e4bdffc
+r2-m-ref-20-104691f  pieces 1  values 146550  differing 0  seeds with an ESP year 0  hours 0.0
+r2-s-ref-20-104691f  pieces 9  values 1995300  differing 0  seeds with an ESP year 0  hours 5.1
+result file sha256: fff2005e407758d2d005b992abbcebef8e62add8b91c95ffd32bdb7334f50e8d
+----- end -----

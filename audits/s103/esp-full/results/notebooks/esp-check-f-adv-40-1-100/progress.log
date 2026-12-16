@@ -1,0 +1,8 @@
+[2026-12-11T12:29:48Z] ESP-CHECK start: 4 cores, 31 GB, x86_64, AMD EPYC 7B12; node v22.22.0; research-update 5c89c2bc82abdd380e5c7d19224d8e4c139bbfcb
+[2026-12-11T12:30:47Z] ESP-CHECK ok m-ref-20.1-25 (58 s; 0 seeds with an ESP year)
+[2026-12-11T12:30:47Z] ESP-CHECK parity passed: the published main rows (Reference, 20 years) reproduced exactly
+[2026-12-11T13:51:58Z] ESP-CHECK ok f-adv-40.1-25 (4871 s; 25 seeds with an ESP year)
+[2026-12-11T15:13:58Z] ESP-CHECK ok f-adv-40.26-50 (4920 s; 25 seeds with an ESP year)
+[2026-12-11T16:35:36Z] ESP-CHECK ok f-adv-40.51-75 (4898 s; 25 seeds with an ESP year)
+[2026-12-11T17:56:21Z] ESP-CHECK ok f-adv-40.76-100 (4845 s; 25 seeds with an ESP year)
+[2026-12-11T17:56:21Z] ESP-CHECK all pieces done
