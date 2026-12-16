@@ -1,23 +1,24 @@
-# Handoff (Dec 10, 2026): S103 done; its full-seed ESP check (D43) running on Kaggle, 180 of 240 pieces done
+# Handoff (Dec 16, 2026): the Kaggle ESP check (D43) finished; close it out, then the Hub v2 run-up to NEEC
 
 ## Step status
-**S103 done.** Item 5 checked every record study on engines before the Nov 14 per-run reset (round 1, the open-access growth rule, the S5x studies, the October releases), each on its own engine with the reset backported, the ESP detector and the store's log. Nothing moves: 41 shard jobs on seeds 1-2 (1,839,285 values), 56 one-process commands on every seed (23,538,577 values), the October releases paired on seeds 1-2 (391,350 values); no ESP year, no borrowed path. One leftover: the low-share trace's probe fields (`sp_*`) in its no-programme rows came from the previous run; tables identical byte for byte; dated note on its report. Record: `audits/2026-11-30-s103-item5-audit.md`.
+**S103's full-seed ESP check finished.** 240 pieces of 25 seeds ran as 50 private Kaggle notebooks (Nov 30 to about Dec 12) on engine `104691f`, detector on, every other switch off. 0 differing values and 0 parity failures in every folder (about 20.5 million values compared). Round 2's readings: no seed reaches an ESP year (the record's "seeds 1-2 only" becomes "every seed"). Financed rows: seeds with an ESP year at 20 years 175 (Reference), 434 (Adverse), 432 (Strong); at 40 years all 500 in each. Results collected Dec 16 (PR 260, merged `4451c1a`) into `audits/s103/esp-full/results/`; draft note in `audits/2026-11-29-s103-part2-audit.md` section 6 (marked DRAFT).
+**Not yet known:** whether those seeds' ESP years lie only on part F's bound points (116-125), already corrected in part 2. The traces give engine call numbers (20 years: calls 44 and 52; 40 years: 44-62 even, varying by scenario); mapping them to points needs part F's point order in `runner/jobs/r2.js` (compassionism-simulation `0d10e44`). Part 2 found only point 116 reached at 20 years, and two calls are reached there, so do not assume confinement.
 
-## What shipped
-- research-update [PR 252](https://github.com/BetterToBest/research-update/pull/252), merged `084c545`: item-5 plan (committed before any comparison), scripts in `audits/s103/part5/`, record.
-- compassionism-simulation [PR 201](https://github.com/BetterToBest/compassionism-simulation/pull/201): dated note on `dev/reports/s66-low-share-trace.md`, DECISIONS entry.
-- This handoff and PLAN.md: the end-of-session PR.
-
-## In flight
-- **D43, the full-seed ESP check, runs on Kaggle (Duke's choice, Nov 30).** Kaggle support answered without ruling on the use; Duke chose to try it ("if they suspend the account, nothing is lost"). Slices of round 2's readings and financed rows (12 folders x 20 pieces of 25 seeds) run as private Kaggle CPU notebooks, at most two at a time, each stopping at 11.3 hours; Kaggle holds the state. A scheduled task ("ESP check on Kaggle", every 3 hours at :27, fresh session) runs `audits/s103/esp-full/kaggle/manage.py`, which collects finished slices, halts on any differing value or parity failure, and pushes the next. Test notebook: parity passed, every value equal; Kaggle is about 2.7 times slower than the session machine, so about 380 notebook-hours, roughly 8 to 9 days (started Nov 30, 18:27 UTC). That is about 42 notebooks, more than the "about 15" Duke's question to Kaggle described.
-  **Progress, Dec 10 (15:27 UTC run, confirmed by a manual run):** 180 of 240 pieces done, 0 differing values and 0 parity failures (11 parity pieces checked). Finished groups: all six `s` groups (20 and 40 years) show 0 seeds with an ESP year; the `f-20` groups show 175 (ref), 434 (adv) and 432 (str) seeds with an ESP year, with 0 differing values. Not yet confirmed that these lie only on part F's already-corrected bound points (116-125); the call traces in the collected result say (README line 33). The three `f-*-40` groups are at 0/20; `esp-check-f-ref-40-1-100` and `esp-check-f-ref-40-101-200` were pushed at 15:27 UTC (4 pieces, about 9.2 h each). Pace in seconds per seed: s-20 119, s-40 256, f-20 157, f-40 330. About 138 notebook-hours left, about 2.9 days at two at a time, so finishing around Dec 13. The scheduled task is still enabled and its last run succeeded. PR 258 (download retries after two slices failed in setup on an HTTP 500) is merged. When it prints ALL DONE (or HALT): `python3 audits/s103/esp-full/kaggle/manage.py --collect audits/s103/esp-full/results`, write the record (dated note on the part-2 audit, section 6), delete the scheduled task, and close D43.
-- **Oracle (fallback, idle).** Duke's Oracle account (home region Chicago) has an `esp-check` network and an `esp-check` storage bucket with a write link and a read link (expire Jan 14, 2027); no machine: ARM capacity was out in all three Chicago domains for two hours (Nov 30). `audits/s103/esp-full/run.sh` and its README run the whole check on one always-on machine. The API key Duke pasted was held only in that session's scratch folder; Duke is asked to delete it (fingerprint 6b:48:...).
+## What changed today (Dec 16, planning session)
+- The "ESP check on Kaggle" scheduled task is **disabled** (it still fired every 3 hours after the check ended); delete it once S103c is recorded.
+- PLAN.md: S106 and S111 rows marked done (both were finished Nov 28-29 but still read as waiting); new row S103c.
+- The ledger was last synced Nov 30 (the Dec 10 handoff did not sync it); S103c syncs it.
 
 ## Decisions waiting
-- **D43** answered by Duke (Nov 30): run it, on Kaggle (see In flight). **D40** (where big studies run): Kaggle in use for this check; Oracle set up but out of capacity.
+- **D43** (run it on Kaggle; Duke, Nov 30): closes with S103c. **D40** (where big studies run): Kaggle ran this check without incident; Duke may close it (Kaggle for no-cost checks at his risk, RunPod for paid work with a cost decision first) or leave it open.
+- Duke's own items, none blocking: S105 (GitHub ticket), S12 (pick visuals), S89 (Reddit posts), S13 part 3 (Grok's prompted reply), delete the Oracle API key (fingerprint 6b:48:...).
 
-## Next step
-**S109** (sonnet, low): mirror the repositories into GitLab; nothing blocks it. S111 (old-session survey) follows.
+## Next steps (research side, then NEEC)
+1. **S103c** (opus, high): close D43 as in the PLAN row. If points outside 116-125 are reached: rerun only those with `S103_ESPFIX=1` (part 2's method; about 17 minutes per point per 40-year folder, four at once) and add dated notes to the round-2 robustness and financed reports. Also confirm compassionism-simulation PRs 193 and 201 are merged.
+2. **S109** (sonnet, low): GitLab pull mirrors (Duke clicks; Claude writes the steps and checks each mirror's latest commit).
+3. **S25** (opus, high; one paper per session): abstracts, then bodies, on the release figures. Nothing blocks it (S24, S46, S7, S65 done).
+4. **S43** (sonnet, medium), **S42** (sonnet, medium), **S44** (opus, high: fresh-eyes review; fold in S49's US spelling), **S45** (sonnet, medium), **S15-S16** (sonnet, medium; Duke submits to CoMSES).
+5. **S8** (sonnet, low): hand back to NEEC; then N-S70, N-S71, N-S72, N-S42, N-S44, N-S73, N-S43, N-S49, S26 as the NEEC ledger orders them. S19-S22 stay optional.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -34,3 +35,4 @@
 - Old engines lack the logging hooks `patch.py`/`patch_esp.py` used; both now skip them when absent.
 - A pgrep waiter whose pattern appears in its own command line never ends.
 - compassionism-simulation's clone fetches `main` only; commits from unmerged PR branches (e.g. `4e9d841`) need `git fetch origin refs/pull/N/head`.
+- The Dec 16 results commit (`958f6e4`) put literal `\n` and the session-URL trailer in its message, against CLAUDE.md; it is merged and stays (no history rewrites). Write messages with real line breaks (a heredoc or `-F file`) and no URL.
