@@ -1,0 +1,1 @@
+4 cores, 31 GB, x86_64, Intel(R) Xeon(R) CPU @ 2.20GHz; node v22.22.0; research-update 5c89c2bc82abdd380e5c7d19224d8e4c139bbfcb

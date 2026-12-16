@@ -1,0 +1,8 @@
+[2026-12-14T03:29:32Z] ESP-CHECK start: 4 cores, 31 GB, x86_64, Intel(R) Xeon(R) CPU @ 2.20GHz; node v22.22.0; research-update 5c89c2bc82abdd380e5c7d19224d8e4c139bbfcb
+[2026-12-14T03:31:11Z] ESP-CHECK ok m-ref-20.201-225 (99 s; 0 seeds with an ESP year)
+[2026-12-14T03:31:11Z] ESP-CHECK parity passed: the published main rows (Reference, 20 years) reproduced exactly
+[2026-12-14T05:46:22Z] ESP-CHECK ok f-str-40.201-225 (8111 s; 25 seeds with an ESP year)
+[2026-12-14T07:55:26Z] ESP-CHECK ok f-str-40.226-250 (7744 s; 25 seeds with an ESP year)
+[2026-12-14T10:01:57Z] ESP-CHECK ok f-str-40.251-275 (7591 s; 25 seeds with an ESP year)
+[2026-12-14T12:08:50Z] ESP-CHECK ok f-str-40.276-300 (7613 s; 25 seeds with an ESP year)
+[2026-12-14T12:08:50Z] ESP-CHECK all pieces done
