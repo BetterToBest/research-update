@@ -362,6 +362,13 @@ Two AI systems with web access answered the audit prompt (`audits/2026-11-s39-s5
 
 Sections (line): In plain words 5 · Checks against the reports and code 13 · A. S55's design and statistics 32 · B. S39 and the price rule 50 · C. Inequality, concentration and power 72 · D. The baseline 91 · E. The six planned improvements 99 · F. Fair presentation 103 · Ledger decisions filed (defaults proceed) 114 · Sources opened 119
 
+## 2026-12-16-s112-sizing.md (29 lines)
+S112: sizing the two full-seed ESP checks still open (Dec 16, 2026)
+
+Two studies have the ESP detector checked on seeds 1-2 only: the supply study (all rows except 47-51; rows 47-51 were rerun corrected) and the round-2 screen (seeds 3-40).
+
+Sections (line): Summary 3 · 1. Engines and commands 6 · 2. Measured cost (session machine, 4 cores, one  11 · 3. Plan (no cost; D44/D45: Kaggle first, then Or 21 · 4. Not done this session 27
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 

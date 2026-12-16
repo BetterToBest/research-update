@@ -1,26 +1,21 @@
-# Handoff (Dec 16, 2026): S109 confirmed done (GitLab mirrors)
+# Handoff (Dec 16, 2026): S112 sizing done, runs not started
 
 ## Step status
-**S103c done.** The Kaggle check's reached engine calls are part F's least-favourable bound points 116-125 only, already corrected in part 2. Three checks: the reached call set in each folder equals the bound points part 2 found reached; the seeds reached per call equal part 2's 500-seed counts at the matching point in all six folders; and points 116-125 rerun alone here (seeds 1-50, every folder) match the Kaggle log line for line (9,947 lines, pool to full precision, none unexplained). No rerun was needed and no figure moves. Readings: no ESP year on any seed. 63.2 million values compared, 0 differing (the earlier "20.5 million" was one environment's share). Record: `audits/2026-11-29-s103-part2-audit.md` section 6 (Dec 16 note, no longer a draft); tools and outputs `audits/s103/esp-full/map/`.
-Still unchecked on every seed (stated in their reports' notes): the supply study's rows other than 47-51, and the round-2 screen's seeds 3-40.
+**S112 partly done.** Sized both open full-seed ESP checks on the session machine (`audits/2026-12-16-s112-sizing.md`): the round-2 screen's seeds 3-40 are about 39 core-hours (one Kaggle batch); the supply study's other rows, six folders, seeds 1-500, about 440 core-hours (about 110 hours on 4 cores, ten or eleven 12-hour batches; the 40-year half is an estimate). Engines are fetched by full commit id: supply `aa2a4e0c5b4a2b425596f4728051bd2d3cbcbdde`, screen `8b96cdd1c6c14c0bef834ccc8a0144cf86036098`. Nothing has run yet. Remaining: extend the Kaggle slice manager (`audits/s103/esp-full/kaggle/`) with a job table for these two studies, parity first, then run screen, supply 40-year, supply 20-year.
 
 ## What shipped
-- compassionism-simulation PR 202: dated note on the round-2 robustness report (its "seeds 1 and 2" sentence superseded), merged `02fe302`.
-- research-update PR 262 (merged `f9dae1a`): the audit note, PLAN row S103c done, the mapping tools.
-- PRs 193 and 201 in compassionism-simulation confirmed merged (`7d4048c`, `0d10e44`); 199 and 200 too.
+- research-update PR for the sizing note, PLAN row 25ze and the S112 section (see the merge below).
 
 ## In flight
-Nothing. The "ESP check on Kaggle" scheduled task is disabled but not deleted: auto mode refused the delete. Duke can delete it in Claude Code's scheduled tasks list.
+Nothing. The "ESP check on Kaggle" scheduled task is disabled but not deleted (auto mode refuses the delete; Duke can delete it).
 
 ## Decisions waiting
-- **D43** closed (Kaggle ran it; logged in the ledger). **D40** (where big studies run): still open; Kaggle ran this no-cost check without incident, so Duke may close it (Kaggle for no-cost checks at his risk, RunPod for paid work with a cost decision first) or leave it open.
-- Duke's own items, none blocking: S105 (GitHub ticket), S12 (pick visuals), S89 (Reddit posts), S13 part 3 (Grok's prompted reply), delete the Oracle API key (fingerprint 6b:48:...).
+- D44 and D45 answered Dec 16 (Kaggle first, then Oracle free, then RunPod; paid work needs a cost decision). D40 is superseded by them.
+- Duke's own items, none blocking: S105, S12, S89, S13 part 3, delete the Oracle API key (fingerprint 6b:48:...).
 
-## Next steps (research side, then NEEC)
-1. **S112** (sonnet, medium; in the ledger, not yet in PLAN.md: add its section first): the still-unchecked full-seed checks (the supply study's other rows; the round-2 screen's seeds 3-40) on the no-cost route.
-2. **S25** (opus, high; one paper per session): abstracts, then bodies, on the release figures. Nothing blocks it.
-3. **S43**, **S42** (sonnet, medium), **S44** (opus, high: fresh-eyes review; fold in S49's US spelling), **S45**, **S15-S16** (sonnet, medium; Duke submits to CoMSES).
-4. **S8** (sonnet, low): hand back to NEEC; then N-S70, N-S71, N-S72, N-S42, N-S44, N-S73, N-S43, N-S49, S26 as the NEEC ledger orders them. S19-S22 stay optional.
+## Next steps
+1. **S112** again (sonnet, medium): build the job table and start the screen batch.
+2. **S25** (opus, high; one paper per session), then **S43**, **S42**, **S44**, **S45**, **S15-S16**, **S8**, then NEEC steps as its ledger orders.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
