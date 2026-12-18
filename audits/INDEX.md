@@ -369,6 +369,13 @@ Two studies have the ESP detector checked on seeds 1-2 only: the supply study (a
 
 Sections (line): Summary 3 · 1. Engines and commands 6 · 2. Measured cost (session machine, 4 cores, one  11 · 3. Plan (no cost; D44/D45: Kaggle first, then Or 21 · 4. Not done this session 27
 
+## 2026-12-17-rerun-checklist.md (40 lines)
+Without the old results repository: what to rerun on Kaggle and what to regenerate (Dec 17, 2026)
+
+GitHub has not reinstated `BetterToBest/compassionism-sim-results` (disabled Nov 26) and is not expected to.
+
+Sections (line): The short answer 5 · 1. Running now on Kaggle: S112 (the ESP check on 8 · 2. Deposit the results made since the recovery ( 17 · 3. Optional clean-up (session machine, minutes e 24 · 4. Probably nothing, but worth one look 29 · 5. Not recovery work: future runs 33 · 6. Duke's items 36
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 

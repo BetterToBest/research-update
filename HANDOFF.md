@@ -17,7 +17,8 @@
 
 ## Next steps
 1. **S112** again (sonnet, medium): check `manage.py` progress; collect and write up when ALL DONE.
-2. **S25** (opus, high; one paper per session), then **S43**, **S42**, **S44**, **S45**, **S15-S16**, **S8**, then NEEC steps as its ledger orders.
+2. **S113** (sonnet, high) once S112 is ALL DONE: the rerun and regeneration checklist, `audits/2026-12-17-rerun-checklist.md` (GitHub has not reinstated the results repository; every cited folder is already recovered).
+3. **S25** (opus, high; one paper per session), then **S43**, **S42**, **S44**, **S45**, **S15-S16**, **S8**, then NEEC steps as its ledger orders.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
