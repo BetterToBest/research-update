@@ -1,1 +1,0 @@
-{"doc":"hub","add_steps":[{"id":"S109","t":"Mirror every repository into GitLab (D41)","s":"done","doneAt":"Nov 28","phase":"Results recovery"}],"log":"S109 confirmed done Dec 16: 8 pull mirrors; 7 equal GitHub main, research-update lags a sync"}

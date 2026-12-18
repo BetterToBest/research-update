@@ -23,6 +23,8 @@ Method and cost: `audits/2026-12-16-s112-sizing.md`. Code: `audits/s103/esp-full
 2. **The Kaggle token** is not in any file. It is added by the session environment's network proxy for `www.kaggle.com`. The new account's environment needs the same credential saved (use `request_credential` for host `www.kaggle.com`, Kaggle username `bettertobestresearch`), or `manage.py` and `make.py` cannot read or push notebooks. The already-pushed notebooks keep running on Kaggle regardless.
 3. If the old scheduled task is still listed and the new owner has made their own, disable the old one so two managers do not both push (a duplicate push of the same slice gets an `-r2` name and wastes Kaggle hours).
 
+**Update Dec 18:** the new owner's scheduled task exists (same name, every 3 hours, environment "Better To Best research", which allows www.kaggle.com). It still needs the Kaggle credential saved on that environment and the environment selected in Project settings (step S115). The session environment is the built-in one until then and blocks www.kaggle.com (HTTP 403 from the proxy).
+
 ## 4. How to check and drive it
 ```bash
 git clone --depth 1 https://github.com/BetterToBest/research-update

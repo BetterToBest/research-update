@@ -22,14 +22,14 @@ Do these in order, then stop. Start no new work.
    - **Pitfalls:** what went wrong or nearly did.
    If the step changed the plan, edit PLAN.md too (its section and the Order table). Commit and merge.
 
-3. **Sync the ledger** (artifact https://claude.ai/artifact/F1hceP6XEfPQ1pf6Sw1Ki8). Load the ArtifactData tool (ToolSearch "ArtifactData").
+3. **Sync the ledger** (artifact https://claude.ai/artifact/WzeHQJWsPmY1yksiwPkvHF, slug `f2e56472-03b6-43d0-9219-60e53cc4703a`; the old ledger F1hceP6XEfPQ1pf6Sw1Ki8 is archived and no longer written). Load the artifact tools (ToolSearch "db_write db_get"). Projects are `hub` (this plan), `neec`, `portal`, `xcents`; each keeps `<key>-items`, `<key>-meta/state`, `<key>-sessions`.
    - First apply any files in `ledger-sync/` (oldest first), then delete them in the HANDOFF commit.
-   - Read collection `projects`, document `hub` (or `neec` for an N step). Then ONE `update`, pinned with `if_version`, changing only:
-     - `steps`: the step's `s` to "done" (or "doing"/"blocked") and `doneAt` like "Oct 29"; new steps as {id, t, d, s: "todo", phase}, ids from `seq.S`, then raise `seq.S`.
-     - `decisions`: new ones as {id, q, opts, def, sel: def, conf: false, why}; ids from `seq.D`, then raise `seq.D`. `why` says what the default does if Duke does not answer.
-     - `issues`: new ones as {id, title, items: [{d: false, t}], conf: false, gh: ""}; ids from `seq.I`.
-     - `next`: the next five step IDs from the Order table; `left`: one paragraph on where things stand; `log`: prepend {t: <epoch ms>, m: "<ID> done: <one line>"}, keep 15; `updated`: like "Oct 29".
-   - If the tool is missing or the write fails twice, write the same change as JSON to `ledger-sync/<YYYY-MM-DD>-<ID>.json` ({doc, set: {...}, add_steps: [...], add_decisions: [...], add_issues: [...], log}) and commit it; the next Chat or session applies it.
+   - Read the documents you change with `db_get` (`hub-items/<ID>`, `hub-meta/state`), then ONE `db_write` with `ifVersion` on every existing document:
+     - the step (`hub-items/<ID>`): `status` "done" / "doing" / "blocked" and `closed` like "2026-12-18"; new steps as full documents (copy an existing one: kind, id, title, detail, owner, phase, model, effort, status, order, links, features, notes, private); a done step stays as it is (the page lists it under Archive).
+     - issues: set `status` "resolved" and `closed` for fixed ones; new issues as {kind: "issue", id, title, detail, severity: high|med|low, status: "open", links, private: false, notes, source}. New decisions as {kind: "decision", id, title, detail, options: [{label, detail, by: "claude"}], defaultIndex: 0, choice: null, status: "open", neededBy, links}; the default says what happens if Duke does not answer. Take the next id by reading `hub-items`.
+     - `hub-meta/state`: `next` {step, model, effort, why} (the next Code step from the Order table), `handoff` (one paragraph on where things stand), `lastSync` "<ID> · <date>".
+     - a log line: `hub-sessions/<date>-<ID>` {date, step, model, effort, where: "Code", outcome, pr, merged, note, usage: ""}.
+   - If the tools are missing or the write fails twice, print and commit the same change as a ledger-sync block in `ledger-sync/<YYYY-MM-DD>-<ID>.json`: {"project": "hub", "steps": {"S112": "doing"}, "resolved": ["I24"], "newIssues": [{"title", "detail", "severity", "links": []}], "questions": [{"title", "detail", "options": [{"label", "detail"}]}], "next": {"step", "model", "effort", "why"}, "handoff": "...", "session": "S112", "date": "2026-12-18", "model", "effort", "outcome", "pr": 123, "merged": true, "note": "..."}. Duke pastes it under Sessions, Import from Code; or the next session applies it.
 
 4. **Print, as the last thing in the reply,** exactly this block, filled in:
 

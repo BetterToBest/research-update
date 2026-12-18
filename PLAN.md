@@ -118,6 +118,11 @@ Finished rows are shortened here; their full notes (dates, pull requests, result
 | 37 | S19-S22 | Comparison items (optional; the comparison stays frozen). S19 after S48, from S53's series, no new run; S21's question is answered by S47's wOut reading | opus | medium | S7 |
 | 38 | S8 | Hand back to NEEC | sonnet | low | S7, S25, S44; S65 (D18) |
 | 39 | N-S70, N-S71, N-S72, N-S42, N-S44, N-S73, N-S43, N-S49, then S26 | NEEC v2 and v2.1, as the NEEC ledger orders them | opus | high | S8 |
+| 40 | S114 | Wire every repository to the new ledger (Dec 18); archive the old one | sonnet | medium | |
+| 40a | S115 | **Duke:** select the environment "Better To Best research" and save the Kaggle credential, so the S112 check-in can run | you | | |
+| 40b | S116 | Slim PLAN.md and HANDOFF.md to the open steps (move finished rows to PLAN-done.md) | sonnet | medium | S114 |
+| 40c | S117 | A public table of every headline figure and its basis, checked in CI | sonnet | high | S44 (can start earlier) |
+| 40d | S118 | An outside-expert review pack (questions, replication command, audit trail) | opus | high | S44, S15 |
 
 ## Steps
 
@@ -1015,3 +1020,19 @@ Read NormativeEvaluation's CLAUDE.md and STATE.md; the step text is in the ledge
 
 ### S112 · Full-seed ESP checks still open
 Opened Dec 16 (ledger). Close the two checks the S103 notes still list as seed 1-2 only: the supply study (`s82-v6-*-aa2a4e0`, rows other than 47-51) and the round-2 screen (`s70-screen-{s,f}-8b96cdd`, seeds 3-40). Method and cost: `audits/2026-12-16-s112-sizing.md`. Order: screen (one batch), supply 40-year folders, supply 20-year folders. Reuse `audits/s103/esp-full/kaggle/` with a job table for these studies; every piece must first reproduce the published values. Seeds with an ESP year outside the corrected rows are rerun with `S103_ESPFIX=1`, with dated notes on the reports. Free routes only; any paid run needs a ledger decision first.
+
+
+### S114 · Wire every repository to the new ledger
+Opened Dec 18. The new ledger is https://claude.ai/artifact/WzeHQJWsPmY1yksiwPkvHF (slug `f2e56472-03b6-43d0-9219-60e53cc4703a`; projects `hub`, `neec`, `portal`, `xcents`). research-update already points at it (CLAUDE.md, end-session skill, ledger-sync README). Remaining: compassionism-simulation `.claude/commands/handoff.md` and CLAUDE.md, NormativeEvaluation CLAUDE.md and STATE.md (and its newest handoff pointer), portal CLAUDE.md if it names the ledger. One pull request per repository, merged once checks pass. Test: `/start-session S112` and `/end-session` against the new ledger on a dry run. Never write to the old ledger.
+
+### S115 · Environment and Kaggle credential (Duke)
+Opened Dec 18. Project settings, Cloud environment: choose "Better To Best research" (allows www.kaggle.com). Save the Kaggle API token for www.kaggle.com on it as a network secret (user bettertobestresearch); never paste it in chat. Disable the old account's "ESP check on Kaggle (S112)" task if it is still listed. The new scheduled task is "ESP check on Kaggle (S112)" (every 3 hours at minute 20, a fresh session each time); change the cadence with ledger decision D46.
+
+### S116 · Slim PLAN.md and HANDOFF.md
+Opened Dec 18. Move finished rows of the Order table and finished step sections to PLAN-done.md; keep open steps only; rebuild the INDEX files (`python3 tools/make_index.py`). Move text, never reword it. Keep HANDOFF.md under 60 lines.
+
+### S117 · Table of headline figures and their basis
+Opened Dec 18 (suggested). One page and one data file on the Hub listing each headline figure with its basis class; a CI check that fails when a figure on a page has no row. Start from `data/claims.csv`; reader-codes rules apply to the page.
+
+### S118 · Outside-expert review pack
+Opened Dec 18 (suggested). One page for outside reviewers: the few questions that matter most, the one-command replication, the audit trail, where to send comments; plus a short list of suitable reviewers or venues for Duke to approve before anything is sent. Nothing is sent without Duke.
