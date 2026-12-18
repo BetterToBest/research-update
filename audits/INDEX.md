@@ -376,6 +376,13 @@ GitHub has not reinstated `BetterToBest/compassionism-sim-results` (disabled Nov
 
 Sections (line): The short answer 5 · 1. Running now on Kaggle: S112 (the ESP check on 8 · 2. Deposit the results made since the recovery ( 17 · 3. Optional clean-up (session machine, minutes e 24 · 4. Probably nothing, but worth one look 29 · 5. Not recovery work: future runs 33 · 6. Duke's items 36
 
+## 2026-12-18-expert-review-pack.md (24 lines)
+Outside-expert review pack: what exists, what is missing, where to send it (S118)
+
+Written Dec 18, 2026.
+
+Sections (line): What already exists 5 · What is missing for a reviewer who has never see 8 · Where such a model can be reviewed (to approve b 15 · How to do it (order) 20
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
