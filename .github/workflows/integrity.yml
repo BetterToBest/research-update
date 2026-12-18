@@ -1,0 +1,18 @@
+name: integrity
+# Checks only (step S120): reads the results manifest and asks doi.org whether each record resolves.
+# It never downloads or recomputes study results.
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+  pull_request:
+    paths: ['tools/check_manifest.py', '.github/workflows/integrity.yml']
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the results manifest on main
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/BetterToBest/compassionism-simulation/main/data/results-manifest.json -o /tmp/results-manifest.json
+          python3 tools/check_manifest.py /tmp/results-manifest.json --online

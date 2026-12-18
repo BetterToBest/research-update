@@ -191,10 +191,10 @@ Opened Dec 18 (suggested). One page for outside reviewers: the few questions tha
 
 
 ### S119 · Status line for the Kaggle run
-Opened Dec 18 (suggested). The check-in session writes `audits/s103/esp-full/s112/STATUS.md` (pieces done of 158, values compared, differing values, finish estimate, date) and pushes it in a pull request only when a piece finished since the last write. Reads Kaggle state through manage.py; no workflow.
+Opened Dec 18 (suggested). **Done Dec 18:** `audits/s103/esp-full/s112/status.py` turns manage.py output into `STATUS.md` (exit 10 when unchanged). The check-in task writes it at most once a day. The check-in session writes `audits/s103/esp-full/s112/STATUS.md` (pieces done of 158, values compared, differing values, finish estimate, date) and pushes it in a pull request only when a piece finished since the last write. Reads Kaggle state through manage.py; no workflow.
 
 ### S120 · Scheduled integrity check in CI
-Opened Dec 18 (suggested). A workflow that only checks: `data/results-manifest.json` parses, every folder entry has hashes and a deposit DOI, every URL in reader pages and the manifest answers. Never downloads or recomputes study results (CLAUDE.md, Nov 27 rule). Weekly schedule.
+Opened Dec 18 (suggested). **Done Dec 18:** `tools/check_manifest.py` and `.github/workflows/integrity.yml` (weekly, checks only); its first run found 14 malformed archive hashes in the manifest, fixed in compassionism-simulation (separate pull request). A workflow that only checks: `data/results-manifest.json` parses, every folder entry has hashes and a deposit DOI, every URL in reader pages and the manifest answers. Never downloads or recomputes study results (CLAUDE.md, Nov 27 rule). Weekly schedule.
 
 ### S121 · OSF timestamps (Duke)
 Opened Dec 18 (suggested). Register each file in `prereg/` (and its amendments) on OSF so the dates are independent of GitHub. Needs Duke's OSF login; Claude prepares the list and the links to add afterwards.
