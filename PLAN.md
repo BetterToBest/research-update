@@ -43,7 +43,10 @@ Only open steps and the recent block of results-recovery steps are here (Dec 18,
 | 40a | S115 | **Duke:** select the environment "Better To Best research" and save the Kaggle credential, so the S112 check-in can run | you | | |
 | 40b | S116 | Slim PLAN.md and HANDOFF.md to the open steps (move finished rows to PLAN-done.md) | sonnet | medium | S114 |
 | 40c | S117 | A public table of every headline figure and its basis, checked in CI | sonnet | high | S44 (can start earlier) |
-| 40d | S118 | An outside-expert review pack (questions, replication command, audit trail) | opus | high | S44, S15 |
+| 40d | S118 | An outside-expert review pack (questions, replication command, audit trail); first plan written Dec 18: `audits/2026-12-18-expert-review-pack.md` | opus | high | S44, S15 |
+| 40e | S119 | A status line for the Kaggle run in the repository (progress file updated by the check-in, no new workflow) | sonnet | low | S115 |
+| 40f | S120 | Scheduled integrity check in CI: results manifest and its hashes are well-formed, every cited deposit and link resolves (checks only, no study computing) | sonnet | medium | S114 |
+| 40g | S121 | **Duke:** register the preregistrations with timestamps on OSF (needs your OSF login); then Claude adds the links | you | | |
 
 ## Steps
 
@@ -186,3 +189,12 @@ Opened Dec 18 (suggested). One page and one data file on the Hub listing each he
 ### S118 · Outside-expert review pack
 Opened Dec 18 (suggested). One page for outside reviewers: the few questions that matter most, the one-command replication, the audit trail, where to send comments; plus a short list of suitable reviewers or venues for Duke to approve before anything is sent. Nothing is sent without Duke.
 
+
+### S119 · Status line for the Kaggle run
+Opened Dec 18 (suggested). The check-in session writes `audits/s103/esp-full/s112/STATUS.md` (pieces done of 158, values compared, differing values, finish estimate, date) and pushes it in a pull request only when a piece finished since the last write. Reads Kaggle state through manage.py; no workflow.
+
+### S120 · Scheduled integrity check in CI
+Opened Dec 18 (suggested). A workflow that only checks: `data/results-manifest.json` parses, every folder entry has hashes and a deposit DOI, every URL in reader pages and the manifest answers. Never downloads or recomputes study results (CLAUDE.md, Nov 27 rule). Weekly schedule.
+
+### S121 · OSF timestamps (Duke)
+Opened Dec 18 (suggested). Register each file in `prereg/` (and its amendments) on OSF so the dates are independent of GitHub. Needs Duke's OSF login; Claude prepares the list and the links to add afterwards.
