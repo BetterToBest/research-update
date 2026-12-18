@@ -31,6 +31,8 @@ git clone --depth 1 https://github.com/BetterToBest/research-update
 python3 research-update/audits/s103/esp-full/s112/manage.py --dry   # status only, pushes nothing
 python3 research-update/audits/s103/esp-full/s112/manage.py         # status, and pushes the next slices if a slot is free
 ```
+- **Status file (S119):** run `python3 audits/s103/esp-full/s112/manage.py | tee /tmp/manage.out`, then `python3 audits/s103/esp-full/s112/status.py /tmp/manage.out audits/s103/esp-full/s112/STATUS.md`. Exit 0 = the pieces-done count changed; commit `STATUS.md` in a pull request (branch `claude/s112-status`) only if the last commit touching it on main is more than 20 hours old. Exit 10 = unchanged; do nothing.
+- A 403 from `www.kaggleusercontent.com` (log files) is a network limit of the environment: say so once and carry on with what loaded.
 - Exit 3 (a line starting `HALT`): a piece has a differing value, a parity failure, or a range has failed four times with nothing saved. Nothing more is pushed. Do not push around it; read the progress log of the notebook named in the message.
 - `ALL DONE`: every piece is done. Then `manage.py --collect DIR` writes every state file, log and result file into `DIR`.
 - The script needs only Python 3 and the proxy-added Kaggle token.
