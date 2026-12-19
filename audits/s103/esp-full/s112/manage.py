@@ -31,14 +31,21 @@ kind = lambda f: f if f.startswith("scr") else "sup-" + f.split("-")[2]
 starts = lambda f: STARTS[f[:3]]
 HI = lambda f: 40 if f.startswith("scr") else 500
 
-ks = [k["ref"].split("/")[1] for k in get(f"/kernels/list?user={USER}&search=esp-s112&pageSize=100")]
+ks, page = [], 1
+while True:   # every page: a single page of 100 can hide notebooks and make finished pieces look unfinished
+    got = get(f"/kernels/list?user={USER}&search=esp-s112&pageSize=100&page={page}")
+    ks += [k["ref"].split("/")[1] for k in got]
+    if len(got) < 100 or page >= 10: break
+    page += 1
+ks = sorted(set(ks))
 pat = re.compile(r"^esp-s112-(scr-[sf]|sup-(?:ref|adv|str)-(?:20|40))-(\d+)-(\d+)(?:-r(\d+))?$")
-done, running, failed_empty, halt, logs, files = {}, {}, {}, [], {}, {}
+done, running, failed_empty, halt, logs, files, stat = {}, {}, {}, [], {}, {}, {}
 for slug in sorted(ks):
     m = pat.match(slug)
     if not m: continue
     f, a, b = m.group(1), int(m.group(2)), int(m.group(3))
-    st = get(f"/kernels/status?userName={USER}&kernelSlug={slug}").get("status", "").lower()
+    st = get(f"/kernels/status?userName={USER}&kernelSlug={slug}").get("status", "").lower().split(".")[-1]
+    stat[slug] = st
     if st in ("queued", "running"): running[slug] = (f, a, b); continue
     out = get(f"/kernels/output?userName={USER}&kernelSlug={slug}"); n = 0; files[slug] = out.get("files", [])
     for x in files[slug]:
@@ -51,6 +58,7 @@ for slug in sorted(ks):
         elif name.endswith("progress.log"):
             logs[slug] = fetch(x["url"]).decode()
             if "PARITY FAILED" in logs[slug]: halt.append(f"{slug}: parity failed (this Kaggle machine does not reproduce the published values)")
+    stat[slug] += f" pieces={n}"
     if n == 0: failed_empty[(f, a, b)] = failed_empty.get((f, a, b), 0) + 1
 for rng, k in failed_empty.items():
     if k >= 4: halt.append(f"range {rng} failed {k} times with no piece saved")
@@ -63,6 +71,7 @@ for kd in SPS:
     xs = [r["seconds"] / WIDTH[f[:3]] for (f, s), r in done.items() if f in FOLDERS and kind(f) == kd and r["check"]["values"] > 0]
     if len(xs) >= 2: SPS[kd] = statistics.median(xs)
 
+print(f"notebooks seen {len(ks)}; per notebook: " + "; ".join(f"{k.replace('esp-s112-','')} {v}" for k, v in sorted(stat.items())))
 print(f"pieces done {len(done_p)} of {sum(len(starts(f)) for f in FOLDERS)}; running: {', '.join(running) or 'none'}; pace s/seed: " + ", ".join(f"{k} {v:.0f}" for k, v in SPS.items()))
 for f in FOLDERS:
     rs = [r for (g, s), r in done.items() if g == f]
