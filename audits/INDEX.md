@@ -383,6 +383,13 @@ Written Dec 18, 2026.
 
 Sections (line): What already exists 5 · What is missing for a reviewer who has never see 8 · Where such a model can be reviewed (to approve b 15 · How to do it (order) 20
 
+## 2026-12-19-hub-review-part1.md (21 lines)
+Hub v2 fresh-eyes review, part 1: the automated pass (S44)
+
+Dec 19, 2026.
+
+Sections (line): Checked and clean 5 · Found 12 · Not done in this part 18
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
