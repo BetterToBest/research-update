@@ -47,6 +47,7 @@ Only open steps and the recent block of results-recovery steps are here (Dec 18,
 | 40e | S119 | A status line for the Kaggle run in the repository (progress file updated by the check-in, no new workflow) | sonnet | low | S115 |
 | 40f | S120 | Scheduled integrity check in CI: results manifest and its hashes are well-formed, every cited deposit and link resolves (checks only, no study computing) | sonnet | medium | S114 |
 | 40g | S121 | **Duke:** register the preregistrations with timestamps on OSF (needs your OSF login); then Claude adds the links | you | | |
+| 40h | S122 | **Duke:** after the Kaggle study and the paper bodies are settled, upload the corrected paper PDFs to Academia and paste the new links; Claude prepares the PDFs, a changed-papers checklist and the link table | you | | S112 ALL DONE; S25; S44 |
 
 ## Steps
 
@@ -198,3 +199,6 @@ Opened Dec 18 (suggested). **Done Dec 18:** `tools/check_manifest.py` and `.gith
 
 ### S121 · OSF timestamps (Duke)
 Opened Dec 18 (suggested). Register each file in `prereg/` (and its amendments) on OSF so the dates are independent of GitHub. Needs Duke's OSF login; Claude prepares the list and the links to add afterwards.
+
+### S122 · Academia upload (Duke)
+Once the study is complete and every paper carries its final figures, Duke uploads each corrected PDF to Academia in place of the earlier copy. Claude first rebuilds the PDFs (research rule: PDFs follow the HTML), lists which of the 23 papers in research-hub `data/publications.csv` changed, and prepares a table for the new links, which then go into the publications page.
