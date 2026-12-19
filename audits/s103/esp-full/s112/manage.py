@@ -33,9 +33,9 @@ HI = lambda f: 40 if f.startswith("scr") else 500
 
 ks, page = [], 1
 while True:   # every page: a single page of 100 can hide notebooks and make finished pieces look unfinished
-    got = get(f"/kernels/list?user={USER}&search=esp-s112&pageSize=100&page={page}")
-    ks += [k["ref"].split("/")[1] for k in got]
-    if len(got) < 100 or page >= 10: break
+    got = get(f"/kernels/list?user={USER}&pageSize=100&page={page}")   # no search term: the search index lags behind new notebooks, so a running one can be missing from a search
+    ks += [k["ref"].split("/")[1] for k in got if k["ref"].split("/")[1].startswith("esp-s112-")]
+    if len(got) < 100 or page >= 30: break
     page += 1
 ks = sorted(set(ks))
 pat = re.compile(r"^esp-s112-(scr-[sf]|sup-(?:ref|adv|str)-(?:20|40))-(\d+)-(\d+)(?:-r(\d+))?$")
@@ -99,6 +99,14 @@ while slots > 0 and remaining:
         if g == f and x == a + WIDTH[f[:3]] * len(take) and len(take) < n: take.append((g, x))
     lo, hi = take[0][1], take[-1][1] + WIDTH[f[:3]] - 1; base = f"esp-s112-{f}-{lo}-{hi}"; slug = base; r = 1
     while slug in ks: r += 1; slug = f"{base}-r{r}"
+    try: st = get(f"/kernels/status?userName={USER}&kernelSlug={slug}").get("status", "").lower().split(".")[-1]
+    except urllib.error.HTTPError as e:
+        if e.code != 404: raise
+        st = ""
+    if st:   # Kaggle has a notebook of this name that the list did not show (a new or running one): never push over it
+        print(f"skip {slug}: exists on Kaggle with status '{st}' but was not in the list; counted as busy, read on the next run")
+        remaining = [p for p in remaining if p not in take]; ks.append(slug); slots -= 1
+        continue
     print(("would push " if DRY else "push ") + f"{slug} ({len(take)} pieces, about {SPS[kind(f)] * WIDTH[f[:3]] * len(take) / 3600:.1f} h)")
     if not DRY:
         print(subprocess.run([sys.executable, f"{HERE}/make.py", f"{lo}-{hi}", f, LIMIT, slug], capture_output=True, text=True).stdout.strip()[:300])
