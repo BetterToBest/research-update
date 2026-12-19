@@ -101,7 +101,7 @@ while slots > 0 and remaining:
     while slug in ks: r += 1; slug = f"{base}-r{r}"
     try: st = get(f"/kernels/status?userName={USER}&kernelSlug={slug}").get("status", "").lower().split(".")[-1]
     except urllib.error.HTTPError as e:
-        if e.code != 404: raise
+        if e.code not in (403, 404): raise   # Kaggle answers 403 or 404 for a notebook that does not exist
         st = ""
     if st:   # Kaggle has a notebook of this name that the list did not show (a new or running one): never push over it
         print(f"skip {slug}: exists on Kaggle with status '{st}' but was not in the list; counted as busy, read on the next run")
