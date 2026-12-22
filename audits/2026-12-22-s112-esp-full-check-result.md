@@ -20,7 +20,14 @@ Counts are from the manager's final run (`manage.py`, ALL DONE, exit 0). Overlap
 ## Integrity
 `manage.py --collect` gathered all 28 notebooks. In each, the result archive's `SHA256SUMS` verifies (28 of 28 pass; none failed). Each notebook's parity check (first piece reproduces the published values exactly) passed.
 
+## The corrected rerun (Dec 22, 2026, session machine)
+The detector's "row 0" is the first row of the second sub-run (rows 52-230), not row 0 of the study: the row reached is **row 59, "wages follow 0.75 of programme inflation, never made up, backed share 0"** (`B.w0.75.c0.a0`), at 40 years, seed 79, in Adverse (years 37 and 38) and Stress (year 37). It is a different row from the already corrected rows 47-51 (wages following 0.5).
+- Reproduced on the study's engine (`aa2a4e0`, S103 patches, Node 22.22.0): seed 79 over rows 52-230 logs the same years; row 0 alone and rows 0-46 do not reach it.
+- Rerun on all 500 seeds, with and without `S103_ESPFIX=1`, 40 years, `--rows=59-59`, both environments: exactly one seed (79) differs in each. Largest shifts in the 500-seed means: Adverse basket poverty -0.0001 points, median real wealth +$0.5, wage-based median wealth +$2.4; Stress basket poverty +0.0012 points, median real wealth -$38.5, wage-based median wealth -$30.6, programme inflation share +0.0067 points. No sign or reading changes.
+- Dated notes added in compassionism-simulation (pull request 207): the supply report, `s82-q2-wages-40y.md` and its corrected table. The published tables stay as the record.
+- Rerun outputs (with `run.txt` and `SHA256SUMS`) are kept for the second Zenodo record, not in git.
+- Not reachable from the session machine at the time: osf.io (the control run compared fix-off against fix-on on the same machine, and the Kaggle parity pieces already proved fix-off equals the published values).
+
 ## What remains
-- Seed 79, row 0, 40 years, Adverse and Stress: rerun with `S103_ESPFIX=1` on the session machine (a one-seed job), then dated notes on the reports that use those points. Not done in this session.
-- Deposit by the S106 route and the second Zenodo record (S113); close S112 in the ledger.
+- Deposit by the second Zenodo record (S113) with the OSF copy; close S112 in the ledger.
 - The Kaggle check-in task is disabled by this run's closing step.
