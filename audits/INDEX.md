@@ -456,7 +456,7 @@ Sections (line): Items 7 · What changes now 30
 - `nvidia-2026-11-20-s85-results/` (folder, 4 files)
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
-- `s103/` (folder, 18 files)
+- `s103/` (folder, 19 files)
 - `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
