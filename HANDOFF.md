@@ -5,6 +5,8 @@
 
 **S113 not started on the deposit.** The session environment can read zenodo.org but has no Zenodo token (cannot create a record); osf.io is not reachable. Needed from Duke: a new Zenodo personal access token (scopes `deposit:write` and `deposit:actions`; the old one is to be revoked, I22) saved as a network secret for zenodo.org on the environment, plus allowing osf.io. The regeneration of S103 part 2's 90 corrected rerun shards (rows 47-51, 30 folders; part F points 116-125, 60 folders) is still to do on the session machine (about 10 minutes per row-folder).
 
+**Conversion fee options (new study, Dec 22).** Plan `prereg/2026-12-conversion-fee-options.md`; runner compassionism-simulation `runner/jobs/fee-options.js` and `runner/kaggle/fee-options/manage.py` (six slices, notebooks named `cfee-`). Nothing has run yet: it waits for a Kaggle slot released by the equal-cost study (about Dec 24) or by the corrected reruns. Write the analysis script before reading any result.
+
 ## Next steps
 1. **S113** (sonnet, high): after the token, regenerate the 90 shards, check against the corrected tables in git, deposit with the S112 files in the second record linked to 10.5281/zenodo.24636474, then `deposit.py add` to the manifest. Duke publishes the record.
 2. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
