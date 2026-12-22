@@ -31,3 +31,7 @@ Verdicts are *matches*, *same direction, different size* or *does not match*, co
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+**Amendment 1 (Dec 22, 2026, after the first run of both tests).**
+1. *Test A, a defect.* The first run's "no safety net" arm was not one: the release's no-programme row already carries today's safety net, so both arms had it, and comparison 5 (0.2% absorbed) measured nothing. It was found from the output: benefits were not zero in that arm. The arm now has no safety net, and the whole check is rerun on the same seeds. No comparison, band or other setting changes. The first run's figures were 0.98, 1.95, 3.07, 3.85 and 4.08 points for 2008-2012 with the safety net, and that arm is unchanged by the fix. The report gives only the rerun.
+2. *Test B, settings stated.* Both arms run with SNAP's work rule off (it was suspended in 2021) and the child and dependent care credit off (the poverty measure's tax step cannot separate it). The plan said "the release's no-programme row with today's safety net" without naming these two. The run stands.
