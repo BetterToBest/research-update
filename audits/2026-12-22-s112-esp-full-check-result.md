@@ -1,7 +1,7 @@
 # S112: full-seed ESP checks, result (Dec 22, 2026)
 
 ## Summary
-All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 62,000,000-odd values compared in the supply study and the round-2 screen, **0 differing**. The ESP detector (a year in which the ESP pool had no wage weight) fired in only one place: seed 79, row 0 (the first row), in the supply study at 40 years in the Adverse environment (years 37 and 38) and the Stress environment (year 37). Row 0 lies outside the rows already rerun corrected (47-51), so those two published points are affected and need the corrected rerun (below). Every other folder has no seed with an ESP year, so its published figures stand as published.
+All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 55,793,520 values compared in the supply study and the round-2 screen, **0 differing**. The ESP detector (a year in which the ESP pool had no wage weight) fired in only one place: seed 79, row 0 (the first row), in the supply study at 40 years in the Adverse environment (years 37 and 38) and the Stress environment (year 37). Row 0 lies outside the rows already rerun corrected (47-51), so those two published points are affected and need the corrected rerun (below). Every other folder has no seed with an ESP year, so its published figures stand as published.
 
 ## Per folder (pieces; values compared; differing; seeds with an ESP year; Kaggle hours, unique pieces)
 | Folder | Pieces | Values compared | Differing | Seeds with ESP year | Hours |
