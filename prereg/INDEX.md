@@ -255,7 +255,7 @@ The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found t
 
 Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57
 
-## 2026-12-history-and-child-credit.md (34 lines)
+## 2026-12-history-and-child-credit.md (38 lines)
 Preregistration: the history check on the release, and the 2021 child tax credit (Dec 22, 2026)
 
 The model is judged on two things it can be checked against.
