@@ -393,9 +393,16 @@ Sections (line): Checked and clean 5 · Found 12 · Not done in this part 18
 ## 2026-12-22-s112-esp-full-check-result.md (27 lines)
 S112: full-seed ESP checks, result (Dec 22, 2026)
 
-All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 62,000,000-odd values compared in the supply study and the round-2 screen, **0 differing**.
+All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 55,793,520 values compared in the supply study and the round-2 screen, **0 differing**.
 
 Sections (line): Summary 3 · Per folder (pieces; values compared; differing;  6 · Integrity 20 · What remains 23
+
+## 2026-12-22-state-review-before-papers.md (80 lines)
+State of the research before the papers are corrected (Dec 22, 2026)
+
+A review at Duke's request: what needs attention before the paper bodies are corrected (S25), and what else can be measured.
+
+Sections (line): In short 5 · A. Worth measuring before the papers that depend 8 · 1. The programme against other designs at equal  10 · 2. What each part of the design adds, on the rel 17 · 3. A check against real events 23 · 4. Children 28 · B. Needs attention, no measurement 32 · 5. The reference lists have not been verified, a 34 · 6. Claims made in words are in no work list 52 · 7. The drug policy paper needs a decision about  57 · 8. Two reviewer-facing pages describe the earlie 63 · C. Looked at and not recommended now 66 · Suggested order 72 · Sources opened or searched 78
 
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
