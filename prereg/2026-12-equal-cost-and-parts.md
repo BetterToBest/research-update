@@ -1,0 +1,58 @@
+# Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
+
+Committed Dec 22, 2026, before any outcome of this study was read. Engine: compassionism-simulation at `50bc51d1d551697232fdaa74421325ce66432de6` (release v5.9.23). Job: compassionism-simulation `runner/jobs/compare-parts.js`; the commit it runs from is recorded in each result file.
+
+## Why
+The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money, what each of its five parts adds, and results for children. The owner chose to measure them before the papers that rely on them are corrected.
+
+## What was already known
+- The same questions on earlier engines. On v5.6, at equal full cost, poverty severity fell 6.80 points under Compassionism, 7.85 under a basic income and 8.05 under a negative income tax, with prices rising 41.8, 62.4 and 75.4 points. On an earlier engine the Basic Unit carried 96 to 98% of the effect and the parts overlapped.
+- The published main effects of the two designs on the release engine. The Compassionism rows here should reproduce them.
+- From preparing this study: that every row runs and passes the accounting checks (pass or fail only), run times, and programme costs on seeds 1-20 (Reference, 20 years, full backing: C2.2 $81,141 per adult a year, of which Basic Units $16,759, conversion $62,329, price cuts $2,226; release design $38,132, of which $12,106, $24,017 and $2,177). No poverty, wealth, price or children's outcome of a new row was read.
+
+## Questions
+- **Q1.** Spending the same money, does each design (C2.2 and the release design) do better than a basic income and a negative income tax on basic living, basket poverty, wealth poverty, median real wealth and inflation?
+- **Q2.** What does each of the five parts (Basic Unit and conversion, Pass-Through Funding, housing trusts, safe zones for the unhoused, citizens' portal) add, alone, last, and on average over all orders? Do any two reinforce or overlap?
+- **Q3.** What happens to children under each design and each alternative?
+
+## Design
+**Two sizes of "equal cost".** About three quarters of C2.2's gross cost is conversion: existing dollars exchanged at face value. A cash design sized to that total is a very large one (about $81,000 per adult a year) that no one proposes, and matching only the Basic Units ignores the conversion. Both sizes are therefore run and both are reported, always side by side:
+- **Full cost:** the cash design's programme cost equals the design's whole programme cost.
+- **Same Basic Units:** the cash design's programme cost equals the design's spending on Basic Units alone.
+
+**Amounts** are found by `--match` on seeds 1-20 (secant search, within 0.3% of the target; it reads costs and nothing else), separately for each environment, horizon, design and way of paying. The rule is fixed here; the amounts are published with the results. A cell that does not match within tolerance is reported as not matched and gives no verdict. The realised 500-seed cost of every row is published.
+
+**Part C, 42 rows.** No programme (and its financed twin); then for each design, four ways of paying (new money with a backed share of 1, 0.5 and 0; and the financed setting: a contribution with a 90% cap, the rest borrowed), five rows: the design, a basic income (`ubi`) and a negative income tax (`nit`) at full cost, and the same two at Basic Unit cost. Each cash design is the release's no-programme row plus the cash, paid for by the same rule and the same backed share, with its amount following prices by the rule of the design it is matched to. The government account, which only reports, is off in the cash rows paid with new money. Endowments are left out: matched to these costs they are millions of dollars per person.
+
+*Limit, stated with every result:* a backed share says how much of the payout is matched by new output. Giving cash the same share as Compassionism is a like-for-like assumption, not a finding; the framework's claim is that conversion is tied to work and cash is not. The rows at shares 0.5 and 0 for both sides let a reader pair any two.
+
+**Part P, 49 rows.** All 32 on/off combinations of the five parts, at full backing, under each design (the 16 without the Basic Unit are the same rows in both designs), and the no-programme run.
+
+**Environments:** Reference, Adverse, Stress. **Seeds** 1-500, paired across rows. **Population** 500 adults. **Horizons** 20 and 40 years. **Where:** Kaggle notebooks (free), about 57 notebook-hours, two at a time; no paid computing. Command: `node runner/jobs/compare-parts.js --part=C|P --env=ref|adv|str --years=20|40 --seeds=A-B --out=FILE --procs=4 --amounts=FILE`.
+
+## Outcomes
+**Primary, the five of round 2:** adult-years below 30 days of basic living (`bNAPy`, points); adult-years below the cost of living, basket poverty (`fgt0PY`, points); wealth poverty, the average of the yearly readings (`ppovA`, points); median real wealth at the end (`wtMedE`, dollars); inflation (`endoAnn`, points a year).
+**Children (Q3), a family of its own:** children's years below their family's cost of living (`hhCostKidPY`) and below 30 days of basic living (`hhBleiKidPY`), and children in families with too little wealth at the end (`hhWlthKidEnd`), points.
+**Secondary:** depth and severity of basket poverty, wealth poverty at the end (`pov`), price level, cost and its parts, contribution rate, debt, employment, hours, participation, income inequality, top 1% wealth share, last-year children's measures, children below the official line.
+Outcomes are for families in the model as it stands: in the main row no one ages, and children carry their household's status.
+
+## Analysis
+- Paired differences over 500 seeds; 95% intervals by paired bootstrap, 2,000 resamples, generator seed 6301; two-sided paired t p-values, Holm-adjusted.
+- **Q1:** design minus cash design. Holm within each design × environment × horizon × way of paying (5 outcomes × 4 cash rows = 20 tests).
+- **Q2:** for each design, environment, horizon and outcome: each part alone against no programme; each part last (all five against the four without it); Shapley value in the outcome's own units (shares only where the total effect is material); the ten two-way interactions, each the factorial contrast averaged over the eight settings of the other three parts. Holm within each design × environment × horizon (five parts × five outcomes; ten interactions × five outcomes).
+- **Q3:** each design and each cash row against no programme, and design minus cash row; Holm within each environment × horizon × way of paying.
+- **Materiality:** 1 point (shares of people), 1 point a year (inflation), 5% of the no-programme median real wealth.
+
+## Decision rules
+1. *Better* or *worse than* a cash design on an outcome: the adjusted p-value is below 0.05, the interval excludes zero and the difference is material. Otherwise *no material difference*.
+2. An overall sentence ("does better at equal cost") is written only if the design is better on at least one primary outcome and worse on none, at both horizons in all three environments, for that size and way of paying. Otherwise the text names the outcomes it wins and the outcomes it loses, in the same sentence.
+3. A part *adds* to an outcome if its last-in effect passes rule 1 in the favourable direction. A part that does not is described as "no measurable effect in this model", with what the model leaves out about it. It is not dropped from the page.
+4. A *synergy* is claimed only for an interaction whose interval excludes zero in the favourable direction after Holm, and is material. The same in the unfavourable direction is called *overlap*.
+5. The headline environment is Reference; Adverse and Stress stand beside it in every table.
+6. If the shared rows (`none`, the full designs) differ between parts C and P, or from the published release means beyond rounding, nothing is reported until the cause is found.
+
+## Reporting
+Every cell is published, including null and unfavourable results, in the results deposit and on the findings page, with a plain-words report.
+
+## Amendments
+Dated, with the reason, below this line. Nothing above changes after the first run.

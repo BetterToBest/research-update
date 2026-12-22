@@ -248,6 +248,13 @@ Release 2's main rows give 18 of the 500 simulated adults the place of rare, ver
 
 Sections (line): Why this run 5 · Questions 8 · Design 13 · Outcomes 17 · Checks (a failed check stops the shard; nothing  25 · Analysis 31 · Decision rules 34 · Reporting 39 · Amendments 42
 
+## 2026-12-equal-cost-and-parts.md (59 lines)
+Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
+
+The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money
+
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
