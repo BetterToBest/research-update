@@ -1,15 +1,14 @@
-# Handoff (Dec 22, 2026): S112 closed; S113 waits for a Zenodo token
+# Handoff (Dec 23, 2026): S113 record is a draft awaiting publication
 
 ## Step status
-**S112 done.** All 158 Kaggle pieces ran; 55.8 million values, none differing from the published ones. One seed reached the ESP defect outside the corrected rows: seed 79 in the 40-year row "wages follow 0.75 of programme inflation, never made up, backed share 0" (row 59), Adverse and Stress. Corrected on all 500 seeds on the session machine; only seed 79 changes (basket poverty by under 0.002 points, median real wealth by at most $39). Dated notes: compassionism-simulation pull request 207. Audit note: `audits/2026-12-22-s112-esp-full-check-result.md`. Rerun files are staged in the project files folder `s112-reruns/` (with `run.txt`, `SHA256SUMS`).
+**S112 done** (Dec 22): see `audits/2026-12-22-s112-esp-full-check-result.md`.
 
-**S113 not started on the deposit.** The session environment can read zenodo.org but has no Zenodo token (cannot create a record); osf.io is not reachable. Needed from Duke: a new Zenodo personal access token (scopes `deposit:write` and `deposit:actions`; the old one is to be revoked, I22) saved as a network secret for zenodo.org on the environment, plus allowing osf.io. The regeneration of S103 part 2's 90 corrected rerun shards (rows 47-51, 30 folders; part F points 116-125, 60 folders) is still to do on the session machine (about 10 minutes per row-folder).
+**S113 deposit ready to publish.** The 90 corrected reruns were regenerated on Kaggle (six notebooks, `audits/s103/regen/`) and every one matches the published folders on every seed the detector did not log (2.7 million values, 0 differing). Draft Zenodo record 10.5281/zenodo.25543790 ("Compassionism Simulation: audit reruns and checks", linked to 24636474) holds 14 folders, a README and the manifest, all checksums verified; **Duke publishes it** (publishing is permanent). compassionism-simulation pull request 214 adds the manifest entries (merge after publishing, then set the record's status to published and its date).
 
-**Conversion fee options (new study, Dec 22).** Plan `prereg/2026-12-conversion-fee-options.md`; runner compassionism-simulation `runner/jobs/fee-options.js` and `runner/kaggle/fee-options/manage.py` (six slices, notebooks named `cfee-`). Nothing has run yet: it waits for a Kaggle slot released by the equal-cost study (about Dec 24) or by the corrected reruns. Write the analysis script before reading any result.
+Still open: (1) the OSF copy (osf.io's download host is blocked from the session; uploads are untested); (2) the 28 S112 check notebooks' collected output was never deposited (`manage.py --collect` hit Kaggle's output rate limit; space calls by Retry-After, one listing per notebook); (3) optional clean-up in `audits/2026-12-17-rerun-checklist.md` section 3.
 
 ## Next steps
-1. **S113** (sonnet, high): after the token, regenerate the 90 shards, check against the corrected tables in git, deposit with the S112 files in the second record linked to 10.5281/zenodo.24636474, then `deposit.py add` to the manifest. Duke publishes the record.
-2. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
+1. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -30,3 +29,4 @@
 - Part F's `--procs=4` processes each number their engine calls from 1, and the ESP log does not name the process: a call number alone does not identify a point. Map with the process split (0-31, 32-63, 64-94, 95-125) and confirm with counts or a rerun (`audits/s103/esp-full/map/`).
 - Auto mode refuses `delete_trigger`; disable a scheduled task instead and leave the delete to Duke.
 - The supply check skips rows 47-51 on purpose (already rerun corrected), so its "seeds with an ESP year" counts exclude them.
+- Kaggle's output endpoint refuses calls for hours after a burst (HTTP 429, Retry-After in the header); one listing per finished notebook, spaced, and never retry quickly. Status and push calls are not limited.
