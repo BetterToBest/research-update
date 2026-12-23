@@ -5,7 +5,7 @@
 set -euo pipefail
 W=${W:-/tmp/s112fix}; OUT=${OUT:-/mnt/project-files/s113-deposit}; O=$W/regen; mkdir -p "$OUT"
 MACH="$(nproc) cores, $(uname -m), node v22.22.0"; D=$(date -u +%F)
-mk(){ local f=$1 cmd=$2 eng=$3 why=$4; shift 4; local d=$OUT/$f; rm -rf "$d"; mkdir -p "$d"; for x in "$@"; do cp "$x" "$d/"; done
+mk(){ local f=$1 cmd=$2 eng=$3 why=$4; shift 4; local d=$OUT/$f; rm -rf "$d"; mkdir -p "$d"; for x in "$@"; do [[ -f $x ]] && cp "$x" "$d/"; done
   printf 'Folder: %s\nEngine: %s with the S103 patches (audits/s103/patch.py, patch_esp.py, patch_trace.py)\nCommand: %s\nWhy: %s\nMachine: %s\nDate: %s\n' "$f" "$eng" "$cmd" "$why" "$MACH" "$D" > "$d/run.txt"
   (cd "$d" && sha256sum $(ls | grep -v SHA256SUMS) > SHA256SUMS); }
 SUP=aa2a4e0c5b4a2b425596f4728051bd2d3cbcbdde; RF=104691f3993ac6f37d6ff1b8ccd4690120cfe949

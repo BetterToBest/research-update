@@ -390,12 +390,12 @@ Dec 19, 2026.
 
 Sections (line): Checked and clean 5 · Found 12 · Not done in this part 18
 
-## 2026-12-22-s112-esp-full-check-result.md (34 lines)
+## 2026-12-22-s112-esp-full-check-result.md (38 lines)
 S112: full-seed ESP checks, result (Dec 22, 2026)
 
 All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 55,793,520 values compared in the supply study and the round-2 screen, **0 differing**.
 
-Sections (line): Summary 3 · Per folder (pieces; values compared; differing;  6 · Integrity 20 · The corrected rerun (Dec 22, 2026, session machi 23 · What remains 31
+Sections (line): Summary 3 · Per folder (pieces; values compared; differing;  6 · Integrity 20 · The corrected rerun (Dec 22, 2026, session machi 23 · What remains 31 · S113: regenerated corrected reruns, checked (Dec 35
 
 ## 2026-12-22-state-review-before-papers.md (80 lines)
 State of the research before the papers are corrected (Dec 22, 2026)
