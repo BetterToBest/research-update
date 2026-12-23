@@ -1,29 +1,15 @@
-# Handoff (Dec 18, 2026): S112 running on Kaggle; new ledger
+# Handoff (Dec 22, 2026): S112 closed; S113 waits for a Zenodo token
 
 ## Step status
-**S112 partly done: job table built, runs started.** Screen (seeds 3-40) is the first study; then supply 40-year, then supply 20-year folders (158 pieces, about 330 Kaggle notebook-hours at the 2.7x first guess; the manager replaces the guess with measured pace). Parity: every piece compares all values with the published folder, so the first piece of each slice is the parity check; any differing value halts everything (`manage.py` exit 3). Local test on the session machine passed (screen F and S seed 3, supply 40-year reference seed 3: every value equal, no ESP year). Block S seed 3 took 677 s on 4 cores, above the sizing's 490 s.
+**S112 done.** All 158 Kaggle pieces ran; 55.8 million values, none differing from the published ones. One seed reached the ESP defect outside the corrected rows: seed 79 in the 40-year row "wages follow 0.75 of programme inflation, never made up, backed share 0" (row 59), Adverse and Stress. Corrected on all 500 seeds on the session machine; only seed 79 changes (basket poverty by under 0.002 points, median real wealth by at most $39). Dated notes: compassionism-simulation pull request 207. Audit note: `audits/2026-12-22-s112-esp-full-check-result.md`. Rerun files are staged in the project files folder `s112-reruns/` (with `run.txt`, `SHA256SUMS`).
 
-## Dec 18 changes (planning chat)
-- **New ledger** (open work only): https://claude.ai/artifact/WzeHQJWsPmY1yksiwPkvHF. The old one is archived in `archive/ledger-2026-12-18/`. research-update is wired (CLAUDE.md, end-session skill); the other repositories are S114.
-- **Kaggle check-in recreated** under the new account: scheduled task "ESP check on Kaggle (S112)" (every 3 hours, fresh session, environment "Better To Best research"). It reports "cannot reach Kaggle" until Duke selects that environment in Project settings and saves the Kaggle credential (S115). The old account's task stops with its subscription; disable it if still listed.
-- New steps: S114 (wire repositories), S115 (Duke: environment and credential), S116 (slim PLAN and HANDOFF), S117 (table of figures and their basis), S118 (outside-expert review pack). Decision D46: check-in cadence.
+**S113 not started on the deposit.** The session environment can read zenodo.org but has no Zenodo token (cannot create a record); osf.io is not reachable. Needed from Duke: a new Zenodo personal access token (scopes `deposit:write` and `deposit:actions`; the old one is to be revoked, I22) saved as a network secret for zenodo.org on the environment, plus allowing osf.io. The regeneration of S103 part 2's 90 corrected rerun shards (rows 47-51, 30 folders; part F points 116-125, 60 folders) is still to do on the session machine (about 10 minutes per row-folder).
 
-## What shipped
-- [research-update PR 267](https://github.com/BetterToBest/research-update/pull/267) (squash-merged): `audits/s103/esp-full/s112/` (`run.sh`, `notebook.py`, `make.py`, `manage.py`, `published.txt`) and a README note.
-
-## In flight
-- Kaggle notebooks `esp-s112-scr-s-3-26` and `esp-s112-scr-s-27-40` (user bettertobestresearch), pushed Dec 16 about 12:40 UTC, status running. Engines: screen `8b96cdd1...`, supply `aa2a4e0c...`; job scripts at compassionism-simulation `02fe302`.
-- Scheduled task "ESP check on Kaggle (S112)" (every 3 hours) runs `s112/manage.py`, which collects and pushes the next slices (two at a time). It disables itself on HALT or ALL DONE.
-- Done when `manage.py` prints ALL DONE; then run `python3 audits/s103/esp-full/s112/manage.py --collect DIR`, write the audit note (per folder: values, differing, seeds with an ESP year), deposit results (S106 route), and rerun any seed with an ESP year outside rows 47-51 (supply) or anywhere (screen) with `S103_ESPFIX=1`, with dated notes on the reports.
-
-## Decisions waiting
-- D44 and D45 answered Dec 16 (Kaggle first, then Oracle free, then RunPod; paid work needs a cost decision).
-- Duke's own items, none blocking: S105, S12, S89, S13 part 3, delete the Oracle API key (fingerprint 6b:48:...).
+**Conversion fee options (new study, Dec 22).** Plan `prereg/2026-12-conversion-fee-options.md`; runner compassionism-simulation `runner/jobs/fee-options.js` and `runner/kaggle/fee-options/manage.py` (six slices, notebooks named `cfee-`). Nothing has run yet: it waits for a Kaggle slot released by the equal-cost study (about Dec 24) or by the corrected reruns. Write the analysis script before reading any result.
 
 ## Next steps
-1. **S114** (sonnet, medium): wire the other repositories to the new ledger. **S112** (sonnet, medium) is checked by the scheduled task; by hand: check `manage.py` progress; collect and write up when ALL DONE.
-2. **S113** (sonnet, high) once S112 is ALL DONE: the rerun and regeneration checklist, `audits/2026-12-17-rerun-checklist.md` (GitHub has not reinstated the results repository; every cited folder is already recovered).
-3. **S25** (opus, high; one paper per session), then **S43**, **S42**, **S44**, **S45**, **S15-S16**, **S8**, then NEEC steps as its ledger orders.
+1. **S113** (sonnet, high): after the token, regenerate the 90 shards, check against the corrected tables in git, deposit with the S112 files in the second record linked to 10.5281/zenodo.24636474, then `deposit.py add` to the manifest. Duke publishes the record.
+2. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.

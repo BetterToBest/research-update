@@ -390,12 +390,12 @@ Dec 19, 2026.
 
 Sections (line): Checked and clean 5 · Found 12 · Not done in this part 18
 
-## 2026-12-22-s112-esp-full-check-result.md (27 lines)
+## 2026-12-22-s112-esp-full-check-result.md (34 lines)
 S112: full-seed ESP checks, result (Dec 22, 2026)
 
 All 158 pieces ran on Kaggle (28 notebooks, free route) and reproduce every published value exactly: 55,793,520 values compared in the supply study and the round-2 screen, **0 differing**.
 
-Sections (line): Summary 3 · Per folder (pieces; values compared; differing;  6 · Integrity 20 · What remains 23
+Sections (line): Summary 3 · Per folder (pieces; values compared; differing;  6 · Integrity 20 · The corrected rerun (Dec 22, 2026, session machi 23 · What remains 31
 
 ## 2026-12-22-state-review-before-papers.md (80 lines)
 State of the research before the papers are corrected (Dec 22, 2026)
@@ -456,7 +456,7 @@ Sections (line): Items 7 · What changes now 30
 - `nvidia-2026-11-20-s85-results/` (folder, 4 files)
 - `openrouter-2026-11-20-s85-part4/` (folder, 5 files)
 - `refine/` (folder, 9 files)
-- `s103/` (folder, 18 files)
+- `s103/` (folder, 19 files)
 - `s111/` (folder, 7 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)

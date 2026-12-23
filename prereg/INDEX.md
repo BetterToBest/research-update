@@ -248,6 +248,27 @@ Release 2's main rows give 18 of the 500 simulated adults the place of rare, ver
 
 Sections (line): Why this run 5 · Questions 8 · Design 13 · Outcomes 17 · Checks (a failed check stops the shard; nothing  25 · Analysis 31 · Decision rules 34 · Reporting 39 · Amendments 42
 
+## 2026-12-conversion-fee-options.md (76 lines)
+Preregistration: conversion fee options on the release engine (Dec 22, 2026)
+
+The conversion fee (the conversion tax in the engine) is a policy setting for each community to decide democratically.
+
+Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 20 · Outcomes 42 · Analysis 47 · Decision rules 56 · Limits, stated with the results 65 · Reporting 71 · Amendments 74
+
+## 2026-12-equal-cost-and-parts.md (65 lines)
+Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
+
+The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money
+
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57
+
+## 2026-12-history-and-child-credit.md (38 lines)
+Preregistration: the history check on the release, and the 2021 child tax credit (Dec 22, 2026)
+
+The model is judged on two things it can be checked against.
+
+Sections (line): Why 5 · What was already known 8 · Test A: the recession check, rerun 13 · Test B: the 2021 child tax credit 18 · Limits, stated with the results 26 · Decision rules 29 · Amendments 32
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
