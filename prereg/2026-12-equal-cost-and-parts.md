@@ -70,3 +70,7 @@ The 40-year Stress notebook of part C stopped before its first seeds. One of its
 ## Note 2 on the run (Dec 24, 2026; no change to the plan)
 
 All twelve cells finished and passed rule 6 (768 shared series and 120 published averages compared, 0 differing). Eleven ran from runner commit `981e0a1`, the 40-year Stress cell of part C from `d26b998` (Note 1); the engine is the same. Ten cells were read, and the report drafted from them, while the last two finished runs waited to be downloaded; no run, rule or test changed after that. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`.
+
+## Note 3, a correction of names (Dec 24, 2026; no change to the plan)
+
+Question 2 above misnames two of the five parts. "Pass-Through Funding" is Public Trust Foundations (the runner's switch `ptf`), "safe zones for the unhoused" is Social Zone Harmonization (`szh`), and "housing trusts" is Public Trust Housing (`pth`). The switches in the runner are the engine's own, so the design, the runs and every figure stand. The text above is left as committed.
