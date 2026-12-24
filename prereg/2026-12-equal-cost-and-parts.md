@@ -66,3 +66,7 @@ Dated, with the reason, below this line. Nothing above changes after the first r
 ## Note 1 on the run (Dec 24, 2026; no change to the plan)
 
 The 40-year Stress notebook of part C stopped before its first seeds. One of its 32 cash amounts did not match its target: the negative income tax at Basic Unit cost, beside the relief design at a backed share of 0.5, cost $5,404 per adult a year on seeds 1-20 against a target of $5,217 (3.6% over; the tolerance is 0.3%). The plan already says what happens to such a cell: it is reported as not matched and gives no verdict. The runner did not follow that and ended the job. It now goes on, and the tables program marks the cell. The search rule was not changed or repeated to get a match, and the cell stays in its Holm families, so they keep their size. The other matched amounts, in this notebook and in the five part C cells already collected, are all within tolerance. When this was written no outcome of part C or part P had been read, only the checks of shared rows and published means.
+
+## Note 2 on the run (Dec 24, 2026; no change to the plan)
+
+All twelve cells finished and passed rule 6 (768 shared series and 120 published averages compared, 0 differing). Eleven ran from runner commit `981e0a1`, the 40-year Stress cell of part C from `d26b998` (Note 1); the engine is the same. Ten cells were read, and the report drafted from them, while the last two finished runs waited to be downloaded; no run, rule or test changed after that. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`.
