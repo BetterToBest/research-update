@@ -269,6 +269,13 @@ The model is judged on two things it can be checked against.
 
 Sections (line): Why 5 · What was already known 8 · Test A: the recession check, rerun 13 · Test B: the 2021 child tax credit 18 · Limits, stated with the results 26 · Decision rules 29 · Amendments 32
 
+## 2026-12-leaving-score-check.md (139 lines)
+Preregistration: does a score of what leaving a job costs match the hardship that follows?
+
+The score **U** is the number of full days of basic living that leaving a job would leave uncovered, over the first year, beyond what would have gone uncovered anyway.
+
+Sections (line): The score 5 · Questions 16 · Data 26 · Design 41 · Outcomes 65 · Analysis 71 · Decision rules 80 · Side checks (always reported, never changing the 110 · What has been seen before this was committed 114 · Limits known in advance 123 · Reporting 132 · Amendments 136
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
@@ -283,7 +290,7 @@ Q1 … (one sentence each; what would count as an answer)
 
 Sections (line): Questions 5 · Design 8 · Outcomes 15 · Analysis 20 · Decision rules 25 · Reporting 28 · Amendments 31
 
-- `checks/` (folder, 3 files)
+- `checks/` (folder, 4 files)
 ## run-manifest.md (236 lines)
 Run manifest: the full study batch (S47 design freeze, for S48)
 
