@@ -284,12 +284,12 @@ Q1 … (one sentence each; what would count as an answer)
 Sections (line): Questions 5 · Design 8 · Outcomes 15 · Analysis 20 · Decision rules 25 · Reporting 28 · Amendments 31
 
 - `checks/` (folder, 3 files)
-## housing-charter-credit-study.md (80 lines)
+## housing-charter-credit-study.md (87 lines)
 Preregistration: PTH charter credit rates and timelines (four pathways)
 
 Q1.
 
-Sections (line): Questions 5 · Honest scope 11 · Calibration anchors (public figures found by sea 14 · Design 21 · Pay-in (renter households) 26 · Buy-in (mortgage holders) 33 · Sell-in (homeowners selling to the trust and lea 40 · Earn-in (members contributing hours) 47 · Outcomes 55 · Analysis 59 · Decision rules 62 · Reporting 68 · Amendments 71 · Amendment 1 (Dec 24, 2026): source check before  74
+Sections (line): Questions 5 · Honest scope 11 · Calibration anchors (public figures found by sea 14 · Design 21 · Pay-in (renter households) 26 · Buy-in (mortgage holders) 33 · Sell-in (homeowners selling to the trust and lea 40 · Earn-in (members contributing hours) 47 · Outcomes 55 · Analysis 59 · Decision rules 62 · Reporting 68 · Amendments 71 · Amendment 1 (Dec 24, 2026): source check before  74 · Amendment 2 (Dec 24, 2026): sources opened. No g 81
 
 ## run-manifest.md (236 lines)
 Run manifest: the full study batch (S47 design freeze, for S48)
