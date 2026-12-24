@@ -276,6 +276,13 @@ The score **U** is the number of full days of basic living that leaving a job wo
 
 Sections (line): The score 5 · Questions 16 · Data 26 · Design 41 · Outcomes 65 · Analysis 71 · Decision rules 80 · Side checks (always reported, never changing the 110 · What has been seen before this was committed 114 · Limits known in advance 123 · Reporting 132 · Amendments 136
 
+## 2026-12-leaving-score-followup.md (99 lines)
+Preregistration: what else is at play when a job ends? (exploratory follow-up)
+
+After the main result, Duke Johnson asked whether support from a partner, moving somewhere cheaper, or gig work that goes unreported could be at play, and asked for everything that can be evaluated to be evaluated.
+
+Sections (line): Why 7 · Questions 11 · Data 22 · Design 31 · Analysis 58 · Decision rules 64 · What had been seen before this was committed 73 · Tests before the run 81 · What cannot be evaluated with this survey 85 · Reporting 92 · Amendments 96
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
