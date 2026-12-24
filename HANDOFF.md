@@ -7,6 +7,8 @@
 
 Still open: (1) the OSF copy (osf.io's download host is blocked from the session; uploads are untested); (2) the 28 S112 check notebooks' collected output was never deposited (`manage.py --collect` hit Kaggle's output rate limit; space calls by Retry-After, one listing per notebook); (3) optional clean-up in `audits/2026-12-17-rerun-checklist.md` section 3.
 
+**S123 done** (Dec 24): the four measurements before the papers. Results in compassionism-simulation `dev/reports/equal-cost-and-parts.md` and `dev/reports/history-and-child-credit.md`; what the papers may and may not say: `audits/2026-12-24-equal-cost-results-for-papers.md`. Draft Zenodo record 10.5281/zenodo.25592678 (12 folders, checksums verified); **Duke publishes it**, then set its status in the manifest. The papers that waited on these results can start.
+
 ## Next steps
 1. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
 
