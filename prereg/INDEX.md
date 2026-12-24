@@ -255,12 +255,12 @@ The conversion fee (the conversion tax in the engine) is a policy setting for ea
 
 Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 20 · Outcomes 42 · Analysis 47 · Decision rules 56 · Limits, stated with the results 65 · Reporting 71 · Amendments 74
 
-## 2026-12-equal-cost-and-parts.md (65 lines)
+## 2026-12-equal-cost-and-parts.md (69 lines)
 Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
 
 The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money
 
-Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57 · Note 1 on the run (Dec 24, 2026; no change to th 66
 
 ## 2026-12-history-and-child-credit.md (38 lines)
 Preregistration: the history check on the release, and the 2021 child tax credit (Dec 22, 2026)
@@ -268,6 +268,13 @@ Preregistration: the history check on the release, and the 2021 child tax credit
 The model is judged on two things it can be checked against.
 
 Sections (line): Why 5 · What was already known 8 · Test A: the recession check, rerun 13 · Test B: the 2021 child tax credit 18 · Limits, stated with the results 26 · Decision rules 29 · Amendments 32
+
+## 2026-12-leaving-score-check.md (139 lines)
+Preregistration: does a score of what leaving a job costs match the hardship that follows?
+
+The score **U** is the number of full days of basic living that leaving a job would leave uncovered, over the first year, beyond what would have gone uncovered anyway.
+
+Sections (line): The score 5 · Questions 16 · Data 26 · Design 41 · Outcomes 65 · Analysis 71 · Decision rules 80 · Side checks (always reported, never changing the 110 · What has been seen before this was committed 114 · Limits known in advance 123 · Reporting 132 · Amendments 136
 
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
@@ -283,7 +290,7 @@ Q1 … (one sentence each; what would count as an answer)
 
 Sections (line): Questions 5 · Design 8 · Outcomes 15 · Analysis 20 · Decision rules 25 · Reporting 28 · Amendments 31
 
-- `checks/` (folder, 3 files)
+- `checks/` (folder, 4 files)
 ## run-manifest.md (236 lines)
 Run manifest: the full study batch (S47 design freeze, for S48)
 

@@ -1,0 +1,72 @@
+{
+ "_sources": {
+  "budget": "BLS Supplemental Poverty Measure thresholds, two adults and two children, $ a year (spm_threshold_200524_corrected.xlsx, published July 17, 2026; 2017 and 2018 from the older published series)",
+  "food": "USDA Thrifty Food Plan, mainland US, December, couple 20-50 (19-50 before 2021) with children 6-8 and 9-11, $ a month"
+ },
+ "budget": {
+  "Owners with mortgages": {
+   "2017": 27085.067001,
+   "2018": 28343.504154,
+   "2019": 29076.17484,
+   "2020": 29814.550519,
+   "2021": 30983.241762,
+   "2022": 33978.493165,
+   "2023": 36966.23764,
+   "2024": 39230.994457
+  },
+  "Owners without mortgages": {
+   "2017": 23260.655432,
+   "2018": 24174.464503,
+   "2019": 24514.952286,
+   "2020": 25249.135101,
+   "2021": 26055.401211,
+   "2022": 28454.915504,
+   "2023": 30587.725238,
+   "2024": 32878.594848
+  },
+  "Renters": {
+   "2017": 27004.994983,
+   "2018": 28167.730141,
+   "2019": 28913.050035,
+   "2020": 29978.900071,
+   "2021": 31216.693518,
+   "2022": 34140.062994,
+   "2023": 37230.752855,
+   "2024": 39219.893902
+  }
+ },
+ "food": {
+  "2017": {
+   "Monthly": 641.0,
+   "Weekly": 147.9
+  },
+  "2018": {
+   "Monthly": 645.1,
+   "Weekly": 148.9
+  },
+  "2019": {
+   "Monthly": 646.8,
+   "Weekly": 149.3
+  },
+  "2020": {
+   "Monthly": 671.3,
+   "Weekly": 154.9
+  },
+  "2021": {
+   "Monthly": 863.4,
+   "Weekly": 199.2
+  },
+  "2022": {
+   "Monthly": 971.2,
+   "Weekly": 224.1
+  },
+  "2023": {
+   "Monthly": 969.1,
+   "Weekly": 223.7
+  },
+  "2024": {
+   "Monthly": 988.0,
+   "Weekly": 228.0
+  }
+ }
+}
