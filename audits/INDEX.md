@@ -412,12 +412,20 @@ Read on Dec 24, 2026 as a journalist and as an economist would: every live Hub p
 Sections (line): Fixed (research-hub 59, bettertobest.github.io 1 5 · Found in papers that have no correction step 8 · Owner's text and design questions 51 · Decided 57 · Clean 60
 
 - `2026-12-24-leaving-score/` (folder, 3 files)
-## 2026-12-24-leaving-score-results.md (111 lines)
+- `2026-12-24-leaving-score-followup/` (folder, 3 files)
+## 2026-12-24-leaving-score-followup.md (158 lines)
+Results: what else is at play when a job ends?
+
+Dec 24, 2026.
+
+Sections (line): In short 5 · The questions that prompted this 13 · A. Other versions of the score 23 · B. Other factors, among people whose job ended 43 · C. The main questions with other facts allowed f 87 · D. Groups 97 · E. Other kinds of strain 110 · F. Does the score add anything? 124 · Checks 143 · Limits 148 · Files 155
+
+## 2026-12-24-leaving-score-results.md (113 lines)
 Results: does a score of what leaving a job costs match the hardship that follows?
 
 Dec 24, 2026.
 
-Sections (line): The answer 5 · What happened to people 23 · Simpler measures ranked people better 38 · Was the money forecast right? 51 · Side checks 62 · Other outcomes and other years 83 · Limits 98 · How it was checked 106
+Sections (line): The answer 7 · What happened to people 25 · Simpler measures ranked people better 40 · Was the money forecast right? 53 · Side checks 64 · Other outcomes and other years 85 · Limits 100 · How it was checked 108
 
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
