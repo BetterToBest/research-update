@@ -54,5 +54,8 @@ Each needs the usual method: open the source, recompute, keep and mark what cann
 - **National timeline:** 36 months in the wiki roadmap, 7 years in the integrated roadmap.
 - **Two Academia profile addresses** are in use (55 links and 4). Which one is right was not checked: the host is blocked from this environment.
 
+## Decided
+The old short copy at `papers/corporate-transformation.html` now redirects to the current paper (owner, Dec 24).
+
 ## Clean
 `us-policy-eras.html` and `us-money-history.html` (tallies and conversions recomputed), the comedy page (marked satire) and the replication page's redirect.
