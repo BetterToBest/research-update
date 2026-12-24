@@ -91,3 +91,7 @@ The compare page's Part 1 (engine `cfc3322`, release v5.6, 500 seeds) has the sa
 ## Note 5 on Amendment 2 (Dec 24, 2026; no change to the plan)
 
 The corrected rows (item 2) are finished: 96 rows, seeds 1-500, every amount within tolerance, so the cell of Note 1 now has a verdict. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`. When the rows of four of the six cells were finished they were read, before the last two; no run, rule or test changed after that. The second reading (item 5) and the older comparison (Note 4) are still running.
+
+## Note 6 on Amendment 2 (Dec 24, 2026; no change to the plan)
+
+The second reading (item 5) and the older comparison (Note 4) are finished, 500 seeds each, every amount within tolerance. The check on seeds 1-20 (item 3) covered all six cells: 72,480 values, none different. The second reading was read as its cells finished; no run, rule or test changed after that. It changes the direction of 24 of 768 published differences, 18 of them the opt-in design's inflation against cash of the same total cost, and the report says so. In the older comparison only the designs that pay cash changed.

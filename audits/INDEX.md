@@ -404,12 +404,12 @@ A review at Duke's request: what needs attention before the paper bodies are cor
 
 Sections (line): In short 5 · A. Worth measuring before the papers that depend 8 · 1. The programme against other designs at equal  10 · 2. What each part of the design adds, on the rel 17 · 3. A check against real events 23 · 4. Children 28 · B. Needs attention, no measurement 32 · 5. The reference lists have not been verified, a 34 · 6. Claims made in words are in no work list 52 · 7. The drug policy paper needs a decision about  57 · 8. Two reviewer-facing pages describe the earlie 63 · C. Looked at and not recommended now 66 · Suggested order 72 · Sources opened or searched 78
 
-## 2026-12-24-equal-cost-results-for-papers.md (36 lines)
+## 2026-12-24-equal-cost-results-for-papers.md (38 lines)
 What the papers may say after the equal-cost, five-parts and children's study (Dec 24, 2026)
 
 The four measurements the owner asked for before the papers are corrected (ledger S123) are done.
 
-Sections (line): Corrected: cash that is not fully backed (Dec 24 5 · Sentences the results support 16 · Sentences the results do not support 25 · Stated beside every comparison 31 · Correction (Dec 24, 2026, same day) 34
+Sections (line): Corrected: cash that is not fully backed (Dec 24 5 · Sentences the results support 18 · Sentences the results do not support 27 · Stated beside every comparison 33 · Correction (Dec 24, 2026, same day) 36
 
 ## 2026-12-24-hub-review-part2.md (62 lines)
 Hub review, part 2: wording and figures, page by page (S44)
