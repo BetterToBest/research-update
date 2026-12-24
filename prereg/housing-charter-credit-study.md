@@ -70,3 +70,10 @@ Every table is published in research-hub (`data/charter-credit-study.json` and a
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+### Amendment 1 (Dec 24, 2026): source check before review. No grid value changed; no rerun.
+Why: the coordinator asked that ranges resting on search results be checked against the sources before Giacomo reviews.
+- Result: the sources could not be opened from the session (hosts not allowed: chf.bc.ca, chfcanada.coop, cltweb.org, core.ac.uk, housinginternational.coop, savearchive.zbw.eu). Only search summaries were read, so the anchors remain search-found, not opened.
+- Corrections to the anchor text: the Canadian report "The Co-op Difference" (Suttor, Otogwu, Falvo, Nov 2022) was commissioned by CHF Canada with regional federations, not by CMHC; per the search summary it covers Vancouver, Victoria, Edmonton, Toronto and Ottawa, 2006-2021, with co-op charges about 25% below market early and about 33% below later (about $150-250, widening to $400-500 a month). The charge range 0.6 to 1.0 of market (0.67 to 0.75 of market is the reported band) still covers it. The Champlain case study (Urban Institute for NCB Capital Impact, Oct 2010) reports 683 families served through Dec 2009 including 233 resales (search summary). A search summary of a 2024 Austrian presentation puts for-profit rents about 50% above cost rents, nearly 60% in cities, close to the 49% and 53% first noted. None of these falls outside the registered grids.
+- Links wanted opened (Giacomo offered to paste them): https://www.chf.bc.ca/wp-content/uploads/2022/11/TheCoopDifference_Nov8_Report_ENGLISH_UPDATE.pdf ; https://cltweb.org/wp-content/uploads/2025/01/Shared-Equity-Homeownership-Evaluation-Case-Study-of-Champlain-Housing-Trust.pdf ; https://www.housinginternational.coop/wp-content/uploads/2022/07/CIRIEC-WORKING-PAPER_Limited-Profit-Housing-Associations-in-Austria_May2022-1.pdf
+- If opening them moves a range, the rerun is a further dated amendment and the first run's results stay published beside it.
