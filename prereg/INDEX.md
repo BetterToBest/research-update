@@ -255,7 +255,7 @@ The conversion fee (the conversion tax in the engine) is a policy setting for ea
 
 Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 20 · Outcomes 42 · Analysis 47 · Decision rules 56 · Limits, stated with the results 65 · Reporting 71 · Amendments 74
 
-## 2026-12-equal-cost-and-parts.md (77 lines)
+## 2026-12-equal-cost-and-parts.md (86 lines)
 Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
 
 The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money
