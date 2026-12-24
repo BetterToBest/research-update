@@ -87,3 +87,7 @@ Question 2 above misnames two of the five parts. "Pass-Through Funding" is Publi
 ## Note 4: the older comparison on the same page (Dec 24, 2026; before its rerun)
 
 The compare page's Part 1 (engine `cfc3322`, release v5.6, 500 seeds) has the same defect in its money-created tables. They are run again with the original command (`node harness.js testbed 500 match ENV --models=framework --fin=money --v54 --snab --slope`, 20 and 40 years, three environments) on that engine with one change: the design's cash payments are added to the income in the price step, as in Amendment 2, item 2. The command matches the amounts itself. Every row is reported again; the Compassionism rows, and the public grocery and endowment rows, which pay no yearly cash, must not change. The contribution tables stand. Nothing else is changed, and the tables replace the first ones with a dated note.
+
+## Note 5 on Amendment 2 (Dec 24, 2026; no change to the plan)
+
+The corrected rows (item 2) are finished: 96 rows, seeds 1-500, every amount within tolerance, so the cell of Note 1 now has a verdict. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`. When the rows of four of the six cells were finished they were read, before the last two; no run, rule or test changed after that. The second reading (item 5) and the older comparison (Note 4) are still running.
