@@ -2,6 +2,8 @@
 
 Dec 24, 2026. The check in [the preregistered plan](../prereg/2026-12-leaving-score-check.md) was run once, as frozen, after the plan was public (merge commit `9a86ed6`). Everything the plan lists is below. Full output: [results.json](2026-12-24-leaving-score/results.json), with [the run log](2026-12-24-leaving-score/run.txt).
 
+**Added later on Dec 24, 2026:** [an exploratory follow-up](2026-12-24-leaving-score-followup.md) looked at partners, moves, local prices, gig work and other factors, and at better versions of the score. It did not change this result.
+
 ## The answer
 
 **The score did not pass.** High scorers did have more hardship after a job ended. But high scorers who *kept* their jobs also had more hardship: a gap of 6.6 points, against 9.1. So this check gives no support to the claim that the score measures the hardship that leaving **adds**.
