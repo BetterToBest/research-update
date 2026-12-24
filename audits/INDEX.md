@@ -404,6 +404,14 @@ A review at Duke's request: what needs attention before the paper bodies are cor
 
 Sections (line): In short 5 · A. Worth measuring before the papers that depend 8 · 1. The programme against other designs at equal  10 · 2. What each part of the design adds, on the rel 17 · 3. A check against real events 23 · 4. Children 28 · B. Needs attention, no measurement 32 · 5. The reference lists have not been verified, a 34 · 6. Claims made in words are in no work list 52 · 7. The drug policy paper needs a decision about  57 · 8. Two reviewer-facing pages describe the earlie 63 · C. Looked at and not recommended now 66 · Suggested order 72 · Sources opened or searched 78
 
+- `2026-12-24-leaving-score/` (folder, 3 files)
+## 2026-12-24-leaving-score-results.md (111 lines)
+Results: does a score of what leaving a job costs match the hardship that follows?
+
+Dec 24, 2026.
+
+Sections (line): The answer 5 · What happened to people 23 · Simpler measures ranked people better 38 · Was the money forecast right? 51 · Side checks 62 · Other outcomes and other years 83 · Limits 98 · How it was checked 106
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 

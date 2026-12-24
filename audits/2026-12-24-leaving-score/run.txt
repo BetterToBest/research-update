@@ -1,0 +1,27 @@
+commit 9a86ed602e0b32b8d18e7cc4e1a43674f9aa4d6a
+start 2026-12-24T07:13:54Z
+Python 3.13.18
+numpy 2.5.3 pandas 3.0.5
+people with a December job, followed panels: 79982 | seen the next year 0.567
+{'other': 29441, 'kept': 23789, 'out': 1514, 'early': 1420, 'late': 1140, 'unlinked': 767} | 2020-21: {'other': 10749, 'kept': 9167, 'early': 759, 'out': 510, 'late': 445, 'unlinked': 281}
+{
+ "q1": {
+  "estimate": 0.09057598329863165,
+  "low": 0.02431948354799108,
+  "high": 0.1592793430674911,
+  "verdict": "unsettled"
+ },
+ "q2": {
+  "estimate": 0.02440477377920064,
+  "low": -0.04356665776775588,
+  "high": 0.09400473835445863,
+  "verdict": "counts against"
+ },
+ "q3": {
+  "estimate": 0.05300330404562694,
+  "low": -0.028237917122173363,
+  "high": 0.1410589725676991,
+  "verdict": "unsettled"
+ }
+}
+end 2026-12-24T07:16:06Z
