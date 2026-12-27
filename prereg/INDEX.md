@@ -262,6 +262,13 @@ The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found t
 
 Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57 · Note 1 on the run (Dec 24, 2026; no change to th 66 · Note 2 on the run (Dec 24, 2026; no change to th 70 · Note 3, a correction of names (Dec 24, 2026; no  74 · Note 4: the older comparison on the same page (D 87 · Note 5 on Amendment 2 (Dec 24, 2026; no change t 91 · Note 6 on Amendment 2 (Dec 24, 2026; no change t 95
 
+## 2026-12-held-prices.md (86 lines)
+Preregistration: holding the price of essentials, against giving the same money as cash (Dec 27, 2026)
+
+The owner (Dec 27): the main advantage of Public Trust Foundations (PTF) over a basic income is that they subsidise essentials so that prices stay stable.
+
+Sections (line): Why 5 · What was already known 10 · Questions 14 · Design 20 · Outcomes 56 · Analysis 61 · Decision rules 67 · Limits stated with every result 75 · Reporting 81 · Amendments 84
+
 ## 2026-12-history-and-child-credit.md (38 lines)
 Preregistration: the history check on the release, and the 2021 child tax credit (Dec 22, 2026)
 
