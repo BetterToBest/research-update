@@ -1,6 +1,6 @@
 # What the papers may say after the equal-cost, five-parts and children's study (Dec 24, 2026)
 
-The four measurements the owner asked for before the papers are corrected (ledger S123) are done. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md` (tables beside it, every estimate in `data/studies/cp-*.json`, basis class: simulation release v5.9.23) and `dev/reports/history-and-child-credit.md`. Raw data: Zenodo 10.5281/zenodo.25592678 (draft until the owner publishes it).
+The four measurements the owner asked for before the papers are corrected (ledger S123) are done. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md` (tables beside it, every estimate in `data/studies/cp-*.json`, basis class: simulation release v5.9.23) and `dev/reports/history-and-child-credit.md`. Raw data: Zenodo 10.5281/zenodo.25592678 (published Dec 26, 2026).
 
 ## Corrected: cash that is not fully backed (Dec 24, 2026)
 The first results overstated the inflation of a basic income or negative income tax paid for by new money that is half backed or not backed, because the model left the payments out of the income that new money is divided by. The 96 affected comparisons were run again, 500 seeds each (`prereg/2026-12-equal-cost-and-parts.md`, Amendment 2). Use only these, at the same total cost:
