@@ -4,7 +4,7 @@ The study the owner asked for on Dec 27 (ledger S161): Public Trust Foundations 
 
 ## Sentences the results support
 - "In the simulation, holding the price of essentials at Public Trust Foundations did not protect people measurably better than spending the same money as cash, at any of five levels of inflation tested." Say in the same place what the model leaves out (below).
-- "Held prices left slightly fewer people below the cost of living than a percentage discount" (at most 0.7 points under full coverage and 0.9 in the opt-in design), at a somewhat higher cost.
+- "Held prices left slightly fewer people below the cost of living than a percentage discount" (at most 0.7 points under full coverage and 0.9 in the opt-in design, below the one point counted as material), at a somewhat higher cost.
 - "The subsidy changed inflation by less than one point a year in most settings, and raised it by 1.2 to 1.3 points a year in the opt-in design in the Stress environment over 40 years, when new money was half backed or not backed." Never quote only the first half.
 - "When new money is not backed at all, the full-coverage design had lower inflation with held prices than with the same money as cash" (1.4 to 2.3 points a year).
 - "A basic income beside held prices did not do better than a basic income alone of the same total cost, and did worse where payments did not keep up with prices."
