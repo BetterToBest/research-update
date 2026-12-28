@@ -94,3 +94,23 @@ Every cell is published, including null and unfavourable results, in the results
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+### Amendment 1 (Dec 28, 2026, before any outcome of the study was read)
+**Reason.** The owner pointed out that late payments had been tested before. They had, and the plan above should have said so. The study of limits on supply and indexing (`prereg/2026-11-s82-v6-supply-indexing.md`, results Nov 18, 2026, compassionism-simulation `dev/reports/s82-supply-indexing.md`) ran the Basic Unit an eighth of a year, a quarter, one year and two years behind the price of the needs, and wages that follow only part of programme inflation, made up a year later or never. The owner also said then that a yearly adjustment is fine but the ideal is quarterly or monthly. The plan above has neither.
+
+**What that study already showed,** and this one should be read beside:
+- Basic Units a year behind cost the design 0.05 points of basket poverty in Reference at full backing (0.24 Adverse, 0.36 Stress), 3.6 to 6.5 at half backing and 7.0 to 11.1 with no backing (20 years). A quarter behind costs 0.01 to 0.09, 0.6 to 1.4 and 1.5 to 2.7.
+- With no backing, wages that never make up half of programme inflation leave basket poverty higher than with no programme.
+
+**What it did not test,** and why this study goes on: held prices (its Foundation prices rose with the market), cash or a basic income of the same cost, inflation from outside the programme with lags (its lags acted on programme inflation), and months inside a year.
+
+**Added: part D, 30 rows** (20 and 40 years; Reference, Adverse, Stress), the arms of part M in two settings at 4% inflation, with pay as in `yr`:
+
+| Setting | Programme payments |
+|---|---|
+| `qtr4` | adjusted at the start of each quarter from the prices two months before (a quarter of a year behind on average) |
+| `mon4` | adjusted every month from the prices a month and a half before (an eighth of a year behind) |
+
+They are read by the same outcomes, comparisons, Holm families and rules as part M, and Q4 gains the differences `qtr4` and `mon4` minus `now4`. They are the design's own rule, so every table and summary shows them beside `yr4`, which stays the headline. The first summary sentence on payment timing names the delay.
+
+**Commit.** Part D and every slice started from now on run on compassionism-simulation `eca5dc127c9a102b6f8ef932ecd617607687e400`. The first two slices (part M Reference at 20 years, part H) started on `472822f546250c0c97e72f7b97ee45b0759f1e96`. The change only adds the two settings: parts S (66 rows, two seeds) and H (60 rows, one seed) gave identical values on both commits.
