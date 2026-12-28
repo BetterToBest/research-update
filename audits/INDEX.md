@@ -434,6 +434,13 @@ Dec 24, 2026.
 
 Sections (line): The answer 7 · What happened to people 25 · Simpler measures ranked people better 40 · Was the money forecast right? 53 · Side checks 64 · Other outcomes and other years 85 · Limits 100 · How it was checked 108
 
+## 2026-12-28-held-prices-results-for-papers.md (23 lines)
+What the papers may say after the held-prices study (Dec 28, 2026)
+
+The study the owner asked for on Dec 27 (ledger S161): Public Trust Foundations keep the price of food, utilities and public transportation at its first-year level, providers are paid the increase, and that cost is new m
+
+Sections (line): Sentences the results support 5 · Sentences the results do not support 13 · Stated beside every use 18
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
