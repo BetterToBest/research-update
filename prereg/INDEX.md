@@ -276,6 +276,13 @@ The model is judged on two things it can be checked against.
 
 Sections (line): Why 5 · What was already known 8 · Test A: the recession check, rerun 13 · Test B: the 2021 child tax credit 18 · Limits, stated with the results 26 · Decision rules 29 · Amendments 32
 
+## 2026-12-lagging-pay.md (97 lines)
+Preregistration: held prices when pay and payments lag behind prices (Dec 28, 2026)
+
+The owner (Dec 28) asked how a study could show the poverty protection of stable prices when payments lag behind rising ones, which is what the Basic Living Economic Index paper describes with its stock and flow, economi
+
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 19 · Outcomes 54 · Analysis 69 · Decision rules 76 · Limits stated with every result 85 · Reporting 92 · Amendments 95
+
 ## 2026-12-leaving-score-check.md (139 lines)
 Preregistration: does a score of what leaving a job costs match the hardship that follows?
 
