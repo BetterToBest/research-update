@@ -255,12 +255,19 @@ The conversion fee (the conversion tax in the engine) is a policy setting for ea
 
 Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 20 · Outcomes 42 · Analysis 47 · Decision rules 56 · Limits, stated with the results 65 · Reporting 71 · Amendments 74
 
-## 2026-12-equal-cost-and-parts.md (69 lines)
+## 2026-12-equal-cost-and-parts.md (98 lines)
 Preregistration: the design against a basic income at equal cost, what each part adds, and children (Dec 22, 2026)
 
 The review of Dec 22 (`audits/2026-12-22-state-review-before-papers.md`) found that the papers rest on three things never measured on the release engine: how the design compares with other ways of spending the same money
 
-Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57 · Note 1 on the run (Dec 24, 2026; no change to th 66
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 18 · Outcomes 33 · Analysis 39 · Decision rules 46 · Reporting 54 · Amendments 57 · Note 1 on the run (Dec 24, 2026; no change to th 66 · Note 2 on the run (Dec 24, 2026; no change to th 70 · Note 3, a correction of names (Dec 24, 2026; no  74 · Note 4: the older comparison on the same page (D 87 · Note 5 on Amendment 2 (Dec 24, 2026; no change t 91 · Note 6 on Amendment 2 (Dec 24, 2026; no change t 95
+
+## 2026-12-held-prices.md (86 lines)
+Preregistration: holding the price of essentials, against giving the same money as cash (Dec 27, 2026)
+
+The owner (Dec 27): the main advantage of Public Trust Foundations (PTF) over a basic income is that they subsidise essentials so that prices stay stable.
+
+Sections (line): Why 5 · What was already known 10 · Questions 14 · Design 20 · Outcomes 56 · Analysis 61 · Decision rules 67 · Limits stated with every result 75 · Reporting 81 · Amendments 84
 
 ## 2026-12-history-and-child-credit.md (38 lines)
 Preregistration: the history check on the release, and the 2021 child tax credit (Dec 22, 2026)
@@ -269,12 +276,26 @@ The model is judged on two things it can be checked against.
 
 Sections (line): Why 5 · What was already known 8 · Test A: the recession check, rerun 13 · Test B: the 2021 child tax credit 18 · Limits, stated with the results 26 · Decision rules 29 · Amendments 32
 
+## 2026-12-lagging-pay.md (117 lines)
+Preregistration: held prices when pay and payments lag behind prices (Dec 28, 2026)
+
+The owner (Dec 28) asked how a study could show the poverty protection of stable prices when payments lag behind rising ones, which is what the Basic Living Economic Index paper describes with its stock and flow, economi
+
+Sections (line): Why 5 · What was already known 8 · Questions 13 · Design 19 · Outcomes 54 · Analysis 69 · Decision rules 76 · Limits stated with every result 85 · Reporting 92 · Amendments 95 · Amendment 1 (Dec 28, 2026, before any outcome of 98
+
 ## 2026-12-leaving-score-check.md (139 lines)
 Preregistration: does a score of what leaving a job costs match the hardship that follows?
 
 The score **U** is the number of full days of basic living that leaving a job would leave uncovered, over the first year, beyond what would have gone uncovered anyway.
 
 Sections (line): The score 5 · Questions 16 · Data 26 · Design 41 · Outcomes 65 · Analysis 71 · Decision rules 80 · Side checks (always reported, never changing the 110 · What has been seen before this was committed 114 · Limits known in advance 123 · Reporting 132 · Amendments 136
+
+## 2026-12-leaving-score-followup.md (99 lines)
+Preregistration: what else is at play when a job ends? (exploratory follow-up)
+
+After the main result, Duke Johnson asked whether support from a partner, moving somewhere cheaper, or gig work that goes unreported could be at play, and asked for everything that can be evaluated to be evaluated.
+
+Sections (line): Why 7 · Questions 11 · Data 22 · Design 31 · Analysis 58 · Decision rules 64 · What had been seen before this was committed 73 · Tests before the run 81 · What cannot be evaluated with this survey 85 · Reporting 92 · Amendments 96
 
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit

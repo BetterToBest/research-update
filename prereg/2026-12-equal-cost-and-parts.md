@@ -66,3 +66,32 @@ Dated, with the reason, below this line. Nothing above changes after the first r
 ## Note 1 on the run (Dec 24, 2026; no change to the plan)
 
 The 40-year Stress notebook of part C stopped before its first seeds. One of its 32 cash amounts did not match its target: the negative income tax at Basic Unit cost, beside the relief design at a backed share of 0.5, cost $5,404 per adult a year on seeds 1-20 against a target of $5,217 (3.6% over; the tolerance is 0.3%). The plan already says what happens to such a cell: it is reported as not matched and gives no verdict. The runner did not follow that and ended the job. It now goes on, and the tables program marks the cell. The search rule was not changed or repeated to get a match, and the cell stays in its Holm families, so they keep their size. The other matched amounts, in this notebook and in the five part C cells already collected, are all within tolerance. When this was written no outcome of part C or part P had been read, only the checks of shared rows and published means.
+
+## Note 2 on the run (Dec 24, 2026; no change to the plan)
+
+All twelve cells finished and passed rule 6 (768 shared series and 120 published averages compared, 0 differing). Eleven ran from runner commit `981e0a1`, the 40-year Stress cell of part C from `d26b998` (Note 1); the engine is the same. Ten cells were read, and the report drafted from them, while the last two finished runs waited to be downloaded; no run, rule or test changed after that. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`.
+
+## Note 3, a correction of names (Dec 24, 2026; no change to the plan)
+
+Question 2 above misnames two of the five parts. "Pass-Through Funding" is Public Trust Foundations (the runner's switch `ptf`), "safe zones for the unhoused" is Social Zone Harmonization (`szh`), and "housing trusts" is Public Trust Housing (`pth`). The switches in the runner are the engine's own, so the design, the runs and every figure stand. The text above is left as committed.
+
+**Amendment 2 (Dec 24, 2026, after the results were published; before any run it describes).** A defect in how part C prices cash that is not fully backed.
+1. *The defect.* Prices rise by the year's unbacked new money divided by the year's cash income. MODEL_SPEC 6.12 calls that income "aggregate cash income", but the engine adds up wages, conversion income and Social Security only. A basic income or negative income tax payment is left out, so the cash designs' inflation is overstated at a backed share of 0.5 or 0. It was found in the check for the dual-currency paper (20 seeds, 20 years, three environments, not preregistered). Those figures were seen before this was written, so this rerun corrects a known error and is not a blind test. No other rule changes.
+2. *What is run again.* Part C's cash rows at 0.5 and 0: 2 designs x 2 shares x 4 cash rows, in all six cells, seeds 1-500, with the cash payments counted (engine option `yc: 'cash'`, off by default). The amounts are matched again by the same costs-only search (seeds 1-20, tolerance 0.3%), since prices move the cost of a negative income tax.
+3. *What is kept.* Fully backed rows have no unbacked money and contribution rows create none, so they stand. A run on seeds 1-20 checks this: the option must change no value in them. The designs' own rows receive no cash payment and stand.
+4. *Analysis.* The same outcomes, families, tests, materiality and decision rules, applied to all of part C with the new rows in place of the old. These become the published result, whichever way they go. The first rows stay on record, marked as superseded.
+5. *A second reading, reported beside it.* The corrected rule still leaves the Basic Units people spend out of the income in the designs' own rows, while their cost is in the new money. A reading that counts every dollar of support on both sides (`yc: 'all'`: the cash payments and the Basic Units spent) runs both designs and all cash rows at 0.5 and 0, with their amounts matched to it. It never supplies a verdict. Where it changes the direction of a published difference, the text says so.
+6. *A limit to state with every partly backed row.* In the designs, project work and reinvestment count as new output even at a backed share of 0; cash has no such term. What remains of the designs' inflation advantage rests partly on that.
+7. *Computing.* The session machine; no Kaggle and no paid time.
+
+## Note 4: the older comparison on the same page (Dec 24, 2026; before its rerun)
+
+The compare page's Part 1 (engine `cfc3322`, release v5.6, 500 seeds) has the same defect in its money-created tables. They are run again with the original command (`node harness.js testbed 500 match ENV --models=framework --fin=money --v54 --snab --slope`, 20 and 40 years, three environments) on that engine with one change: the design's cash payments are added to the income in the price step, as in Amendment 2, item 2. The command matches the amounts itself. Every row is reported again; the Compassionism rows, and the public grocery and endowment rows, which pay no yearly cash, must not change. The contribution tables stand. Nothing else is changed, and the tables replace the first ones with a dated note.
+
+## Note 5 on Amendment 2 (Dec 24, 2026; no change to the plan)
+
+The corrected rows (item 2) are finished: 96 rows, seeds 1-500, every amount within tolerance, so the cell of Note 1 now has a verdict. Results: compassionism-simulation `dev/reports/equal-cost-and-parts.md`. When the rows of four of the six cells were finished they were read, before the last two; no run, rule or test changed after that. The second reading (item 5) and the older comparison (Note 4) are still running.
+
+## Note 6 on Amendment 2 (Dec 24, 2026; no change to the plan)
+
+The second reading (item 5) and the older comparison (Note 4) are finished, 500 seeds each, every amount within tolerance. The check on seeds 1-20 (item 3) covered all six cells: 72,480 values, none different. The second reading was read as its cells finished; no run, rule or test changed after that. It changes the direction of 24 of 768 published differences, 18 of them the opt-in design's inflation against cash of the same total cost, and the report says so. In the older comparison only the designs that pay cash changed.

@@ -404,13 +404,42 @@ A review at Duke's request: what needs attention before the paper bodies are cor
 
 Sections (line): In short 5 · A. Worth measuring before the papers that depend 8 · 1. The programme against other designs at equal  10 · 2. What each part of the design adds, on the rel 17 · 3. A check against real events 23 · 4. Children 28 · B. Needs attention, no measurement 32 · 5. The reference lists have not been verified, a 34 · 6. Claims made in words are in no work list 52 · 7. The drug policy paper needs a decision about  57 · 8. Two reviewer-facing pages describe the earlie 63 · C. Looked at and not recommended now 66 · Suggested order 72 · Sources opened or searched 78
 
+## 2026-12-24-equal-cost-results-for-papers.md (38 lines)
+What the papers may say after the equal-cost, five-parts and children's study (Dec 24, 2026)
+
+The four measurements the owner asked for before the papers are corrected (ledger S123) are done.
+
+Sections (line): Corrected: cash that is not fully backed (Dec 24 5 · Sentences the results support 18 · Sentences the results do not support 27 · Stated beside every comparison 33 · Correction (Dec 24, 2026, same day) 36
+
+## 2026-12-24-hub-review-part2.md (62 lines)
+Hub review, part 2: wording and figures, page by page (S44)
+
+Read on Dec 24, 2026 as a journalist and as an economist would: every live Hub page outside the frozen v1 archive.
+
+Sections (line): Fixed (research-hub 59, bettertobest.github.io 1 5 · Found in papers that have no correction step 8 · Owner's text and design questions 51 · Decided 57 · Clean 60
+
 - `2026-12-24-leaving-score/` (folder, 3 files)
-## 2026-12-24-leaving-score-results.md (111 lines)
+- `2026-12-24-leaving-score-followup/` (folder, 3 files)
+## 2026-12-24-leaving-score-followup.md (158 lines)
+Results: what else is at play when a job ends?
+
+Dec 24, 2026.
+
+Sections (line): In short 5 · The questions that prompted this 13 · A. Other versions of the score 23 · B. Other factors, among people whose job ended 43 · C. The main questions with other facts allowed f 87 · D. Groups 97 · E. Other kinds of strain 110 · F. Does the score add anything? 124 · Checks 143 · Limits 148 · Files 155
+
+## 2026-12-24-leaving-score-results.md (113 lines)
 Results: does a score of what leaving a job costs match the hardship that follows?
 
 Dec 24, 2026.
 
-Sections (line): The answer 5 · What happened to people 23 · Simpler measures ranked people better 38 · Was the money forecast right? 51 · Side checks 62 · Other outcomes and other years 83 · Limits 98 · How it was checked 106
+Sections (line): The answer 7 · What happened to people 25 · Simpler measures ranked people better 40 · Was the money forecast right? 53 · Side checks 64 · Other outcomes and other years 85 · Limits 100 · How it was checked 108
+
+## 2026-12-28-held-prices-results-for-papers.md (23 lines)
+What the papers may say after the held-prices study (Dec 28, 2026)
+
+The study the owner asked for on Dec 27 (ledger S161): Public Trust Foundations keep the price of food, utilities and public transportation at its first-year level, providers are paid the increase, and that cost is new m
+
+Sections (line): Sentences the results support 5 · Sentences the results do not support 13 · Stated beside every use 18
 
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
