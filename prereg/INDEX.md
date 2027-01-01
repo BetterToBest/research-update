@@ -297,6 +297,13 @@ After the main result, Duke Johnson asked whether support from a partner, moving
 
 Sections (line): Why 7 · Questions 11 · Data 22 · Design 31 · Analysis 58 · Decision rules 64 · What had been seen before this was committed 73 · Tests before the run 81 · What cannot be evaluated with this survey 85 · Reporting 92 · Amendments 96
 
+## 2027-01-held-rent.md (113 lines)
+Preregistration: held rents beside held prices, when rents outpace prices and landlords respond (Jan 1, 2027)
+
+Both earlier studies held the prices of food, utilities and public transportation, about 14% of a single adult's basket, and found no advantage over the same money as cash.
+
+Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 21 · Outcomes 64 · Analysis 83 · Decision rules 91 · Limits stated with every result 100 · Reporting 108 · Amendments 111
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
