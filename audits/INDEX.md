@@ -441,6 +441,13 @@ The study the owner asked for on Dec 27 (ledger S161): Public Trust Foundations 
 
 Sections (line): Sentences the results support 5 · Sentences the results do not support 13 · Stated beside every use 18
 
+## 2027-01-01-lagging-pay-results-for-papers.md (21 lines)
+What the papers may say after the lagging-pay study (Jan 1, 2027)
+
+The follow-up the owner approved on Dec 28 (ledger S163): held Foundation prices when prices rise month by month while pay and payments catch up later.
+
+Sections (line): Sentences the results support 5 · Sentences the results do not support 12 · Stated beside every use 17
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
