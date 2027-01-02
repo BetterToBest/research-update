@@ -297,6 +297,13 @@ After the main result, Duke Johnson asked whether support from a partner, moving
 
 Sections (line): Why 7 · Questions 11 · Data 22 · Design 31 · Analysis 58 · Decision rules 64 · What had been seen before this was committed 73 · Tests before the run 81 · What cannot be evaluated with this survey 85 · Reporting 92 · Amendments 96
 
+## 2027-01-company-tax-households.md (58 lines)
+Preregistration: what a company tax does to households, stage 3 (Jan 2, 2027)
+
+Stages 1 and 2 (`2027-01-company-tax.md`): about 9% of the profit of every corporation raises what the present company tax raises and is the only option that passed the rules in all five years.
+
+Sections (line): What was already known 5 · Questions 8 · Design 16 · Outcomes 31 · Analysis 35 · Decision rules 39 · Limits, stated with every result 47 · Checks before the results are read 50 · Reporting 53 · Amendments 56
+
 ## 2027-01-company-tax.md (85 lines)
 Preregistration: testing company tax options, stages 1 and 2 (Jan 2, 2027)
 
