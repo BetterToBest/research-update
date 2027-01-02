@@ -32,8 +32,8 @@ Nothing.
 ## Pitfalls
 - Housing models: a "9-month reserve" can hide a thin operating reserve. Say how many months sit in the operating reserve and how many in the repair fund; agencies ask for four to six in the first.
 - A PDF's web address can carry a newer date than the document (Delaware's 2024 link holds a 2017 file). Check `pdfinfo`.
-- research-hub 70 and 71 each conflict with 60 in the three `data/claims*` files only. Keep either side and regenerate; never merge by hand.
-- `build_real_estate.py` reads `data/pay-in-model.json`, which 70 changes. The trial merge still passed `--check`.
+- `git fetch origin main` before branching: this step branched from an older local copy and had to merge `main` at the end.
+- Paper branches conflict in the three `data/claims*` files after every merge. Keep either side and regenerate (`CONTRIBUTING.md`, last section); never merge by hand.
 - The monthly housing model earns no interest and holds prices level unless told otherwise. Give tenants' accounts the same interest as the trust before comparing them.
 - **The session machine pauses when no harness-tracked task is running.** Start long runs detached (`setsid nohup`) and keep a tracked waiter or Monitor; a waiter dies at two hours, restart it.
 - Some published folders keep one seed per shard: compare a 2-seed rerun with the first two shards (`part5/cmp_shards.sh` now does).

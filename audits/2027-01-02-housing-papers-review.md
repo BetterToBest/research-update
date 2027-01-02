@@ -132,3 +132,13 @@ Each line changes one thing, with the five better rules, downturns and no extra 
 
 ## Limits
 Departures, arrears, repairs and downturns are all assumed. These results show how money rules behave, not what residents do. Interest at 2% above inflation is not guaranteed for 30 years, and a lender or regulator may insist on a larger reserve. [Costs for tax-credit housing](https://www.prweb.com/releases/affordable_housing_rental_income_operating_expenses_jump_sharply_in_2019/prweb17440111.htm) rose about 3.0% a year from 2010 to 2019; other periods differ.
+
+## What was applied (Jan 2, 2027)
+The owner chose to have the fixes made and the papers merged in order. Every must-fix and should-fix row above is in the published papers. Merged: research-hub 60 with research-update 323, research-hub 70 with bettertobest.github.io 27, then research-hub 71. The wording differs from the suggestions in these places:
+- **R1:** the new paragraph also says that the later check used 7 cents, and that its rows were added after other results had been seen. The same condition was added to the government paper's Section 4.6.
+- **R7:** "a quarter to a third, or nearly half at 7 cents under the complete charter". The second test gives 55% settled, which the first wording left out.
+- **F1:** the same mistake was also in Section 2.4 ($84,600 a year for the five homeowners is 84,600 credits, about $12,700). The 5.3 table counted 400,000 credits as $400,000, so cash plus credits is now about $460,000 of obligations and not $800,000. It still does not balance.
+- **F6:** 55% and not 54%. The financing paper uses the five-year wait, which gives 54.7%; 53.8% is the version where a fifth vests each year.
+- **Also:** a corrections entry for the financing paper, which had none for its January changes.
+
+R9, G7 and F8 needed no change.
