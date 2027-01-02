@@ -304,6 +304,13 @@ Both earlier studies held the prices of food, utilities and public transportatio
 
 Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 21 · Outcomes 64 · Analysis 83 · Decision rules 91 · Limits stated with every result 100 · Reporting 108 · Amendments 111
 
+## 2027-01-housing-portability.md (39 lines)
+Preregistration: moves between housing trusts and small-trust risk
+
+An outside review found that the real estate paper's ledger follows shares of one home in one trust.
+
+Sections (line): Why 5 · Questions 8 · Design 14 · Outcomes 21 · Analysis 26 · Decision rules 29 · Reporting 34 · Amendments 37
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
