@@ -1,16 +1,28 @@
-# Handoff (Dec 23, 2026): S113 record is a draft awaiting publication
+# Handoff (Jan 2, 2027): S172 reviewed the three housing papers
 
 ## Step status
-**S112 done** (Dec 22): see `audits/2026-12-22-s112-esp-full-check-result.md`.
+**S172 done.** Report: `audits/2027-01-02-housing-papers-review.md`. Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
 
-**S113 deposit ready to publish.** The 90 corrected reruns were regenerated on Kaggle (six notebooks, `audits/s103/regen/`) and every one matches the published folders on every seed the detector did not log (2.7 million values, 0 differing). Draft Zenodo record 10.5281/zenodo.25543790 ("Compassionism Simulation: audit reruns and checks", linked to 24636474) holds 14 folders, a README and the manifest, all checksums verified; **Duke publishes it** (publishing is permanent). compassionism-simulation pull request 214 adds the manifest entries (merge after publishing, then set the record's status to published and its date).
+## What shipped
+- research-update pull request 325: the review, the plan for the added tests, scripts and every row (`audits/s172/`).
+- Not touched: research-hub 60, 70 and 71, research-update 323, bettertobest.github.io 27. All are still open drafts and are the owner's to release.
 
-Still open: (1) the OSF copy (osf.io's download host is blocked from the session; uploads are untested); (2) the 28 S112 check notebooks' collected output was never deposited (`manage.py --collect` hit Kaggle's output rate limit; space calls by Retry-After, one listing per notebook); (3) optional clean-up in `audits/2026-12-17-rerun-checklist.md` section 3.
+## Findings in three lines
+- Must fix before merge: real estate 4.9 (its support figures assume level prices), financing 5.2/5.3/9.1 (one credit counted as one dollar), and "not yet merged" wording once 60 merges.
+- With the same public money, better money rules cut late payment from 68% to about 2% of trusts (84% to 6% with downturns) at level prices. If costs outgrow incomes, 9-21% still pay late. The rows with the smaller loan are exploratory.
+- Money alone still does not separate a housing trust from a rental with savings. About $21 a month per home of lower running costs would.
 
-**S123 done** (Dec 24): the four measurements before the papers. Results in compassionism-simulation `dev/reports/equal-cost-and-parts.md` and `dev/reports/history-and-child-credit.md`; what the papers may and may not say: `audits/2026-12-24-equal-cost-results-for-papers.md`. Raw data: Zenodo 10.5281/zenodo.25592678 (15 archives, published Dec 26). The papers that waited on these results can start.
+## In flight
+Nothing from this step.
+
+## Decisions waiting
+- D71: apply the review's fixes to the three papers, then merge, or wait for a read first.
 
 ## Next steps
-1. **S25** (opus, high; one paper per session, drug policy reform first), then S43, S42, S44, S45, S15-S16, S8, then NEEC steps as its ledger orders.
+1. **S173** (opus, high): apply the fixes on the papers' own branches, rebuild PDFs and claims files, then follow D71.
+2. **S174** (opus, high): a confirming test of one improved charter, with the rental given the same rules. Then add it to the real estate paper.
+3. Otherwise **S25** and the Order table in `PLAN.md`. Papers in the owner's review (ledger S164 is the guide) land as each is approved.
+4. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -21,6 +33,9 @@ Still open: (1) the OSF copy (osf.io's download host is blocked from the session
 - `dev/tools/reader_codes_allow.txt` is only for labels that are not ours (a formula symbol such as D0, a report's own numbering), each with a reason. Never use it to let a step code through.
 
 ## Pitfalls
+- research-hub 70 and 71 each conflict with 60 in the three `data/claims*` files only. Keep either side and regenerate; never merge by hand.
+- `build_real_estate.py` reads `data/pay-in-model.json`, which 70 changes. The trial merge still passed `--check`.
+- The monthly housing model earns no interest and holds prices level unless told otherwise. Give tenants' accounts the same interest as the trust before comparing them.
 - **The session machine pauses when no harness-tracked task is running.** Start long runs detached (`setsid nohup`) and keep a tracked waiter or Monitor; a waiter dies at two hours, restart it.
 - Some published folders keep one seed per shard: compare a 2-seed rerun with the first two shards (`part5/cmp_shards.sh` now does).
 - Old runner jobs with `--gzip` write plain JSON under a `.gz` name; the old runner compressed afterwards.
