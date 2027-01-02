@@ -1,25 +1,23 @@
-# Handoff (Jan 2, 2027): S174 confirmed the better housing trust money rules
+# Handoff (Jan 2, 2027): S175 made the tested money rules the housing baseline
 
 ## Step status
-**S174 done.** Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
+**S175 done** (D72 answered yes). Steps S163 to S175 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
 
 ## What shipped
-- Plan, scripts, every row, report and outside reading: research-update 327. Report: `audits/2027-01-02-improved-housing-charter.md`.
-- Real estate paper, new Section 4.10, with the abstract, conclusion, references and corrections log: research-hub 72.
-- The result: late payment falls from 69% to 1% of trusts at level prices (84% to 3% with downturns) with the same public money. When costs outgrow incomes it is 10%, or 22% with downturns, so the 10% mark is not met there. PTH still does not beat a rental with savings.
-- The suggested version keeps 9 months of costs: 6 in the operating reserve, 3 in the repair fund. The other 9 reduce the loan.
+- Real estate, government integration and independent financing papers, PDFs, calculator and corrections log: research-hub 73.
+- Record of what changed and why: research-update 328, `audits/2027-01-02-baseline-money-rules.md`.
+- Same public money. The surplus now covers about 17 cents per credit (14 with full repairs), so 15 cents needs no refinancing in the yearly ledger. Small trusts still need about $56 a month a home to pay 15 cents reliably.
+- Worse than before: a deep downturn empties the smaller operating reserve, and a rental with savings now pays leavers about 8% more than PTH at the same public cost.
 
 ## In flight
 Nothing.
 
 ## Decisions waiting
-- **D72:** should the new money rules become the baseline charter (Section 2.4 and the two other housing papers)? Default: no change; Section 4.10 stays a tested proposal.
-- The other paper drafts still wait for the owner's read (ledger S164 is the guide).
+None from this step. The other paper drafts still wait for the owner's read (ledger S164 is the guide).
 
 ## Next steps
 1. **S25** and the Order table in `PLAN.md`. Papers in the owner's review land as each is approved.
-2. If D72 is yes: change Section 2.4 and the terms in the government and financing papers together. Both still name $75-100 a month as the remedy for late payment; that is true of the present rules only.
-3. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
+2. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -30,6 +28,9 @@ Nothing.
 - `dev/tools/reader_codes_allow.txt` is only for labels that are not ours (a formula symbol such as D0, a report's own numbering), each with a reason. Never use it to let a step code through.
 
 ## Pitfalls
+- Changing the housing calculator's base case: check every `bisect` range and every "same aid" or "same cost" match. Two ranges were silently capped after the money rules changed.
+- `tools/portability_sim.py` and `tools/trust_risk_sim.py` still run the first money rules (`B.SH`), on purpose: Sections 4.8 and 4.9 report them. The present rules are `B.charter()`.
+- Never name a scratch script after a Python module (`re.py` imported itself and ran twice).
 - Housing models: a "9-month reserve" can hide a thin operating reserve. Say how many months sit in the operating reserve and how many in the repair fund; agencies ask for four to six in the first.
 - A PDF's web address can carry a newer date than the document (Delaware's 2024 link holds a 2017 file). Check `pdfinfo`.
 - `git fetch origin main` before branching: this step branched from an older local copy and had to merge `main` at the end.
