@@ -297,6 +297,13 @@ After the main result, Duke Johnson asked whether support from a partner, moving
 
 Sections (line): Why 7 · Questions 11 · Data 22 · Design 31 · Analysis 58 · Decision rules 64 · What had been seen before this was committed 73 · Tests before the run 81 · What cannot be evaluated with this survey 85 · Reporting 92 · Amendments 96
 
+## 2027-01-company-tax.md (73 lines)
+Preregistration: testing company tax options, stages 1 and 2 (Jan 2, 2027)
+
+From `corporate-transformation.html` (draft): all-company receipts of $45.3 trillion and net income of 10.6% of receipts in 2022; current tax of $448.7 billion; margins for nine industries (2.5% in food stores to 19.6% i
+
+Sections (line): What was already known 5 · Questions 8 · Data 15 · Design 19 · Measures of a good outcome (fixed here) 36 · Decision rules 43 · Limits, stated with every result 50 · Reporting 53 · Amendments 56
+
 ## 2027-01-held-rent.md (113 lines)
 Preregistration: held rents beside held prices, when rents outpace prices and landlords respond (Jan 1, 2027)
 
