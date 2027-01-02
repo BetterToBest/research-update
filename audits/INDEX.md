@@ -448,6 +448,13 @@ The follow-up the owner approved on Dec 28 (ledger S163): held Foundation prices
 
 Sections (line): Sentences the results support 5 · Sentences the results do not support 12 · Stated beside every use 17
 
+## 2027-01-02-baseline-money-rules.md (36 lines)
+The tested money rules become the housing charter's baseline (Jan 2, 2027)
+
+Decision D72, answered "Make them the baseline charter".
+
+Sections (line): The rules 5 · What changed (shared $125,000 home, $75,200 of p 8 · Choices 21 · Caught while checking 30 · Where 34
+
 ## 2027-01-02-housing-papers-review.md (145 lines)
 Review of the three housing trust papers, and what would make the trust work better (Jan 2, 2027)
 
