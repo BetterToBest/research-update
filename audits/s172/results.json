@@ -2090,6 +2090,160 @@
    ]
   }
  },
+ "X1 equal risk, accounts earn interest": {
+  "PTH minus rental 1, level dollars, downturns none": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     6116.8,
+     6091.3,
+     6142.2
+    ],
+    "trust_holds_per_home": [
+     -7421.2,
+     -7477.0,
+     -7365.4
+    ],
+    "reserve_gone_pts": [
+     -2.2,
+     -3.4,
+     -0.9
+    ]
+   }
+  },
+  "PTH minus rental 2, level dollars, downturns none": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     -12956.8,
+     -14359.3,
+     -11554.4
+    ],
+    "trust_holds_per_home": [
+     15175.9,
+     13551.6,
+     16800.1
+    ],
+    "reserve_gone_pts": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "PTH minus rental 1, level dollars, downturns shared": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     6102.2,
+     6066.3,
+     6138.1
+    ],
+    "trust_holds_per_home": [
+     -7268.0,
+     -7350.6,
+     -7185.5
+    ],
+    "reserve_gone_pts": [
+     -6.0,
+     -8.1,
+     -3.9
+    ]
+   }
+  },
+  "PTH minus rental 2, level dollars, downturns shared": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     -4925.0,
+     -6362.2,
+     -3487.8
+    ],
+    "trust_holds_per_home": [
+     6146.8,
+     4507.0,
+     7786.6
+    ],
+    "reserve_gone_pts": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "PTH minus rental 1, consistent dollars, downturns none": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     1522.7,
+     944.4,
+     2101.0
+    ],
+    "trust_holds_per_home": [
+     -4261.5,
+     -4910.8,
+     -3612.3
+    ],
+    "reserve_gone_pts": [
+     -13.0,
+     -15.8,
+     -10.2
+    ]
+   }
+  },
+  "PTH minus rental 2, consistent dollars, downturns none": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     -5537.9,
+     -7368.7,
+     -3707.1
+    ],
+    "trust_holds_per_home": [
+     13031.5,
+     10470.3,
+     15592.7
+    ],
+    "reserve_gone_pts": [
+     -0.8,
+     -1.6,
+     -0.1
+    ]
+   }
+  },
+  "PTH minus rental 1, consistent dollars, downturns shared": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     1058.7,
+     398.9,
+     1718.5
+    ],
+    "trust_holds_per_home": [
+     -3570.6,
+     -4301.8,
+     -2839.4
+    ],
+    "reserve_gone_pts": [
+     -24.0,
+     -27.7,
+     -20.3
+    ]
+   }
+  },
+  "PTH minus rental 2, consistent dollars, downturns shared": {
+   "seeds 1-200": {
+    "residents_paid_and_held_per_home": [
+     2691.3,
+     1089.9,
+     4292.8
+    ],
+    "trust_holds_per_home": [
+     1947.6,
+     -299.3,
+     4194.6
+    ],
+    "reserve_gone_pts": [
+     -0.5,
+     -1.1,
+     0.1
+    ]
+   }
+  }
+ },
  "fresh_seed_check": {
   "Q1 rules -, downturns none": {
    "first": [
@@ -2350,6 +2504,422 @@
     33.3
    ],
    "inside": true
+  },
+  "X1 rental 1, accounts earn interest, level dollars, downturns none": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns none": {
+   "first": [
+    1.3,
+    0.4,
+    2.2
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": false
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns none": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "first": [
+    5.7,
+    3.6,
+    7.7
+   ],
+   "fresh": [
+    5.8,
+    4.1,
+    7.6
+   ],
+   "inside": true
+  },
+  "X1 rental 1, accounts earn interest, level dollars, downturns shared": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "first": [
+    4.0,
+    2.4,
+    5.6
+   ],
+   "fresh": [
+    4.3,
+    2.7,
+    6.0
+   ],
+   "inside": true
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns shared": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "first": [
+    12.2,
+    9.5,
+    14.9
+   ],
+   "fresh": [
+    15.3,
+    12.2,
+    18.4
+   ],
+   "inside": false
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns none": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "first": [
+    0.7,
+    0.0,
+    1.3
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "first": [
+    17.7,
+    14.3,
+    21.0
+   ],
+   "fresh": [
+    18.7,
+    15.4,
+    22.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns none": {
+   "first": [
+    39.0,
+    34.7,
+    43.3
+   ],
+   "fresh": [
+    39.8,
+    35.6,
+    44.0
+   ],
+   "inside": true
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns shared": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "first": [
+    2.5,
+    1.3,
+    3.7
+   ],
+   "fresh": [
+    2.3,
+    1.1,
+    3.6
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "first": [
+    36.7,
+    32.2,
+    41.1
+   ],
+   "fresh": [
+    35.0,
+    30.6,
+    39.4
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns shared": {
+   "first": [
+    59.5,
+    55.4,
+    63.6
+   ],
+   "fresh": [
+    57.7,
+    53.3,
+    62.0
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns none": {
+   "first": [
+    2.7,
+    1.3,
+    4.0
+   ],
+   "fresh": [
+    2.0,
+    0.9,
+    3.1
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns none": {
+   "first": [
+    6.7,
+    4.5,
+    8.8
+   ],
+   "fresh": [
+    8.3,
+    6.2,
+    10.4
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "first": [
+    9.3,
+    6.9,
+    11.7
+   ],
+   "fresh": [
+    11.2,
+    8.8,
+    13.5
+   ],
+   "inside": true
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns none": {
+   "first": [
+    0.2,
+    0,
+    0.5
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "first": [
+    9.8,
+    7.2,
+    12.4
+   ],
+   "fresh": [
+    11.3,
+    8.7,
+    14.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns shared": {
+   "first": [
+    18.2,
+    14.6,
+    21.7
+   ],
+   "fresh": [
+    24.0,
+    20.2,
+    27.8
+   ],
+   "inside": false
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "first": [
+    20.8,
+    17.3,
+    24.4
+   ],
+   "fresh": [
+    24.0,
+    20.1,
+    27.9
+   ],
+   "inside": true
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns shared": {
+   "first": [
+    1.7,
+    0.7,
+    2.7
+   ],
+   "fresh": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "first": [
+    1.7,
+    0.6,
+    2.8
+   ],
+   "fresh": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "inside": true
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns none": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "first": [
+    9.0,
+    6.6,
+    11.4
+   ],
+   "fresh": [
+    11.2,
+    8.7,
+    13.6
+   ],
+   "inside": true
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns none": {
+   "first": [
+    2.5,
+    1.2,
+    3.8
+   ],
+   "fresh": [
+    2.2,
+    1.0,
+    3.3
+   ],
+   "inside": true
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "first": [
+    5.8,
+    3.9,
+    7.8
+   ],
+   "fresh": [
+    6.7,
+    4.6,
+    8.7
+   ],
+   "inside": true
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns shared": {
+   "first": [
+    0.0,
+    0,
+    0.0
+   ],
+   "fresh": [
+    0.0,
+    0,
+    0.0
+   ],
+   "inside": true
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "first": [
+    22.5,
+    18.8,
+    26.2
+   ],
+   "fresh": [
+    24.0,
+    20.1,
+    27.9
+   ],
+   "inside": true
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns shared": {
+   "first": [
+    10.3,
+    7.7,
+    12.9
+   ],
+   "fresh": [
+    14.0,
+    11.0,
+    17.0
+   ],
+   "inside": false
   }
  },
  "rows_seeds_1_200": {
@@ -11041,6 +11611,3089 @@
    "late_delay_months": [
     42,
     155
+   ]
+  }
+ },
+ "exploratory_rows_seeds_1_200": {
+  "X1 rental 1, accounts earn interest, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    2.3,
+    1.1,
+    3.6
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    4576,
+    26
+   ],
+   "paid_per_home": [
+    12323,
+    62
+   ],
+   "residents_hold_per_home": [
+    6608,
+    73
+   ],
+   "trust_holds_net_per_home": [
+    44570,
+    1723
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    1.3,
+    0.4,
+    2.2
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.6,
+    0.1,
+    1.0
+   ],
+   "transfers_settled_12_months_pct": [
+    99.3,
+    98.8,
+    99.9
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.3
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6361,
+    41
+   ],
+   "paid_per_home": [
+    17130,
+    96
+   ],
+   "residents_hold_per_home": [
+    7933,
+    95
+   ],
+   "trust_holds_net_per_home": [
+    54936,
+    1725
+   ],
+   "late_delay_months": [
+    21,
+    146
+   ]
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    3.7,
+    2.1,
+    5.3
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    10133,
+    485
+   ],
+   "paid_per_home": [
+    27290,
+    1319
+   ],
+   "residents_hold_per_home": [
+    10913,
+    774
+   ],
+   "trust_holds_net_per_home": [
+    32754,
+    1191
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    5.7,
+    3.6,
+    7.7
+   ],
+   "reserve_gone_pct": [
+    5.3,
+    3.5,
+    7.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.7,
+    0.4,
+    1.1
+   ],
+   "transfers_settled_12_months_pct": [
+    99.3,
+    99.0,
+    99.6
+   ],
+   "claims_cut_pct": [
+    0.6,
+    0.3,
+    0.9
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    8154,
+    80
+   ],
+   "paid_per_home": [
+    21960,
+    204
+   ],
+   "residents_hold_per_home": [
+    12162,
+    240
+   ],
+   "trust_holds_net_per_home": [
+    59476,
+    3451
+   ],
+   "late_delay_months": [
+    25,
+    69
+   ]
+  },
+  "X1 rental 1, accounts earn interest, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    6.8,
+    4.7,
+    9.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    4251,
+    34
+   ],
+   "paid_per_home": [
+    12583,
+    71
+   ],
+   "residents_hold_per_home": [
+    5889,
+    87
+   ],
+   "trust_holds_net_per_home": [
+    34884,
+    1830
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    4.0,
+    2.4,
+    5.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.2,
+    1.3,
+    3.2
+   ],
+   "transfers_settled_12_months_pct": [
+    97.8,
+    96.8,
+    98.8
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.3
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5909,
+    61
+   ],
+   "paid_per_home": [
+    17489,
+    148
+   ],
+   "residents_hold_per_home": [
+    7107,
+    152
+   ],
+   "trust_holds_net_per_home": [
+    45145,
+    1837
+   ],
+   "late_delay_months": [
+    37,
+    121
+   ]
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    9.5,
+    7.0,
+    12.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    7363,
+    451
+   ],
+   "paid_per_home": [
+    21673,
+    1288
+   ],
+   "residents_hold_per_home": [
+    6787,
+    621
+   ],
+   "trust_holds_net_per_home": [
+    26642,
+    1510
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    12.2,
+    9.5,
+    14.9
+   ],
+   "reserve_gone_pct": [
+    15.7,
+    12.6,
+    18.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.8,
+    2.0,
+    3.5
+   ],
+   "transfers_settled_12_months_pct": [
+    97.3,
+    96.5,
+    98.1
+   ],
+   "claims_cut_pct": [
+    1.9,
+    1.3,
+    2.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    7440,
+    126
+   ],
+   "paid_per_home": [
+    21998,
+    325
+   ],
+   "residents_hold_per_home": [
+    10756,
+    285
+   ],
+   "trust_holds_net_per_home": [
+    41199,
+    3523
+   ],
+   "late_delay_months": [
+    47,
+    124
+   ]
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    9217,
+    343
+   ],
+   "paid_per_home": [
+    24820,
+    930
+   ],
+   "residents_hold_per_home": [
+    13185,
+    523
+   ],
+   "trust_holds_net_per_home": [
+    21973,
+    363
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.7,
+    0.0,
+    1.3
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.2,
+    0,
+    0.6
+   ],
+   "transfers_settled_12_months_pct": [
+    99.7,
+    99.3,
+    100
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6372,
+    39
+   ],
+   "paid_per_home": [
+    17158,
+    89
+   ],
+   "residents_hold_per_home": [
+    7906,
+    90
+   ],
+   "trust_holds_net_per_home": [
+    54927,
+    1728
+   ],
+   "late_delay_months": [
+    46,
+    95
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    17.7,
+    14.3,
+    21.0
+   ],
+   "reserve_gone_pct": [
+    2.0,
+    0.8,
+    3.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    4.8,
+    3.6,
+    5.9
+   ],
+   "transfers_settled_12_months_pct": [
+    95.6,
+    94.6,
+    96.7
+   ],
+   "claims_cut_pct": [
+    3.8,
+    2.8,
+    4.7
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    7683,
+    149
+   ],
+   "paid_per_home": [
+    20680,
+    387
+   ],
+   "residents_hold_per_home": [
+    12219,
+    265
+   ],
+   "trust_holds_net_per_home": [
+    55760,
+    3257
+   ],
+   "late_delay_months": [
+    35,
+    103
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    39.0,
+    34.7,
+    43.3
+   ],
+   "reserve_gone_pct": [
+    9.2,
+    6.8,
+    11.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    13.3,
+    11.3,
+    15.3
+   ],
+   "transfers_settled_12_months_pct": [
+    86.4,
+    84.4,
+    88.4
+   ],
+   "claims_cut_pct": [
+    8.9,
+    7.4,
+    10.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6781,
+    218
+   ],
+   "paid_per_home": [
+    18245,
+    577
+   ],
+   "residents_hold_per_home": [
+    13317,
+    380
+   ],
+   "trust_holds_net_per_home": [
+    25689,
+    3017
+   ],
+   "late_delay_months": [
+    54,
+    155
+   ]
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6893,
+    351
+   ],
+   "paid_per_home": [
+    20303,
+    992
+   ],
+   "residents_hold_per_home": [
+    9197,
+    531
+   ],
+   "trust_holds_net_per_home": [
+    21469,
+    422
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    2.5,
+    1.3,
+    3.7
+   ],
+   "reserve_gone_pct": [
+    0.5,
+    0,
+    1.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.9,
+    0.3,
+    1.5
+   ],
+   "transfers_settled_12_months_pct": [
+    99.1,
+    98.5,
+    99.7
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5935,
+    56
+   ],
+   "paid_per_home": [
+    17569,
+    129
+   ],
+   "residents_hold_per_home": [
+    7028,
+    137
+   ],
+   "trust_holds_net_per_home": [
+    45120,
+    1842
+   ],
+   "late_delay_months": [
+    33,
+    170
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    36.7,
+    32.2,
+    41.1
+   ],
+   "reserve_gone_pct": [
+    4.7,
+    2.9,
+    6.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    12.2,
+    10.2,
+    14.2
+   ],
+   "transfers_settled_12_months_pct": [
+    87.7,
+    85.7,
+    89.8
+   ],
+   "claims_cut_pct": [
+    7.7,
+    6.2,
+    9.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    6529,
+    213
+   ],
+   "paid_per_home": [
+    19276,
+    594
+   ],
+   "residents_hold_per_home": [
+    12166,
+    365
+   ],
+   "trust_holds_net_per_home": [
+    38033,
+    3310
+   ],
+   "late_delay_months": [
+    39,
+    137
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    59.5,
+    55.4,
+    63.6
+   ],
+   "reserve_gone_pct": [
+    23.3,
+    19.6,
+    27.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    24.5,
+    21.9,
+    27.0
+   ],
+   "transfers_settled_12_months_pct": [
+    75.0,
+    72.4,
+    77.7
+   ],
+   "claims_cut_pct": [
+    14.5,
+    12.5,
+    16.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5312,
+    261
+   ],
+   "paid_per_home": [
+    15652,
+    740
+   ],
+   "residents_hold_per_home": [
+    13562,
+    533
+   ],
+   "trust_holds_net_per_home": [
+    10371,
+    2935
+   ],
+   "late_delay_months": [
+    56,
+    197
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    2.7,
+    1.3,
+    4.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    1.5,
+    0.6,
+    2.4
+   ],
+   "transfers_settled_12_months_pct": [
+    98.5,
+    97.5,
+    99.5
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6323,
+    51
+   ],
+   "paid_per_home": [
+    17029,
+    129
+   ],
+   "residents_hold_per_home": [
+    8030,
+    126
+   ],
+   "trust_holds_net_per_home": [
+    48983,
+    1718
+   ],
+   "late_delay_months": [
+    48,
+    138
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    6.7,
+    4.5,
+    8.8
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.7,
+    2.4,
+    5.1
+   ],
+   "transfers_settled_12_months_pct": [
+    96.4,
+    95.1,
+    97.8
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.3
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6224,
+    75
+   ],
+   "paid_per_home": [
+    16763,
+    192
+   ],
+   "residents_hold_per_home": [
+    8297,
+    189
+   ],
+   "trust_holds_net_per_home": [
+    35322,
+    1706
+   ],
+   "late_delay_months": [
+    41,
+    133
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    9.3,
+    6.9,
+    11.7
+   ],
+   "reserve_gone_pct": [
+    3.8,
+    2.2,
+    5.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.0,
+    1.3,
+    2.6
+   ],
+   "transfers_settled_12_months_pct": [
+    98.3,
+    97.7,
+    98.9
+   ],
+   "claims_cut_pct": [
+    1.5,
+    1.0,
+    2.1
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    8010,
+    105
+   ],
+   "paid_per_home": [
+    21567,
+    269
+   ],
+   "residents_hold_per_home": [
+    12264,
+    245
+   ],
+   "trust_holds_net_per_home": [
+    54544,
+    3396
+   ],
+   "late_delay_months": [
+    30,
+    94
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.1,
+    0,
+    0.4
+   ],
+   "transfers_settled_12_months_pct": [
+    99.8,
+    99.5,
+    100
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    8314,
+    45
+   ],
+   "paid_per_home": [
+    22392,
+    106
+   ],
+   "residents_hold_per_home": [
+    12644,
+    109
+   ],
+   "trust_holds_net_per_home": [
+    146192,
+    3319
+   ],
+   "late_delay_months": [
+    98,
+    109
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    9.8,
+    7.2,
+    12.4
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    4.5,
+    3.1,
+    5.9
+   ],
+   "transfers_settled_12_months_pct": [
+    95.3,
+    93.8,
+    96.8
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5809,
+    81
+   ],
+   "paid_per_home": [
+    17184,
+    202
+   ],
+   "residents_hold_per_home": [
+    7407,
+    199
+   ],
+   "trust_holds_net_per_home": [
+    39238,
+    1823
+   ],
+   "late_delay_months": [
+    43,
+    151
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    18.2,
+    14.6,
+    21.7
+   ],
+   "reserve_gone_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "vested_leavers_late_or_short_pct": [
+    9.8,
+    7.6,
+    11.9
+   ],
+   "transfers_settled_12_months_pct": [
+    90.2,
+    88.0,
+    92.4
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5576,
+    114
+   ],
+   "paid_per_home": [
+    16479,
+    300
+   ],
+   "residents_hold_per_home": [
+    8105,
+    292
+   ],
+   "trust_holds_net_per_home": [
+    25886,
+    1793
+   ],
+   "late_delay_months": [
+    51,
+    151
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    20.8,
+    17.3,
+    24.4
+   ],
+   "reserve_gone_pct": [
+    11.8,
+    9.1,
+    14.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    5.6,
+    4.4,
+    6.9
+   ],
+   "transfers_settled_12_months_pct": [
+    94.5,
+    93.2,
+    95.8
+   ],
+   "claims_cut_pct": [
+    3.6,
+    2.7,
+    4.6
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    7148,
+    159
+   ],
+   "paid_per_home": [
+    21122,
+    428
+   ],
+   "residents_hold_per_home": [
+    11266,
+    300
+   ],
+   "trust_holds_net_per_home": [
+    36484,
+    3453
+   ],
+   "late_delay_months": [
+    42,
+    142
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    1.7,
+    0.7,
+    2.7
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.7,
+    0.2,
+    1.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.3,
+    98.7,
+    99.8
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    7794,
+    63
+   ],
+   "paid_per_home": [
+    23075,
+    147
+   ],
+   "residents_hold_per_home": [
+    11305,
+    167
+   ],
+   "trust_holds_net_per_home": [
+    126840,
+    3550
+   ],
+   "late_delay_months": [
+    42,
+    179
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    1.7,
+    0.6,
+    2.8
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.7,
+    0.2,
+    1.2
+   ],
+   "transfers_settled_12_months_pct": [
+    99.2,
+    98.7,
+    99.8
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    6348,
+    44
+   ],
+   "paid_per_home": [
+    17096,
+    105
+   ],
+   "residents_hold_per_home": [
+    7969,
+    106
+   ],
+   "trust_holds_net_per_home": [
+    48953,
+    1725
+   ],
+   "late_delay_months": [
+    39,
+    98
+   ]
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    15.8,
+    12.8,
+    18.9
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6877,
+    44
+   ],
+   "paid_per_home": [
+    18520,
+    105
+   ],
+   "residents_hold_per_home": [
+    12622,
+    140
+   ],
+   "trust_holds_net_per_home": [
+    50047,
+    3560
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    9.0,
+    6.6,
+    11.4
+   ],
+   "reserve_gone_pct": [
+    2.0,
+    0.7,
+    3.3
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.2,
+    1.4,
+    2.9
+   ],
+   "transfers_settled_12_months_pct": [
+    98.1,
+    97.3,
+    98.8
+   ],
+   "claims_cut_pct": [
+    1.8,
+    1.2,
+    2.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    7988,
+    114
+   ],
+   "paid_per_home": [
+    21508,
+    294
+   ],
+   "residents_hold_per_home": [
+    12094,
+    252
+   ],
+   "trust_holds_net_per_home": [
+    60120,
+    3366
+   ],
+   "late_delay_months": [
+    35,
+    85
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    2.5,
+    1.2,
+    3.8
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    1.3,
+    0.5,
+    2.0
+   ],
+   "transfers_settled_12_months_pct": [
+    98.7,
+    97.8,
+    99.5
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.1,
+    5.9,
+    6.2
+   ],
+   "cash_per_leaver": [
+    17764,
+    105
+   ],
+   "paid_per_home": [
+    47843,
+    255
+   ],
+   "residents_hold_per_home": [
+    27225,
+    255
+   ],
+   "trust_holds_net_per_home": [
+    89240,
+    3287
+   ],
+   "late_delay_months": [
+    32,
+    92
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    5.8,
+    3.9,
+    7.8
+   ],
+   "reserve_gone_pct": [
+    0.5,
+    0,
+    1.1
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.7,
+    1.6,
+    3.7
+   ],
+   "transfers_settled_12_months_pct": [
+    97.2,
+    96.2,
+    98.3
+   ],
+   "claims_cut_pct": [
+    0.1,
+    0,
+    0.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    5861,
+    70
+   ],
+   "paid_per_home": [
+    17343,
+    169
+   ],
+   "residents_hold_per_home": [
+    7252,
+    169
+   ],
+   "trust_holds_net_per_home": [
+    39186,
+    1832
+   ],
+   "late_delay_months": [
+    52,
+    118
+   ]
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    33.0,
+    28.8,
+    37.2
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6368,
+    57
+   ],
+   "paid_per_home": [
+    18848,
+    125
+   ],
+   "residents_hold_per_home": [
+    11244,
+    167
+   ],
+   "trust_holds_net_per_home": [
+    32160,
+    3660
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    22.5,
+    18.8,
+    26.2
+   ],
+   "reserve_gone_pct": [
+    5.5,
+    3.6,
+    7.4
+   ],
+   "vested_leavers_late_or_short_pct": [
+    6.5,
+    5.1,
+    7.8
+   ],
+   "transfers_settled_12_months_pct": [
+    93.6,
+    92.1,
+    95.0
+   ],
+   "claims_cut_pct": [
+    4.4,
+    3.3,
+    5.4
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    7106,
+    166
+   ],
+   "paid_per_home": [
+    21000,
+    450
+   ],
+   "residents_hold_per_home": [
+    11216,
+    285
+   ],
+   "trust_holds_net_per_home": [
+    41964,
+    3446
+   ],
+   "late_delay_months": [
+    44,
+    138
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    10.3,
+    7.7,
+    12.9
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    5.1,
+    3.5,
+    6.6
+   ],
+   "transfers_settled_12_months_pct": [
+    94.7,
+    93.0,
+    96.4
+   ],
+   "claims_cut_pct": [
+    0.2,
+    0,
+    0.4
+   ],
+   "leavers_with_no_claim_pct": [
+    6.4,
+    6.2,
+    6.5
+   ],
+   "cash_per_leaver": [
+    16548,
+    162
+   ],
+   "paid_per_home": [
+    48979,
+    378
+   ],
+   "residents_hold_per_home": [
+    24679,
+    395
+   ],
+   "trust_holds_net_per_home": [
+    70234,
+    3445
+   ],
+   "late_delay_months": [
+    35,
+    107
+   ]
+  }
+ },
+ "exploratory_rows_seeds_201_400": {
+  "X1 rental 1, accounts earn interest, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    1.8,
+    0.8,
+    2.9
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    4557,
+    29
+   ],
+   "paid_per_home": [
+    12322,
+    60
+   ],
+   "residents_hold_per_home": [
+    6606,
+    69
+   ],
+   "trust_holds_net_per_home": [
+    44671,
+    1671
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6363,
+    37
+   ],
+   "paid_per_home": [
+    17205,
+    69
+   ],
+   "residents_hold_per_home": [
+    7847,
+    70
+   ],
+   "trust_holds_net_per_home": [
+    55051,
+    1671
+   ],
+   "late_delay_months": null
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    3.5,
+    2.0,
+    5.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    10090,
+    463
+   ],
+   "paid_per_home": [
+    27276,
+    1237
+   ],
+   "residents_hold_per_home": [
+    10811,
+    708
+   ],
+   "trust_holds_net_per_home": [
+    33097,
+    1233
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    5.8,
+    4.1,
+    7.6
+   ],
+   "reserve_gone_pct": [
+    7.8,
+    5.7,
+    10.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.5,
+    0.3,
+    0.7
+   ],
+   "transfers_settled_12_months_pct": [
+    99.5,
+    99.3,
+    99.7
+   ],
+   "claims_cut_pct": [
+    0.4,
+    0.2,
+    0.6
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    8172,
+    67
+   ],
+   "paid_per_home": [
+    22097,
+    155
+   ],
+   "residents_hold_per_home": [
+    12062,
+    215
+   ],
+   "trust_holds_net_per_home": [
+    59545,
+    3390
+   ],
+   "late_delay_months": [
+    22,
+    54
+   ]
+  },
+  "X1 rental 1, accounts earn interest, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    8.8,
+    6.6,
+    11.1
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    4230,
+    35
+   ],
+   "paid_per_home": [
+    12638,
+    76
+   ],
+   "residents_hold_per_home": [
+    5809,
+    92
+   ],
+   "trust_holds_net_per_home": [
+    34686,
+    1815
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    4.3,
+    2.7,
+    6.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    1.7,
+    0.9,
+    2.6
+   ],
+   "transfers_settled_12_months_pct": [
+    98.1,
+    97.1,
+    99.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5900,
+    58
+   ],
+   "paid_per_home": [
+    17620,
+    122
+   ],
+   "residents_hold_per_home": [
+    6947,
+    127
+   ],
+   "trust_holds_net_per_home": [
+    44946,
+    1822
+   ],
+   "late_delay_months": [
+    47,
+    119
+   ]
+  },
+  "X1 rental 2, accounts earn interest, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    12.7,
+    10.0,
+    15.3
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    7328,
+    429
+   ],
+   "paid_per_home": [
+    21782,
+    1231
+   ],
+   "residents_hold_per_home": [
+    6517,
+    572
+   ],
+   "trust_holds_net_per_home": [
+    26384,
+    1644
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    15.3,
+    12.2,
+    18.4
+   ],
+   "reserve_gone_pct": [
+    18.5,
+    15.3,
+    21.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.2,
+    2.3,
+    4.1
+   ],
+   "transfers_settled_12_months_pct": [
+    96.5,
+    95.4,
+    97.6
+   ],
+   "claims_cut_pct": [
+    2.2,
+    1.6,
+    2.9
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    7372,
+    127
+   ],
+   "paid_per_home": [
+    22000,
+    336
+   ],
+   "residents_hold_per_home": [
+    10348,
+    310
+   ],
+   "trust_holds_net_per_home": [
+    41149,
+    3440
+   ],
+   "late_delay_months": [
+    40,
+    130
+   ]
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    9194,
+    328
+   ],
+   "paid_per_home": [
+    24861,
+    878
+   ],
+   "residents_hold_per_home": [
+    13045,
+    478
+   ],
+   "trust_holds_net_per_home": [
+    22190,
+    336
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6363,
+    37
+   ],
+   "paid_per_home": [
+    17205,
+    69
+   ],
+   "residents_hold_per_home": [
+    7847,
+    70
+   ],
+   "trust_holds_net_per_home": [
+    55051,
+    1671
+   ],
+   "late_delay_months": null
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    18.7,
+    15.4,
+    22.0
+   ],
+   "reserve_gone_pct": [
+    1.3,
+    0.4,
+    2.2
+   ],
+   "vested_leavers_late_or_short_pct": [
+    5.4,
+    4.3,
+    6.5
+   ],
+   "transfers_settled_12_months_pct": [
+    94.5,
+    93.4,
+    95.7
+   ],
+   "claims_cut_pct": [
+    4.5,
+    3.5,
+    5.4
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    7620,
+    140
+   ],
+   "paid_per_home": [
+    20606,
+    371
+   ],
+   "residents_hold_per_home": [
+    11937,
+    235
+   ],
+   "trust_holds_net_per_home": [
+    56264,
+    3131
+   ],
+   "late_delay_months": [
+    37,
+    103
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    39.8,
+    35.6,
+    44.0
+   ],
+   "reserve_gone_pct": [
+    11.5,
+    9.0,
+    14.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    14.1,
+    12.1,
+    16.1
+   ],
+   "transfers_settled_12_months_pct": [
+    85.6,
+    83.5,
+    87.7
+   ],
+   "claims_cut_pct": [
+    10.1,
+    8.5,
+    11.6
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6708,
+    216
+   ],
+   "paid_per_home": [
+    18139,
+    581
+   ],
+   "residents_hold_per_home": [
+    12687,
+    349
+   ],
+   "trust_holds_net_per_home": [
+    26630,
+    2831
+   ],
+   "late_delay_months": [
+    57,
+    166
+   ]
+  },
+  "X1 rental 2, accounts earn interest, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.2,
+    0,
+    0.5
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6844,
+    338
+   ],
+   "paid_per_home": [
+    20355,
+    965
+   ],
+   "residents_hold_per_home": [
+    8807,
+    500
+   ],
+   "trust_holds_net_per_home": [
+    21600,
+    407
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    2.3,
+    1.1,
+    3.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.7,
+    0.3,
+    1.1
+   ],
+   "transfers_settled_12_months_pct": [
+    99.2,
+    98.8,
+    99.7
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5927,
+    52
+   ],
+   "paid_per_home": [
+    17703,
+    103
+   ],
+   "residents_hold_per_home": [
+    6863,
+    112
+   ],
+   "trust_holds_net_per_home": [
+    44927,
+    1826
+   ],
+   "late_delay_months": [
+    39,
+    62
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    35.0,
+    30.6,
+    39.4
+   ],
+   "reserve_gone_pct": [
+    6.8,
+    4.7,
+    8.9
+   ],
+   "vested_leavers_late_or_short_pct": [
+    13.4,
+    11.3,
+    15.6
+   ],
+   "transfers_settled_12_months_pct": [
+    86.4,
+    84.2,
+    88.7
+   ],
+   "claims_cut_pct": [
+    9.5,
+    7.7,
+    11.2
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    6453,
+    221
+   ],
+   "paid_per_home": [
+    19231,
+    631
+   ],
+   "residents_hold_per_home": [
+    11448,
+    326
+   ],
+   "trust_holds_net_per_home": [
+    38466,
+    3160
+   ],
+   "late_delay_months": [
+    51,
+    184
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    57.7,
+    53.3,
+    62.0
+   ],
+   "reserve_gone_pct": [
+    25.0,
+    21.2,
+    28.8
+   ],
+   "vested_leavers_late_or_short_pct": [
+    24.9,
+    22.2,
+    27.6
+   ],
+   "transfers_settled_12_months_pct": [
+    75.3,
+    72.5,
+    78.1
+   ],
+   "claims_cut_pct": [
+    15.2,
+    12.9,
+    17.5
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5323,
+    268
+   ],
+   "paid_per_home": [
+    15846,
+    777
+   ],
+   "residents_hold_per_home": [
+    12332,
+    574
+   ],
+   "trust_holds_net_per_home": [
+    11136,
+    2724
+   ],
+   "late_delay_months": [
+    63,
+    189
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    2.0,
+    0.9,
+    3.1
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.6,
+    0.2,
+    1.1
+   ],
+   "transfers_settled_12_months_pct": [
+    99.4,
+    99.0,
+    99.8
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6340,
+    41
+   ],
+   "paid_per_home": [
+    17141,
+    82
+   ],
+   "residents_hold_per_home": [
+    7911,
+    83
+   ],
+   "trust_holds_net_per_home": [
+    49075,
+    1669
+   ],
+   "late_delay_months": [
+    31,
+    70
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    8.3,
+    6.2,
+    10.4
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    3.9,
+    2.7,
+    5.0
+   ],
+   "transfers_settled_12_months_pct": [
+    96.1,
+    95.0,
+    97.3
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6221,
+    62
+   ],
+   "paid_per_home": [
+    16822,
+    150
+   ],
+   "residents_hold_per_home": [
+    8231,
+    150
+   ],
+   "trust_holds_net_per_home": [
+    35420,
+    1658
+   ],
+   "late_delay_months": [
+    38,
+    111
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    11.2,
+    8.8,
+    13.5
+   ],
+   "reserve_gone_pct": [
+    5.0,
+    3.3,
+    6.7
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.0,
+    1.5,
+    2.5
+   ],
+   "transfers_settled_12_months_pct": [
+    98.0,
+    97.4,
+    98.5
+   ],
+   "claims_cut_pct": [
+    1.6,
+    1.2,
+    2.1
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    7999,
+    91
+   ],
+   "paid_per_home": [
+    21625,
+    224
+   ],
+   "residents_hold_per_home": [
+    12072,
+    228
+   ],
+   "trust_holds_net_per_home": [
+    54772,
+    3312
+   ],
+   "late_delay_months": [
+    31,
+    79
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "transfers_settled_12_months_pct": [
+    100.0,
+    100.0,
+    100
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    8289,
+    49
+   ],
+   "paid_per_home": [
+    22414,
+    97
+   ],
+   "residents_hold_per_home": [
+    12603,
+    100
+   ],
+   "trust_holds_net_per_home": [
+    146425,
+    3205
+   ],
+   "late_delay_months": null
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ADE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    11.3,
+    8.7,
+    14.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    5.3,
+    3.8,
+    6.8
+   ],
+   "transfers_settled_12_months_pct": [
+    94.7,
+    93.1,
+    96.3
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5769,
+    81
+   ],
+   "paid_per_home": [
+    17220,
+    201
+   ],
+   "residents_hold_per_home": [
+    7347,
+    199
+   ],
+   "trust_holds_net_per_home": [
+    39052,
+    1804
+   ],
+   "late_delay_months": [
+    37,
+    146
+   ]
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    24.0,
+    20.2,
+    27.8
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    12.1,
+    9.8,
+    14.4
+   ],
+   "transfers_settled_12_months_pct": [
+    87.7,
+    85.2,
+    90.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5457,
+    119
+   ],
+   "paid_per_home": [
+    16275,
+    323
+   ],
+   "residents_hold_per_home": [
+    8294,
+    317
+   ],
+   "trust_holds_net_per_home": [
+    25745,
+    1771
+   ],
+   "late_delay_months": [
+    44,
+    150
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    24.0,
+    20.1,
+    27.9
+   ],
+   "reserve_gone_pct": [
+    16.2,
+    13.1,
+    19.3
+   ],
+   "vested_leavers_late_or_short_pct": [
+    6.9,
+    5.6,
+    8.3
+   ],
+   "transfers_settled_12_months_pct": [
+    92.7,
+    91.2,
+    94.2
+   ],
+   "claims_cut_pct": [
+    4.6,
+    3.6,
+    5.6
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    7011,
+    170
+   ],
+   "paid_per_home": [
+    20904,
+    469
+   ],
+   "residents_hold_per_home": [
+    10891,
+    336
+   ],
+   "trust_holds_net_per_home": [
+    36676,
+    3337
+   ],
+   "late_delay_months": [
+    47,
+    158
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 7 cents, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    1.0,
+    0.2,
+    1.8
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.2,
+    0.0,
+    0.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.8,
+    99.7,
+    100.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    7779,
+    63
+   ],
+   "paid_per_home": [
+    23246,
+    138
+   ],
+   "residents_hold_per_home": [
+    11088,
+    162
+   ],
+   "trust_holds_net_per_home": [
+    126428,
+    3521
+   ],
+   "late_delay_months": [
+    24,
+    36
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.8,
+    0.1,
+    1.6
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.1,
+    0.0,
+    0.3
+   ],
+   "transfers_settled_12_months_pct": [
+    99.9,
+    99.8,
+    100.0
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    6357,
+    38
+   ],
+   "paid_per_home": [
+    17189,
+    70
+   ],
+   "residents_hold_per_home": [
+    7863,
+    72
+   ],
+   "trust_holds_net_per_home": [
+    49067,
+    1671
+   ],
+   "late_delay_months": [
+    21,
+    46
+   ]
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    17.7,
+    14.6,
+    20.7
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6849,
+    49
+   ],
+   "paid_per_home": [
+    18518,
+    106
+   ],
+   "residents_hold_per_home": [
+    12617,
+    131
+   ],
+   "trust_holds_net_per_home": [
+    50186,
+    3484
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    11.2,
+    8.7,
+    13.6
+   ],
+   "reserve_gone_pct": [
+    1.5,
+    0.5,
+    2.5
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.3,
+    1.7,
+    3.0
+   ],
+   "transfers_settled_12_months_pct": [
+    97.6,
+    96.9,
+    98.3
+   ],
+   "claims_cut_pct": [
+    2.0,
+    1.5,
+    2.6
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    7957,
+    100
+   ],
+   "paid_per_home": [
+    21515,
+    255
+   ],
+   "residents_hold_per_home": [
+    11930,
+    214
+   ],
+   "trust_holds_net_per_home": [
+    60382,
+    3280
+   ],
+   "late_delay_months": [
+    35,
+    82
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns none": {
+   "trusts_failing_pct": [
+    2.2,
+    1.0,
+    3.3
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    0.5,
+    0.2,
+    0.9
+   ],
+   "transfers_settled_12_months_pct": [
+    99.6,
+    99.4,
+    99.9
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.3,
+    6.1,
+    6.4
+   ],
+   "cash_per_leaver": [
+    17753,
+    107
+   ],
+   "paid_per_home": [
+    48003,
+    210
+   ],
+   "residents_hold_per_home": [
+    27034,
+    216
+   ],
+   "trust_holds_net_per_home": [
+    89380,
+    3198
+   ],
+   "late_delay_months": [
+    18,
+    29
+   ]
+  },
+  "X2 12 months kept, 6 used to borrow less, rules ABDE, level dollars, downturns shared": {
+   "trusts_failing_pct": [
+    6.7,
+    4.6,
+    8.7
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    2.6,
+    1.6,
+    3.6
+   ],
+   "transfers_settled_12_months_pct": [
+    97.4,
+    96.2,
+    98.5
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    5848,
+    70
+   ],
+   "paid_per_home": [
+    17457,
+    159
+   ],
+   "residents_hold_per_home": [
+    7110,
+    159
+   ],
+   "trust_holds_net_per_home": [
+    38989,
+    1816
+   ],
+   "late_delay_months": [
+    43,
+    147
+   ]
+  },
+  "X1 rental 1, accounts earn interest, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "reserve_gone_pct": [
+    31.5,
+    27.5,
+    35.5
+   ],
+   "vested_leavers_late_or_short_pct": null,
+   "transfers_settled_12_months_pct": null,
+   "claims_cut_pct": null,
+   "leavers_with_no_claim_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "cash_per_leaver": [
+    6338,
+    59
+   ],
+   "paid_per_home": [
+    18935,
+    132
+   ],
+   "residents_hold_per_home": [
+    11091,
+    176
+   ],
+   "trust_holds_net_per_home": [
+    31914,
+    3621
+   ],
+   "late_delay_months": null
+  },
+  "X2 9 months kept, 9 used to borrow less, rules ADE, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    24.0,
+    20.1,
+    27.9
+   ],
+   "reserve_gone_pct": [
+    7.5,
+    5.4,
+    9.6
+   ],
+   "vested_leavers_late_or_short_pct": [
+    7.9,
+    6.3,
+    9.4
+   ],
+   "transfers_settled_12_months_pct": [
+    91.9,
+    90.2,
+    93.6
+   ],
+   "claims_cut_pct": [
+    5.6,
+    4.4,
+    6.9
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    6962,
+    176
+   ],
+   "paid_per_home": [
+    20766,
+    493
+   ],
+   "residents_hold_per_home": [
+    10853,
+    283
+   ],
+   "trust_holds_net_per_home": [
+    42160,
+    3331
+   ],
+   "late_delay_months": [
+    48,
+    168
+   ]
+  },
+  "X3 costs rise with incomes, rules ABCDE, 15 cents, consistent dollars, downturns shared": {
+   "trusts_failing_pct": [
+    14.0,
+    11.0,
+    17.0
+   ],
+   "reserve_gone_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "vested_leavers_late_or_short_pct": [
+    5.5,
+    3.9,
+    7.0
+   ],
+   "transfers_settled_12_months_pct": [
+    94.5,
+    92.8,
+    96.1
+   ],
+   "claims_cut_pct": [
+    0.0,
+    0,
+    0.0
+   ],
+   "leavers_with_no_claim_pct": [
+    6.6,
+    6.5,
+    6.8
+   ],
+   "cash_per_leaver": [
+    16500,
+    163
+   ],
+   "paid_per_home": [
+    49281,
+    360
+   ],
+   "residents_hold_per_home": [
+    24292,
+    386
+   ],
+   "trust_holds_net_per_home": [
+    69799,
+    3415
+   ],
+   "late_delay_months": [
+    34,
+    90
    ]
   }
  },
