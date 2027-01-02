@@ -311,6 +311,13 @@ An outside review found that the real estate paper's ledger follows shares of on
 
 Sections (line): Why 5 · Questions 8 · Design 14 · Outcomes 21 · Analysis 26 · Decision rules 29 · Reporting 34 · Amendments 37
 
+## 2027-01-housing-trust-risk.md (44 lines)
+Preregistration: why small housing trusts pay late, and what it takes to fix it
+
+A further outside review asked for four things: a matched comparison of the yearly and monthly models, the complete charter in the monthly model, gradual vesting under shocks that hit several trusts together, and a renta
+
+Sections (line): Why 5 · Questions 8 · Design 16 · Outcomes 27 · Analysis 30 · Decision rules 33 · Reporting 39 · Amendments 42
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
