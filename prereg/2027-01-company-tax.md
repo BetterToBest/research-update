@@ -1,0 +1,57 @@
+# Preregistration: testing company tax options, stages 1 and 2 (Jan 2, 2027)
+
+Committed Jan 2, 2027, before any calculation below was run. This is accounting on published industry tables plus a reading of published studies. It does not use the simulation engine. Owner's request: ledger S171, after D59 ("this is a policy-lever ... research and test for the best outcome, then report a suggested rate based on what we found"). Stage 3 (households, in the simulation) gets its own preregistration.
+
+## What was already known
+From `corporate-transformation.html` (draft): all-company receipts of $45.3 trillion and net income of 10.6% of receipts in 2022; current tax of $448.7 billion; margins for nine industries (2.5% in food stores to 19.6% in information); 10-15% of receipts would raise $4.5-6.8 trillion and take about all average profit or more; $800-900 billion needs about 1.8-2.0% of receipts. Abstracts of some studies for stage 2 had been read. Nothing else was calculated. It follows that a 10-15% revenue tax was already expected to fail rule C2, and that a revenue tax is taxed repeatedly by construction (C4).
+
+## Questions
+- **Q1.** What does each base (revenue, value added, profit) raise at each rate, and which rate raises the same money on each?
+- **Q2.** How much of each industry's profit does it take, and how much falls on companies that lose money, and on small companies?
+- **Q3.** If passed on, how much do consumer prices rise, and how much of a revenue tax is tax on tax?
+- **Q4.** Can the paper's behavior adjustments (-7 to +15 points) be used at the rates that pass?
+- **Q5.** With company responses taken from published studies, which rates still pass?
+
+## Data
+- IRS, Corporation Income Tax Returns, tax year 2022: tables 5.1 and 5.2 (industry; all returns, returns with net income), 12 (cost of goods sold), 2.1 and 2.2 (size of assets).
+- BEA input-output accounts, 2022, summary level: use table and consumer spending. If they cannot be obtained, Q3 is reported as not answered.
+
+## Design
+**Bases.** *Revenue:* business receipts. *Value added:* two estimates, because the IRS tables do not separate every purchase. Low: labor cost (officers, salaries, cost of labor, pensions, benefits), net interest paid, depreciation, depletion, amortization, taxes and licenses, and net income. High: business receipts less purchases, repairs, rents, advertising, bad debts and other deductions. All results use the low estimate (it raises less); the high one is shown beside it. *Profit:* net income of returns that have net income. Finance is shown separately, since value added is hard to define there.
+
+**Rates.** Revenue 0.25, 0.5, 1, 1.5, 2, 3, 5, 10, 15%. Value added 1, 2, 2.5, 3, 4, 5, 7.5, 10, 12.5, 15, 20%. Profit 5, 10, 15, 21, 25, 30, 35, 40%.
+
+**Setting.** The new tax replaces the present federal company tax (main), or is added to it (secondary).
+
+**Money targets.** T1: the present $448.7 billion. T2: $850 billion, the middle of the paper's first expectation.
+
+**Industries.** The 19 IRS sectors, and food and beverage stores.
+
+**Prices.** Open input-output price model, full pass-through, all private industries taxed: for revenue p = (A'p + v)/(1 - t); for value added p = A'p + v/(1 - t). Consumer prices are weighted by consumer spending. BEA counts only the margin of wholesalers and retailers, so their revenue tax is scaled by IRS receipts over receipts less purchases. Owner-occupied housing and government are not taxed. Tax on tax is the share of the tax in consumer prices above what one charge at the final sale would give.
+
+**Behavior adjustments.** Shown as points, as the paper has them, and scaled in proportion to the base rate. Tax data do not show which companies would qualify, so only the bounds are reported.
+
+**Stage 2.** Studies are read for price, pay, investment or reported-profit, and evasion or merger responses to each base. Each reading records version, who funded it where stated, and whether the full text or only the abstract was read. Low, middle and high cases are then written below as an amendment, before the cases are applied.
+
+## Measures of a good outcome (fixed here)
+Thresholds are design parameters, chosen in advance and swept.
+- **C1, enough money:** raises the target (T1 and T2 apart) after the middle response.
+- **C2, no industry taxed beyond what it can bear:** the tax is at most 50% of net profit (net income less deficit) in every one of the 19 sectors, before prices change. Sweep 33%, 50%, 75%.
+- **C3, little added cost for households:** consumer prices rise by at most 2% in the middle case. Sweep 1, 2, 3, 5%. Removing the present tax earns no credit.
+- **C4, no advantage for size alone:** tax on tax is at most 10% of the tax in consumer prices.
+
+## Decision rules
+1. The *suggested range* for a base and target is the set of rates passing C1 to C4. If no rate passes, the report says so and names the rule that fails.
+2. Results are given with and without C4, because a revenue tax is expected to fail it at any rate.
+3. If more than one base passes, all are reported with their trade-offs. None is called best unless it passes under every swept threshold where another fails.
+4. A suggested range from stages 1 and 2 is called a *first* range. It may change with stage 3.
+5. The rate remains a policy choice.
+
+## Limits, stated with every result
+Industry averages hide differences between companies. Corporations only; partnerships and sole owners are not in the IRS tables. One year, 2022, when profits were high. Prices respond in full in the price model, and quantities do not change. Money raised by other taxes is not followed.
+
+## Reporting
+Every cell is published, including results against the proposal: calculation file and data in research-hub (`tools/build_company_tax.py`, `data/company-tax.json`), a plain-words report, and the paper.
+
+## Amendments
+Dated, with the reason, below this line. Nothing above changes after the first run.
