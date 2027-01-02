@@ -12,7 +12,7 @@ import portability_sim as P
 from portability_sim import REPAIRS, LOAN, DEBT, RESERVE, YEARS, MONTHS, NET
 
 NEW = dict(repair_cap=0, repair_months=0, reserve_months=18, share_refill=False, interest=0.0, pool=False, savings_last=False,
-           grow_pay=0.0, grow_cost=0.0, repair_scale=1.0, run_scale=1.0, sick_scale=1.0, exits=.10, acct_interest=False, paydown_months=0)
+           grow_pay=0.0, grow_cost=0.0, repair_scale=1.0, run_scale=1.0, sick_scale=1.0, exits=.10, acct_interest=False, paydown_months=0, fund_backs=False)
 BASE = {**P.BASE, **NEW}
 GROWS = lambda c: c["grow_cost"] or c["repair_scale"] != 1
 
@@ -88,7 +88,9 @@ def network(seed, c, aid):
         if c["pool"]: repair[:] = repair.sum() / T
         short = np.minimum(repair, 0); repair -= short; surplus = surplus + short
         down = np.minimum(surplus, 0); up = np.maximum(surplus, 0)
-        reserve += down; top = np.minimum(up, np.maximum(0, target - reserve))
+        reserve += down
+        if c["fund_backs"]: x = np.minimum(np.maximum(0, fund), np.maximum(0, target - reserve)); reserve += x; fund -= x   # S174: a rental's own surplus fund tops up its reserve
+        top = np.minimum(up, np.maximum(0, target - reserve))
         if c["share_refill"]: top = np.where(reserve >= target * 2 / 3, np.minimum(top, up / 2), top)
         reserve += top; spare = up - top
         if c["savings_last"]:                                                   # rental 2: what is left after the refill goes to tenants' accounts

@@ -1,0 +1,332 @@
+{
+ "present rules, level prices": {
+  "1": {
+   "payment": 1455,
+   "share_of_income_pct": 30.6
+  },
+  "10": {
+   "payment": 1455,
+   "share_of_income_pct": 30.6
+  },
+  "20": {
+   "payment": 1455,
+   "share_of_income_pct": 30.6
+  },
+  "30": {
+   "payment": 1455,
+   "share_of_income_pct": 30.6
+  },
+  "31": {
+   "payment": 1121,
+   "share_of_income_pct": 23.6
+  },
+  "45": {
+   "payment": 1121,
+   "share_of_income_pct": 23.6
+  }
+ },
+ "present rules, costs rise with incomes": {
+  "1": {
+   "payment": 1502,
+   "share_of_income_pct": 31.6
+  },
+  "10": {
+   "payment": 1443,
+   "share_of_income_pct": 30.3
+  },
+  "20": {
+   "payment": 1389,
+   "share_of_income_pct": 29.2
+  },
+  "30": {
+   "payment": 1346,
+   "share_of_income_pct": 28.3
+  },
+  "31": {
+   "payment": 1168,
+   "share_of_income_pct": 24.6
+  },
+  "45": {
+   "payment": 1168,
+   "share_of_income_pct": 24.6
+  }
+ },
+ "present rules, costs 0.4 points faster": {
+  "1": {
+   "payment": 1511,
+   "share_of_income_pct": 31.8
+  },
+  "10": {
+   "payment": 1493,
+   "share_of_income_pct": 31.4
+  },
+  "20": {
+   "payment": 1488,
+   "share_of_income_pct": 31.3
+  },
+  "30": {
+   "payment": 1495,
+   "share_of_income_pct": 31.5
+  },
+  "31": {
+   "payment": 1322,
+   "share_of_income_pct": 27.8
+  },
+  "45": {
+   "payment": 1397,
+   "share_of_income_pct": 29.4
+  }
+ },
+ "present rules, costs 0.8 points faster": {
+  "1": {
+   "payment": 1519,
+   "share_of_income_pct": 32.0
+  },
+  "10": {
+   "payment": 1546,
+   "share_of_income_pct": 32.5
+  },
+  "20": {
+   "payment": 1595,
+   "share_of_income_pct": 33.6
+  },
+  "30": {
+   "payment": 1663,
+   "share_of_income_pct": 35.0
+  },
+  "31": {
+   "payment": 1497,
+   "share_of_income_pct": 31.5
+  },
+  "45": {
+   "payment": 1670,
+   "share_of_income_pct": 35.1
+  }
+ },
+ "C12, level prices": {
+  "1": {
+   "payment": 1367,
+   "share_of_income_pct": 28.7
+  },
+  "10": {
+   "payment": 1367,
+   "share_of_income_pct": 28.7
+  },
+  "20": {
+   "payment": 1367,
+   "share_of_income_pct": 28.7
+  },
+  "30": {
+   "payment": 1367,
+   "share_of_income_pct": 28.7
+  },
+  "31": {
+   "payment": 1092,
+   "share_of_income_pct": 23.0
+  },
+  "45": {
+   "payment": 1092,
+   "share_of_income_pct": 23.0
+  }
+ },
+ "C12, costs rise with incomes": {
+  "1": {
+   "payment": 1367,
+   "share_of_income_pct": 28.7
+  },
+  "10": {
+   "payment": 1318,
+   "share_of_income_pct": 27.7
+  },
+  "20": {
+   "payment": 1274,
+   "share_of_income_pct": 26.8
+  },
+  "30": {
+   "payment": 1238,
+   "share_of_income_pct": 26.0
+  },
+  "31": {
+   "payment": 1092,
+   "share_of_income_pct": 23.0
+  },
+  "45": {
+   "payment": 1092,
+   "share_of_income_pct": 23.0
+  }
+ },
+ "C12, costs 0.4 points faster": {
+  "1": {
+   "payment": 1372,
+   "share_of_income_pct": 28.9
+  },
+  "10": {
+   "payment": 1363,
+   "share_of_income_pct": 28.7
+  },
+  "20": {
+   "payment": 1364,
+   "share_of_income_pct": 28.7
+  },
+  "30": {
+   "payment": 1375,
+   "share_of_income_pct": 28.9
+  },
+  "31": {
+   "payment": 1234,
+   "share_of_income_pct": 26.0
+  },
+  "45": {
+   "payment": 1303,
+   "share_of_income_pct": 27.4
+  }
+ },
+ "C12, costs 0.8 points faster": {
+  "1": {
+   "payment": 1378,
+   "share_of_income_pct": 29.0
+  },
+  "10": {
+   "payment": 1409,
+   "share_of_income_pct": 29.6
+  },
+  "20": {
+   "payment": 1461,
+   "share_of_income_pct": 30.7
+  },
+  "30": {
+   "payment": 1529,
+   "share_of_income_pct": 32.2
+  },
+  "31": {
+   "payment": 1394,
+   "share_of_income_pct": 29.3
+  },
+  "45": {
+   "payment": 1554,
+   "share_of_income_pct": 32.7
+  }
+ },
+ "C9, level prices": {
+  "1": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "10": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "20": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "30": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "31": {
+   "payment": 1099,
+   "share_of_income_pct": 23.1
+  },
+  "45": {
+   "payment": 1099,
+   "share_of_income_pct": 23.1
+  }
+ },
+ "C9, costs rise with incomes": {
+  "1": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "10": {
+   "payment": 1301,
+   "share_of_income_pct": 27.4
+  },
+  "20": {
+   "payment": 1261,
+   "share_of_income_pct": 26.5
+  },
+  "30": {
+   "payment": 1229,
+   "share_of_income_pct": 25.9
+  },
+  "31": {
+   "payment": 1099,
+   "share_of_income_pct": 23.1
+  },
+  "45": {
+   "payment": 1099,
+   "share_of_income_pct": 23.1
+  }
+ },
+ "C9, costs 0.4 points faster": {
+  "1": {
+   "payment": 1349,
+   "share_of_income_pct": 28.4
+  },
+  "10": {
+   "payment": 1344,
+   "share_of_income_pct": 28.3
+  },
+  "20": {
+   "payment": 1350,
+   "share_of_income_pct": 28.4
+  },
+  "30": {
+   "payment": 1366,
+   "share_of_income_pct": 28.7
+  },
+  "31": {
+   "payment": 1240,
+   "share_of_income_pct": 26.1
+  },
+  "45": {
+   "payment": 1310,
+   "share_of_income_pct": 27.6
+  }
+ },
+ "C9, costs 0.8 points faster": {
+  "1": {
+   "payment": 1353,
+   "share_of_income_pct": 28.5
+  },
+  "10": {
+   "payment": 1390,
+   "share_of_income_pct": 29.2
+  },
+  "20": {
+   "payment": 1447,
+   "share_of_income_pct": 30.4
+  },
+  "30": {
+   "payment": 1519,
+   "share_of_income_pct": 32.0
+  },
+  "31": {
+   "payment": 1399,
+   "share_of_income_pct": 29.4
+  },
+  "45": {
+   "payment": 1561,
+   "share_of_income_pct": 32.8
+  }
+ },
+ "loan": {
+  "present rules": {
+   "loan": 44342,
+   "monthly": 301.0
+  },
+  "C12": {
+   "loan": 36484,
+   "monthly": 247.6
+  },
+  "C9": {
+   "loan": 32555,
+   "monthly": 221.0
+  }
+ },
+ "charged": {
+  "payment": 1426,
+  "income": 4754
+ }
+}

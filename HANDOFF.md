@@ -1,24 +1,24 @@
-# Handoff (Jan 2, 2027): S173 fixed and merged the three housing papers
+# Handoff (Jan 2, 2027): S174 confirmed the better housing trust money rules
 
 ## Step status
-**S173 done**, with D71 followed (fix, then merge in order). Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
+**S174 done.** Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
 
-## What shipped (all merged Jan 2)
-- Real estate paper: research-hub 60 (`ba0e0e1`) with its test plans, research-update 323 (`3f4c2dc`).
-- Government paper: research-hub 70 (`ec670d9`) with the index files, bettertobest.github.io 27 (`e6f825a`).
-- Financing paper: research-hub 71 (`5c80539`).
-- What was applied, and where the wording differs from the review: `audits/2027-01-02-housing-papers-review.md`, last section.
-- The three review drafts each list the last changes and link to the published page. The financing draft's first tab is still the Dec 22 text and says so.
+## What shipped
+- Plan, scripts, every row, report and outside reading: research-update 327. Report: `audits/2027-01-02-improved-housing-charter.md`.
+- Real estate paper, new Section 4.10, with the abstract, conclusion, references and corrections log: research-hub 72.
+- The result: late payment falls from 69% to 1% of trusts at level prices (84% to 3% with downturns) with the same public money. When costs outgrow incomes it is 10%, or 22% with downturns, so the 10% mark is not met there. PTH still does not beat a rental with savings.
+- The suggested version keeps 9 months of costs: 6 in the operating reserve, 3 in the repair fund. The other 9 reduce the loan.
 
 ## In flight
 Nothing.
 
 ## Decisions waiting
-Nothing from this step. The other paper drafts still wait for the owner's read (ledger S164 is the guide).
+- **D72:** should the new money rules become the baseline charter (Section 2.4 and the two other housing papers)? Default: no change; Section 4.10 stays a tested proposal.
+- The other paper drafts still wait for the owner's read (ledger S164 is the guide).
 
 ## Next steps
-1. **S174** (opus, high): a confirming test of one improved charter, with the rental given the same rules. Write the plan first. Then draft a new section for the real estate paper. `audits/s172/README.md` pins research-hub `f52b2d2` for the model code.
-2. Otherwise **S25** and the Order table in `PLAN.md`. Papers in the owner's review land as each is approved.
+1. **S25** and the Order table in `PLAN.md`. Papers in the owner's review land as each is approved.
+2. If D72 is yes: change Section 2.4 and the terms in the government and financing papers together. Both still name $75-100 a month as the remedy for late payment; that is true of the present rules only.
 3. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
@@ -30,6 +30,9 @@ Nothing from this step. The other paper drafts still wait for the owner's read (
 - `dev/tools/reader_codes_allow.txt` is only for labels that are not ours (a formula symbol such as D0, a report's own numbering), each with a reason. Never use it to let a step code through.
 
 ## Pitfalls
+- Housing models: a "9-month reserve" can hide a thin operating reserve. Say how many months sit in the operating reserve and how many in the repair fund; agencies ask for four to six in the first.
+- A PDF's web address can carry a newer date than the document (Delaware's 2024 link holds a 2017 file). Check `pdfinfo`.
+- `git fetch origin main` before branching: this step branched from an older local copy and had to merge `main` at the end.
 - Paper branches conflict in the three `data/claims*` files after every merge. Keep either side and regenerate (`CONTRIBUTING.md`, last section); never merge by hand.
 - The monthly housing model earns no interest and holds prices level unless told otherwise. Give tenants' accounts the same interest as the trust before comparing them.
 - **The session machine pauses when no harness-tracked task is running.** Start long runs detached (`setsid nohup`) and keep a tracked waiter or Monitor; a waiter dies at two hours, restart it.
