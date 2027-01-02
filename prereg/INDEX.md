@@ -311,6 +311,20 @@ Recent corrections made Public Trust Housing (PTH) look weaker: a credit funds 7
 
 Sections (line): Why 5 · Questions 13 · Design 21 · Outcomes 43 · Analysis 46 · Decision rules 49 · Reporting 57 · Amendments 60
 
+## 2027-01-housing-portability.md (41 lines)
+Preregistration: moves between housing trusts and small-trust risk
+
+An outside review found that the real estate paper's ledger follows shares of one home in one trust.
+
+Sections (line): Why 5 · Questions 8 · Design 14 · Outcomes 21 · Analysis 26 · Decision rules 29 · Reporting 34 · Amendments 37
+
+## 2027-01-housing-trust-risk.md (44 lines)
+Preregistration: why small housing trusts pay late, and what it takes to fix it
+
+A further outside review asked for four things: a matched comparison of the yearly and monthly models, the complete charter in the monthly model, gradual vesting under shocks that hit several trusts together, and a renta
+
+Sections (line): Why 5 · Questions 8 · Design 16 · Outcomes 27 · Analysis 30 · Decision rules 33 · Reporting 39 · Amendments 42
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
