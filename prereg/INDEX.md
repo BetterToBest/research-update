@@ -304,6 +304,13 @@ Both earlier studies held the prices of food, utilities and public transportatio
 
 Sections (line): Why 5 · What was already known 8 · Questions 14 · Design 21 · Outcomes 64 · Analysis 83 · Decision rules 91 · Limits stated with every result 100 · Reporting 108 · Amendments 111
 
+## 2027-01-housing-improvement-levers.md (62 lines)
+Preregistration: what would make a housing trust cheaper to live in and steadier to run
+
+Recent corrections made Public Trust Housing (PTH) look weaker: a credit funds 7 cents and not 40, two thirds of small trusts pay someone late, and a nonprofit rental with savings pays leavers about the same.
+
+Sections (line): Why 5 · Questions 13 · Design 21 · Outcomes 43 · Analysis 46 · Decision rules 49 · Reporting 57 · Amendments 60
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
