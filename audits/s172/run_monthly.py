@@ -66,13 +66,15 @@ def extra_rows():
                 for p in ("ADE", "ABDE"): R[f"X2 {keep} months kept, {18 - keep} used to borrow less, rules {p}{d}"] = ({**E.BASE, **FULL, **k, "repair_months": 6 if "B" in p else 0, "reserve_months": keep, "paydown_months": 18 - keep}, 0.0)
             R[f"X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower{d}"] = ({**E.BASE, **FULL, **k, "repair_months": 0, "reserve_months": 9, "paydown_months": 9, "extra_aid": -40.0}, 0.0)
         for c in (7, 15): R[f"X3 costs rise with incomes, rules ABCDE, {c} cents, consistent dollars, downturns {s}"] = ({**E.BASE, **FULL, **rules("ABCE"), **GI, "grow_pay": .022, "grow_cost": .022, "shock": s, "cents": c / 100}, 0.0)
+        for p, e, xs in (("-", {}, (75, 100, 150)), ("ABCDE", {**rules("ABCE"), **GI}, (25, 50, 75))):
+            for x in xs: R[f"X4 consistent dollars, rules {p}, 7 cents, +${x}, downturns {s}"] = ({**E.BASE, **FULL, **G, **e, "shock": s, "extra_aid": float(x)}, 0.0)
     return R
 
 if __name__ == "__main__":
     if "--extra" in sys.argv:
         part, of = (int(x) for x in sys.argv[sys.argv.index("--extra") + 1].split("/")); got = {}
-        for n, (c, a) in list(extra_rows().items())[part::of]: got[n] = summary([E.job((s, c, a)) for s in (range(201, 401) if "--fresh" in sys.argv else range(1, 201))]); print(n, got[n]["trusts_failing_pct"], flush=True)
-        json.dump(got, open(f"extra{'-fresh' if '--fresh' in sys.argv else ''}-{part}.json", "w")); sys.exit()
+        for n, (c, a) in [r for r in extra_rows().items() if r[0][:2] in sys.argv][part::of]: got[n] = summary([E.job((s, c, a)) for s in (range(201, 401) if "--fresh" in sys.argv else range(1, 201))]); print(n, got[n]["trusts_failing_pct"], flush=True)
+        json.dump(got, open(f"extra{'-fresh' if '--fresh' in sys.argv else ''}-{part}{'-X4' if 'X4' in sys.argv else ''}.json", "w")); sys.exit()
     todo = rows(); fresh = "--fresh" in sys.argv; seeds = range(201, 401) if fresh else range(1, 201)
     if fresh:
         keep = json.load(open("headline_rows.json")); todo = {k: todo[k] for k in keep}

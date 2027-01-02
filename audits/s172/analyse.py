@@ -6,7 +6,8 @@ M = json.load(open("monthly.json")); F = json.load(open("monthly-fresh.json")) i
 def parts(stem):
     r = {}
     for i in range(4):
-        if os.path.exists(f"{stem}-{i}.json"): r.update(json.load(open(f"{stem}-{i}.json")))
+        for f in (f"{stem}-{i}.json", f"{stem}-{i}-X4.json"):
+            if os.path.exists(f): r.update(json.load(open(f)))
     return r
 X, XF = parts("extra"), parts("extra-fresh")
 NAMES = dict(A="repair money above 36 months goes back to the payout fund", B="six of the 18 reserve months start in the repair fund", C="surplus is shared once the reserve is two thirds full", D="reserves earn 2% above inflation", E="one repair fund for the network")
