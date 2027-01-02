@@ -1,28 +1,25 @@
-# Handoff (Jan 2, 2027): S172 reviewed the three housing papers
+# Handoff (Jan 2, 2027): S174 confirmed the better housing trust money rules
 
 ## Step status
-**S172 done.** Report: `audits/2027-01-02-housing-papers-review.md`. Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
+**S174 done.** Steps S163 to S174 live in the ledger only, not in `PLAN.md`; work from the ledger item's text.
 
 ## What shipped
-- research-update pull request 325: the review, the plan for the added tests, scripts and every row (`audits/s172/`).
-- Not touched: research-hub 60, 70 and 71, research-update 323, bettertobest.github.io 27. All are still open drafts and are the owner's to release.
-
-## Findings in three lines
-- Must fix before merge: real estate 4.9 (its support figures assume level prices), financing 5.2/5.3/9.1 (one credit counted as one dollar), and "not yet merged" wording once 60 merges.
-- With the same public money, better money rules cut late payment from 68% to about 2% of trusts (84% to 6% with downturns) at level prices. If costs outgrow incomes, 9-21% still pay late. The rows with the smaller loan are exploratory.
-- Money alone still does not separate a housing trust from a rental with savings. About $21 a month per home of lower running costs would.
+- Plan, scripts, every row, report and outside reading: research-update 327. Report: `audits/2027-01-02-improved-housing-charter.md`.
+- Real estate paper, new Section 4.10, with the abstract, conclusion, references and corrections log: research-hub 72.
+- The result: late payment falls from 69% to 1% of trusts at level prices (84% to 3% with downturns) with the same public money. When costs outgrow incomes it is 10%, or 22% with downturns, so the 10% mark is not met there. PTH still does not beat a rental with savings.
+- The suggested version keeps 9 months of costs: 6 in the operating reserve, 3 in the repair fund. The other 9 reduce the loan.
 
 ## In flight
-Nothing from this step.
+Nothing.
 
 ## Decisions waiting
-- D71: apply the review's fixes to the three papers, then merge, or wait for a read first.
+- **D72:** should the new money rules become the baseline charter (Section 2.4 and the two other housing papers)? Default: no change; Section 4.10 stays a tested proposal.
+- The other paper drafts still wait for the owner's read (ledger S164 is the guide).
 
 ## Next steps
-1. **S173** (opus, high): apply the fixes on the papers' own branches, rebuild PDFs and claims files, then follow D71.
-2. **S174** (opus, high): a confirming test of one improved charter, with the rental given the same rules. Then add it to the real estate paper.
-3. Otherwise **S25** and the Order table in `PLAN.md`. Papers in the owner's review (ledger S164 is the guide) land as each is approved.
-4. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
+1. **S25** and the Order table in `PLAN.md`. Papers in the owner's review land as each is approved.
+2. If D72 is yes: change Section 2.4 and the terms in the government and financing papers together. Both still name $75-100 a month as the remedy for late payment; that is true of the present rules only.
+3. Left from before: the OSF copy and the S112 notebooks' output (`audits/2026-12-17-rerun-checklist.md`, section 3).
 
 ## Standing rules (permanent: copy this section word for word on every rewrite)
 **Reader text carries no internal labels. Write it right the first time; don't wait for the reader-codes check to catch it.** Fixing each failure afterwards has slowed every step that touches a report.
@@ -33,6 +30,8 @@ Nothing from this step.
 - `dev/tools/reader_codes_allow.txt` is only for labels that are not ours (a formula symbol such as D0, a report's own numbering), each with a reason. Never use it to let a step code through.
 
 ## Pitfalls
+- Housing models: a "9-month reserve" can hide a thin operating reserve. Say how many months sit in the operating reserve and how many in the repair fund; agencies ask for four to six in the first.
+- A PDF's web address can carry a newer date than the document (Delaware's 2024 link holds a 2017 file). Check `pdfinfo`.
 - research-hub 70 and 71 each conflict with 60 in the three `data/claims*` files only. Keep either side and regenerate; never merge by hand.
 - `build_real_estate.py` reads `data/pay-in-model.json`, which 70 changes. The trial merge still passed `--check`.
 - The monthly housing model earns no interest and holds prices level unless told otherwise. Give tenants' accounts the same interest as the trust before comparing them.

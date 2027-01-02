@@ -46,7 +46,7 @@ for v in VAL:
     R["rule7"][v] = dict(d, C9_replaces_C12=all(x["failing"][2] < 0 and x["gone"][1] <= 0 for x in d.values()))
 R["after_loan"] = json.load(open("after_loan.json")); R["rows"] = {n: {k: v for k, v in r.items() if k != "net"} for n, r in M.items()}
 json.dump(R, open("results.json", "w"), indent=1)
-pc = lambda e: f"{e[0]:.0f}% ({e[1]:.0f}-{e[2]:.0f})"
+pc = lambda e: f"{e[0]:.1f}% ({e[1]:.1f}-{e[2]:.1f})"
 with open("tables.md", "w") as o:
     o.write("# Every row (400 networks each, seeds 1001-1400)\n\nRow names: block | charter | prices | downturns | credit value | what changes.\n\n| Row | Trusts ever late or short | Reserve runs out | Vested leavers late or short | Cash per leaver | Residents paid and hold, per home | Trust holds, per home |\n|---|---|---|---|---|---|---|\n")
     for n, r in M.items():

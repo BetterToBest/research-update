@@ -3,9 +3,9 @@
 Plan, committed before any run: `prereg/2027-01-improved-housing-charter.md`. Scripts and results: `audits/s174/` (every row in `tables.md`). 198 rows, 400 simulated networks of three 50-home trusts each, on random draws not used before (seeds 1001-1400). Free, on the session machine.
 
 ## In short
-- **The better money rules hold up.** With the same total public money, they cut the share of trusts that ever pay a leaver late or short from 69% to 1%, and from 84% to 3% with downturns, when payments and costs stay level.
+- **The better money rules hold up.** With the same total public money, they cut the share of trusts that ever pay a leaver late or short from 69% to 1%, and from 84% to 3% with downturns, when payments and costs stay level. This assumes that reserves earn 2% a year above inflation.
 - **They are not enough on their own if costs outgrow incomes.** The share is then about 10%, and 22% with downturns, against 99% or more under the present rules. The paper's launch mark is 10%.
-- **The version to suggest keeps 9 months of costs in reserve:** 6 in the operating reserve, 3 in the repair fund. The other 9 months of the same money reduce the loan. It beat the 12-month version in every setting, and it meets the reserve floor that state housing agencies recommend.
+- **The version to suggest keeps 9 months of costs in reserve:** 6 in the operating reserve, 3 in the repair fund. The other 9 months of the same money reduce the loan. It beat the 12-month version in every setting. Its 6-month operating reserve meets the four to six months recommended to state housing agencies.
 - **The credit still does not beat a rental with savings on money.** Given the same rules and interest, neither is better in any of 48 comparisons.
 - **The result leans on interest.** If reserves only keep up with inflation, the charter still meets the mark in normal times (8%) but not with downturns (21%).
 
@@ -42,6 +42,13 @@ Same home, grant ($80,658) and money raised for reserves ($23,575 a home) as the
 3. Building safety: the reserve runs out less often than under the present rules (13% against 46% in the hardest setting). Interest is the reason. Against the present rules with interest, the smaller reserve runs out more often when costs outgrow incomes: 6% against 2%, and 13% against 8% with downturns.
 4. 15 cents without aid misses the mark in every setting.
 5. Sharing one repair fund across the three trusts changed nothing measurable.
+
+**What leavers get, 7 cents** (share of vested leavers paid late or short, then average cash per leaver)
+| Rules | Level prices | Level, downturns | Costs outgrow incomes | Costs outgrow incomes, downturns |
+|---|---|---|---|---|
+| Present rules | 49%, $3,898 | 64%, $2,621 | 82%, $853 | 86%, $542 |
+| New rules, 12 months kept | 0.7%, $6,355 | 2.8%, $5,852 | 2.6%, $7,943 | 7.0%, $6,988 |
+| New rules, 9 months kept | 0.3%, $6,377 | 1.3%, $5,915 | 1.9%, $8,034 | 5.6%, $7,148 |
 
 **What interest is worth** (12-month version, 7 cents)
 | Interest above inflation | Level prices | Level, downturns | Costs outgrow incomes | Costs outgrow incomes, downturns |
@@ -97,6 +104,7 @@ So payments could grow half a point a year slower than incomes, and the mark wou
 | Running costs | 1% more | 3% less | 3% less |
 | Chance an empty home is filled each month (50%) | below about 38% | not reached, even at 100% | not reached |
 
+- **Where a tested level settles it.** The crossing points above are read between tested levels. The nearest level whose whole interval is past 10% is, at level prices: 13% leaving, 50% more missed payments, 10% more repairs, 2% more running costs, 25% chance of filling. When costs outgrow incomes it is: 3% leaving, 75% fewer missed payments, 20% less repairs, 5% less running costs, and none for filling.
 - **The passes are fragile.** Running costs only 1% above budget, or repairs 5% above, would undo the result with level prices and downturns.
 - **Repairs and running costs matter most.** A trust whose residents kept large repairs 8% lower than in the rental would pass the money test. Halving departures or missed payments would do about the same. Filling homes faster would not be enough.
 
@@ -107,4 +115,6 @@ How residents behave is assumed throughout, and so are repairs, arrears and down
 - The model gives output identical to the original with its switches off (185 of 185 runs). One switch was added: a rental's own surplus fund now tops up its reserve.
 - Five rows were rerun on 20 networks each and matched the stored file exactly.
 - The present rules on new draws match the published figures (69% and 84% here, 66-68% and 83-84% there).
+- Percentages ending in exactly one half are rounded up here. `tables.md` gives one decimal.
+- An outside reading by another maker's language model checked this report against the plan and every row (`audits/s174/outside-reading.md`). It found no wrong figure beyond the rounding of halves, and no choice that favored the trust over the rental. It asked for the leavers' table, the settled levels and the interest condition in the first bullet, which were then added. It is a reading, not an economist's review. Two other models did not answer.
 - One addition to the plan: the payment table also covers the 9-month version, because that became the suggested one.
