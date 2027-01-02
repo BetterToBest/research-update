@@ -55,3 +55,18 @@ Every cell is published, including results against the proposal: calculation fil
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+**Amendment 1 (Jan 2, 2027, after the stage 1 tables were run and before any response case was applied).** The stage 1 results had been seen: for example, a full pass-through price rise of 2.02% at 1% of revenue, 3.79% at 5% of value added and 5.76% at 21% of profit, and the rates that raise T1 (1.12%, 3.61%, 8.14%) and T2 (2.13%, 6.83%, 15.42%) with no response. To keep those results from steering the cases, each case is set by one rule: low and high are the lowest and highest estimates found, and the middle is their midpoint.
+
+| Response | Low | Middle | High | Source |
+|---|---|---|---|---|
+| Share of a revenue or value-added tax passed to prices | 30% | 65% | 100% | Benedek, de Mooij and Wingender (2015): reduced rates and standard rate. No economy-wide U.S. estimate for a revenue tax was found, so the same range is used |
+| Share of a profit tax passed to prices | 0% | 26% | 52% | Zero is the usual official assumption (as reported by Cato, 2020); "approximately half" in Baker, Sun and Yannelis (2020), 41% in the 2024 version, 31% in an early one |
+| Profit-tax base lost per point of rate | 0% | 2.15% | 4.3% | Coles and others (2022): a 10% rise in the tax rate lowers taxable income 9.1%, read at a 21% rate. Beer, de Mooij and Liu (2018) find 1%, Heckemeyer and Overesch (2017) 0.8%, both for multinationals |
+| Revenue-tax base lost per point of rate | 0% | 0.46% | 0.92% | Hansen, Miller and Weber (2021): output rose 23% when a 25% tax ended, one industry in one state |
+| Value-added tax not collected | 0% | 3.5% | 7% | European Commission, compliance gap for 2022 |
+| Share of a profit tax borne by workers (reported, not a rule) | 0% | 25% | 50% | Knaisch and Poschel (2024); Fuest, Peichl and Siegloch (2018) |
+
+Losses are compounded: base x exp(-loss x points). For the profit tax, ordinary corporations respond to the change from today's 21%, and no credit is taken for a gain when the rate is lower. Corporations whose owners are taxed instead (S corporations, funds and real estate trusts) respond to the whole rate.
+
+Clarifications, no change of rule: (a) passing rates are solved exactly, not only at the listed rates; (b) the BEA tables are those dated September 2024, and they put rented and owner-occupied housing in one industry, so both are untaxed; (c) IRS net income includes income from foreign subsidiaries, so C2 is also shown without it; (d) the low, middle and high cases apply together, and the verdict uses the middle; (e) goods bought by parts of retail trade are estimated from the sector's share, because Table 12 stops at sectors. Most sources were read as abstracts.
