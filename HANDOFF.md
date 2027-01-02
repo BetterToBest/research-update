@@ -5,7 +5,7 @@
 
 ## What shipped
 - Real estate, government integration and independent financing papers, PDFs, calculator and corrections log: research-hub 73.
-- Record of what changed and why: research-update UPPR, `audits/2027-01-02-baseline-money-rules.md`.
+- Record of what changed and why: research-update 328, `audits/2027-01-02-baseline-money-rules.md`.
 - Same public money. The surplus now covers about 17 cents per credit (14 with full repairs), so 15 cents needs no refinancing in the yearly ledger. Small trusts still need about $56 a month a home to pay 15 cents reliably.
 - Worse than before: a deep downturn empties the smaller operating reserve, and a rental with savings now pays leavers about 8% more than PTH at the same public cost.
 
