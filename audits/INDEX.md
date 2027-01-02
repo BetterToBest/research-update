@@ -448,12 +448,12 @@ The follow-up the owner approved on Dec 28 (ledger S163): held Foundation prices
 
 Sections (line): Sentences the results support 5 · Sentences the results do not support 12 · Stated beside every use 17
 
-## 2027-01-02-housing-papers-review.md (135 lines)
+## 2027-01-02-housing-papers-review.md (145 lines)
 Review of the three housing trust papers, and what would make the trust work better (Jan 2, 2027)
 
 Papers reviewed, as they stand on their pull request branches: **real estate transformation** (research-hub 60, test plans in research-update 323), **government integration** (research-hub 70, index files in bettertobest
 
-Sections (line): In short 5 · Is each pull request ready? 12 · Findings 23 · Real estate transformation 25 · Government integration 38 · Independent financing 49 · What would make the trust work better 63 · Factors nobody has measured 105 · Suggested next steps 119 · Checks run 125 · Limits 133
+Sections (line): In short 5 · Is each pull request ready? 12 · Findings 23 · Real estate transformation 25 · Government integration 38 · Independent financing 49 · What would make the trust work better 63 · Factors nobody has measured 105 · Suggested next steps 119 · Checks run 125 · Limits 133 · What was applied (Jan 2, 2027) 136
 
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
