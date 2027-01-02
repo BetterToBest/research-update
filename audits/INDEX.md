@@ -455,6 +455,13 @@ Papers reviewed, as they stand on their pull request branches: **real estate tra
 
 Sections (line): In short 5 · Is each pull request ready? 12 · Findings 23 · Real estate transformation 25 · Government integration 38 · Independent financing 49 · What would make the trust work better 63 · Factors nobody has measured 105 · Suggested next steps 119 · Checks run 125 · Limits 133
 
+## 2027-01-02-improved-housing-charter.md (111 lines)
+A confirming test of better money rules for the housing trust (Jan 2, 2027)
+
+Plan, committed before any run: `prereg/2027-01-improved-housing-charter.md`.
+
+Sections (line): In short 5 · The charter tested 14 · Trusts that ever pay a leaver late or short in 3 19 · Against a rental with savings, under the same ru 54 · Payments after the loan is repaid 66 · Payments that grow slower than incomes 77 · How far each unmeasured factor must move 89 · What was not tested 103 · Checks 106
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
@@ -510,7 +517,7 @@ Sections (line): Items 7 · What changes now 30
 - `s103/` (folder, 19 files)
 - `s111/` (folder, 7 files)
 - `s172/` (folder, 29 files)
-- `s174/` (folder, 3 files)
+- `s174/` (folder, 10 files)
 - `s46-followup/` (folder, 3 files)
 - `s87-part2-reading/` (folder, 4 files)
 - `s87-reading/` (folder, 4 files)

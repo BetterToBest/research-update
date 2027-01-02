@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Monthly rows of prereg/2027-01-improved-housing-charter.md. HUB=<research-hub at f52b2d2> python3 run.py  -> rows.json (seeds 1001-1400)."""
-import json, pathlib, sys
+"""Monthly rows of prereg/2027-01-improved-housing-charter.md. HUB=<research-hub at f52b2d2> python3 run.py  -> rows.json.gz (seeds 1001-1400)."""
+import gzip, json, pathlib, sys
 from multiprocessing import Pool
 HERE = pathlib.Path(__file__).resolve().parent; sys.path.insert(0, str(HERE.parent / "s172"))
 import trust_engine as E
@@ -49,4 +49,4 @@ if __name__ == "__main__":
     with Pool(4) as pool:
         for i, (n, (c, a)) in enumerate(todo.items()):
             got[n] = summary(pool.map(E.job, [(s, c, a) for s in range(1001, 1401)], chunksize=10)); print(i + 1, len(todo), n, flush=True)
-    json.dump(got, open(HERE / "rows.json", "w"))
+    json.dump(got, gzip.open(HERE / "rows.json.gz", "wt"))
