@@ -1,5 +1,24 @@
 # Company tax options: results of stages 1 and 2 (Jan 2, 2027)
 
+**Updated the same day with four more years (plan amendments 2 and 3). The 2022-only ranges below did not hold in other years.**
+
+## Five years, 2018 to 2022
+Every cell: research-hub `tools/build_company_tax_years.py`, `data/company-tax-years.json`. Rates that pass in the middle case for the amount the present tax raised that year:
+
+| Base | 2018 | 2019 | 2020 | 2021 | 2022 | All years |
+|---|---|---|---|---|---|---|
+| Revenue (also fails on repeated tax) | 0.8-0.9% | 0.8-1.0% | 1.0% | none | 1.1-1.5% | none |
+| Value added | 2.6-2.9% | none | none | none | 3.7-4.1% | none |
+| Profit, all corporations | 6.5-14.6% | 7.7-14.4% | 8.2-9.2% | 8.1-15.1% | 8.6-27.0% | **8.6-9.2%** |
+| Profit, ordinary corporations | 8.9-9.5% | none | none | none | 11.7-17.1% | none |
+| Taxable income, ordinary corporations | 12.5-18.4% | none | none | none | none | none |
+
+- Profit of all corporations is the only base with a rate that passes in all five years; 9.0-9.2% also passes in the low and high cases. Nothing raises the larger amount ($850 billion, scaled) in every year.
+- The ordinary-corporation bases fail only the rule that an industry may lose at most half its net profit. They fail it in small industries whose losses cancel most of the profit. The present tax fails the same rule in all five years.
+- A first run read figures withheld by the IRS as zero. It was discarded before use (amendment 3); withheld industries are now left unscored.
+
+# The first results, 2022 only
+
 Plan: `prereg/2027-01-company-tax.md` (committed before the run; amendment 1 before the response cases were applied). Calculation, data and every cell: research-hub `tools/build_company_tax.py`, `data/company-tax.json`. In the paper: `corporate-transformation.html`, Sections 5.3 and 5.4.
 
 ## Answer
