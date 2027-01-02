@@ -36,3 +36,5 @@ Every row goes to `data/portability-sim.json` in research-hub and is summarized 
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+**Amendment 1, Jan 2, 2027, after the full run.** The preregistered rows are finished and unchanged. Payment failed the small-trust mark in every row (P4 from 43% to 82%, against a mark of 10%), and moves failed the 90% settlement mark in every row. Added to help the design, and labelled exploratory because it was chosen after seeing those results: the 7-cent, 3-trust row again with (a) outside aid of $25, $50, $75, $100 and $150 a month per home and (b) a payout fund of $1,000, $2,000 and $4,000 per home raised at the start; and a count of how much income each row loses to empty homes and missed payments, to check that the monthly model is not simply harsher than the 5% in the yearly ledger. The decision rules are unchanged.
