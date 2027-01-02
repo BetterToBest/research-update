@@ -311,6 +311,13 @@ Recent corrections made Public Trust Housing (PTH) look weaker: a credit funds 7
 
 Sections (line): Why 5 · Questions 13 · Design 21 · Outcomes 43 · Analysis 46 · Decision rules 49 · Reporting 57 · Amendments 60
 
+## 2027-01-improved-housing-charter.md (59 lines)
+Preregistration: a confirming test of one improved housing trust charter
+
+The plan `2027-01-housing-improvement-levers.md` found money rules that cut late payment sharply with no added public money.
+
+Sections (line): Why 5 · The charter 10 · Design 28 · Outcomes 38 · Analysis 41 · Decision rules 44 · Reporting 54 · Amendments 57
+
 ## RUNNING.md (56 lines)
 Running a study: Actions first, Runpod only for what does not fit
 
