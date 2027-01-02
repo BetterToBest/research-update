@@ -59,3 +59,9 @@ Every row goes to `audits/s172/results.json`. All household behaviour is assumed
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+**Amendment 1, Jan 2, 2027, after the rows above were read and before the rows below were run. Exploratory: these rows were chosen with the first results in hand, so they suggest and do not confirm.**
+1. *Interest in tenants' accounts.* In the runs above a trust's funds earn interest (rule D) and the rentals' tenant accounts do not. That makes PTH look better than a rental for a reason that has nothing to do with pooling. Both rentals are rerun with accounts earning the same rate, rules A, B, D and E, in level and consistent dollars, with and without downturns. The decision rule for "better at equal risk" is read on these rows.
+2. *Idle reserve money used to borrow less.* The reserve sweep left the share of late trusts unchanged from 18 months down to 6, so a large reserve protects the building and not the leavers. New rows hold 12 or 9 months of reserve and put the other 6 or 9 months of the same money into a smaller loan (rules A, D, E and A, B, D, E). Four more rows take $40 a month off the payment in the nine-month case; credits are left as they were, which overstates what the trust owes by about 3%.
+3. *Costs that rise no faster than incomes.* The package in consistent dollars with costs rising 2.2% instead of 3.0%, at 7 and 15 cents.
+Same seeds (1-200). Switches added to `audits/s172/trust_engine.py`: `acct_interest`, `paydown_months`; the identity check is repeated.

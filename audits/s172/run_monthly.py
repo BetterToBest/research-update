@@ -55,7 +55,24 @@ def summary(rs):
                 late_delay_months=(lambda l: [round(float(np.percentile(l, p))) for p in (50, 95)] if l else None)([x for r in rs for x in r["late"]]),
                 net=dict(fail=[r["trusts_missed"] / r["trusts"] for r in rs], gone=[r["reserve_gone"] / r["trusts"] for r in rs], resident=[round(r["s_paid"] + r["s_hold"], 2) for r in rs], trust=[round(r["s_trust"], 2) for r in rs]))
 
+def extra_rows():
+    """Amendment 1, exploratory."""
+    R = {}
+    for s in ("none", "shared"):
+        for w, g, i in (("level", {}, .02), ("consistent", G, GI["interest"])):
+            k = {**rules("ABE"), **g, "interest": i, "shock": s}; d = f", {w} dollars, downturns {s}"
+            for n, x in (("rental 1", dict(savings=SUR / UNIT)), ("rental 2", dict(savings_last=True))): R[f"X1 {n}, accounts earn interest{d}"] = ({**E.BASE, **FULL, **k, "cents": 0.0, "acct_interest": True, **x}, 0.0)
+            for keep in (12, 9):
+                for p in ("ADE", "ABDE"): R[f"X2 {keep} months kept, {18 - keep} used to borrow less, rules {p}{d}"] = ({**E.BASE, **FULL, **k, "repair_months": 6 if "B" in p else 0, "reserve_months": keep, "paydown_months": 18 - keep}, 0.0)
+            R[f"X2 9 months kept, 9 used to borrow less, rules ADE, payment $40 lower{d}"] = ({**E.BASE, **FULL, **k, "repair_months": 0, "reserve_months": 9, "paydown_months": 9, "extra_aid": -40.0}, 0.0)
+        for c in (7, 15): R[f"X3 costs rise with incomes, rules ABCDE, {c} cents, consistent dollars, downturns {s}"] = ({**E.BASE, **FULL, **rules("ABCE"), **GI, "grow_pay": .022, "grow_cost": .022, "shock": s, "cents": c / 100}, 0.0)
+    return R
+
 if __name__ == "__main__":
+    if "--extra" in sys.argv:
+        part, of = (int(x) for x in sys.argv[sys.argv.index("--extra") + 1].split("/")); got = {}
+        for n, (c, a) in list(extra_rows().items())[part::of]: got[n] = summary([E.job((s, c, a)) for s in range(1, 201)]); print(n, got[n]["trusts_failing_pct"], flush=True)
+        json.dump(got, open(f"extra-{part}.json", "w")); sys.exit()
     todo = rows(); fresh = "--fresh" in sys.argv; seeds = range(201, 401) if fresh else range(1, 201)
     if fresh:
         keep = json.load(open("headline_rows.json")); todo = {k: todo[k] for k in keep}

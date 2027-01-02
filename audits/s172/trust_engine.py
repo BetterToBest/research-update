@@ -12,7 +12,7 @@ import portability_sim as P
 from portability_sim import REPAIRS, LOAN, DEBT, RESERVE, YEARS, MONTHS, NET
 
 NEW = dict(repair_cap=0, repair_months=0, reserve_months=18, share_refill=False, interest=0.0, pool=False, savings_last=False,
-           grow_pay=0.0, grow_cost=0.0, repair_scale=1.0, run_scale=1.0, sick_scale=1.0, exits=.10)
+           grow_pay=0.0, grow_cost=0.0, repair_scale=1.0, run_scale=1.0, sick_scale=1.0, exits=.10, acct_interest=False, paydown_months=0)
 BASE = {**P.BASE, **NEW}
 GROWS = lambda c: c["grow_cost"] or c["repair_scale"] != 1
 
@@ -41,8 +41,9 @@ def network(seed, c, aid):
     held = np.zeros(T); acct = np.zeros((T, H)); drew = np.full((T, H), -99); dormant = []; cashed = 0.0; first_bad = {}
     factor = np.array([1 + c["cost_sd"] * np.random.default_rng([seed, t, 2]).standard_normal() for t in range(T)])
     leave = 1 - (1 - c["exits"]) ** (1 / 12); recover = 1 / c["sick_months"]
-    run0 = B.RUN * factor * H * c["run_scale"]; repair0 = REPAIRS * H; debt = DEBT * H
+    run0 = B.RUN * factor * H * c["run_scale"]; repair0 = REPAIRS * H; debt = DEBT * H; loan = LOAN
     month_cost = (B.RUN + REPAIRS) * H; raised = (month_cost + debt) * c["reserve_months"]; moved = (month_cost + debt) * c["repair_months"]
+    if c["paydown_months"]: less = (month_cost + debt) * c["paydown_months"] / H; loan = LOAN - less; debt = (DEBT - B.pmt(less)) * H
     opening = raised - moved if c["repair_months"] else raised if c["reserve_months"] != 18 else RESERVE * H
     reserve = np.full(T, opening); fund = np.full(T, c["start_fund"] * H); repair = np.full(T, float(moved)); start_money = opening + moved
     worth = lambda y: np.maximum(0, ((B.PAY * (1 - B.VAC) + plan_aid) * gp[y] - B.RUN * factor * c["run_scale"] * gc[y] - REPAIRS * gc[y]) * 12 / .072) * H
@@ -78,6 +79,7 @@ def network(seed, c, aid):
         surplus = rent + got - run - repair_in - debt; cash_in += rent + got
         if earn:
             got_interest = earn * (np.maximum(0, reserve) + fund + repair); surplus = surplus + got_interest; cash_in += got_interest
+        if c["acct_interest"]: cash_in += acct.sum(1) * earn; cash_out += acct.sum(1) * earn; acct += acct * earn   # the bank pays it into the accounts
         if c["savings"]:
             put = paying * (PAY * B.CREDIT * keep * c["savings"]); acct += put; surplus = surplus - put.sum(1); cash_out += put.sum(1)
         cost = np.full(T, repair_in) if flat["repairs"] else np.where(u[:, :, 0] < 1 / (36 * c["lump"]), -np.log(1 - u[:, :, 1]) * (REP * gc[y] if GROWS(c) else REPAIRS) * 36 * c["lump"], 0).sum(1)
@@ -143,7 +145,7 @@ def network(seed, c, aid):
         if m % 12 == 0 and m:
             for t in range(T):
                 owed = sum(k.left for k in queue[t]); want = cred[t].sum() * c["cents"] + owed
-                have = restricted[t] + fund[t] + repair[t] - max(0, L.bal(LOAN, m, B.RATE)) * H + min(0, reserve[t])
+                have = restricted[t] + fund[t] + repair[t] - max(0, L.bal(loan, m, B.RATE)) * H + min(0, reserve[t])
                 f = 1.0 if have >= want or want <= 0 else max(0, have) / want
                 if f < 1:
                     for k in queue[t]: k.left *= f; k.cut = True; first_bad.setdefault(t, m)
