@@ -55,3 +55,5 @@ Every cell is published, including null and unfavourable results, in compassioni
 
 ## Amendments
 Dated, with the reason, below this line. Nothing above changes after the first run.
+
+**Amendment 1 (Jan 2, 2027, before any study run).** The runs use compassionism-simulation commit `0268eb3cb667343306d86ab9333fd2e36c57afd6` (engine and runner in one commit). With the option off, six 12-seed release panels hold the same values as before the option was added. The tables script (`dev/tools/company_tax_tables.py`) is in the same commit and was tested on made-up numbers.
