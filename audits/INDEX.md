@@ -448,6 +448,13 @@ The follow-up the owner approved on Dec 28 (ledger S163): held Foundation prices
 
 Sections (line): Sentences the results support 5 · Sentences the results do not support 12 · Stated beside every use 17
 
+## 2027-01-02-company-tax-results.md (27 lines)
+Company tax options: results of stages 1 and 2 (Jan 2, 2027)
+
+Plan: `prereg/2027-01-company-tax.md` (committed before the run; amendment 1 before the response cases were applied).
+
+Sections (line): Answer 5 · What the answer depends on 16 · Limits 22 · Next 25
+
 ## corrections-additions.md (63 lines)
 Corrections additions from the refine.ink triage (S29)
 
