@@ -1,0 +1,2026 @@
+{
+ "budget": {
+  "loan": 44342,
+  "grant": 80658,
+  "surplus_month": 45.1,
+  "surplus_cents": 4.4,
+  "reserve": 23575,
+  "interest_month_at_2pct": 39.3
+ },
+ "Q2": {
+  "incomes 0.0%, costs -0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 66.4,
+   "after_10_years_today": 85228,
+   "after_20_years_today": 170457,
+   "payment_growth_cut_pts": 2.61,
+   "payment_share_of_income_year_10_20_30": [
+    23.0,
+    17.7,
+    13.6
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 52.1,
+   "after_10_years_today": 66820,
+   "after_20_years_today": 133640,
+   "payment_growth_cut_pts": 2.09,
+   "payment_share_of_income_year_10_20_30": [
+    24.3,
+    19.7,
+    15.9
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 37.4,
+   "after_10_years_today": 47944,
+   "after_20_years_today": 95889,
+   "payment_growth_cut_pts": 1.41,
+   "payment_share_of_income_year_10_20_30": [
+    26.0,
+    22.6,
+    19.6
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 62.1,
+   "after_10_years_today": 79730,
+   "after_20_years_today": 159460,
+   "payment_growth_cut_pts": 2.44,
+   "payment_share_of_income_year_10_20_30": [
+    23.4,
+    18.3,
+    14.3
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 47.8,
+   "after_10_years_today": 61323,
+   "after_20_years_today": 122647,
+   "payment_growth_cut_pts": 1.94,
+   "payment_share_of_income_year_10_20_30": [
+    24.7,
+    20.3,
+    16.7
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 33.1,
+   "after_10_years_today": 42458,
+   "after_20_years_today": 84917,
+   "payment_growth_cut_pts": 1.23,
+   "payment_share_of_income_year_10_20_30": [
+    26.5,
+    23.4,
+    20.7
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 56.7,
+   "after_10_years_today": 72785,
+   "after_20_years_today": 145570,
+   "payment_growth_cut_pts": 2.23,
+   "payment_share_of_income_year_10_20_30": [
+    23.9,
+    19.1,
+    15.2
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 42.4,
+   "after_10_years_today": 54382,
+   "after_20_years_today": 108764,
+   "payment_growth_cut_pts": 1.74,
+   "payment_share_of_income_year_10_20_30": [
+    25.2,
+    21.1,
+    17.7
+   ]
+  },
+  "incomes 0.0%, costs -0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 27.7,
+   "after_10_years_today": 35500,
+   "after_20_years_today": 71001,
+   "payment_growth_cut_pts": 0.88,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.1,
+    23.0
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 58.0,
+   "after_10_years_today": 74407,
+   "after_20_years_today": 148814,
+   "payment_growth_cut_pts": 2.12,
+   "payment_share_of_income_year_10_20_30": [
+    24.2,
+    19.5,
+    15.8
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 42.5,
+   "after_10_years_today": 54574,
+   "after_20_years_today": 109149,
+   "payment_growth_cut_pts": 1.6,
+   "payment_share_of_income_year_10_20_30": [
+    25.5,
+    21.7,
+    18.5
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 26.7,
+   "after_10_years_today": 34216,
+   "after_20_years_today": 68432,
+   "payment_growth_cut_pts": 0.93,
+   "payment_share_of_income_year_10_20_30": [
+    27.3,
+    24.9,
+    22.7
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 53.7,
+   "after_10_years_today": 68909,
+   "after_20_years_today": 137818,
+   "payment_growth_cut_pts": 1.97,
+   "payment_share_of_income_year_10_20_30": [
+    24.6,
+    20.1,
+    16.5
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 38.2,
+   "after_10_years_today": 49076,
+   "after_20_years_today": 98152,
+   "payment_growth_cut_pts": 1.46,
+   "payment_share_of_income_year_10_20_30": [
+    25.9,
+    22.3,
+    19.3
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 22.4,
+   "after_10_years_today": 28718,
+   "after_20_years_today": 57435,
+   "payment_growth_cut_pts": 0.73,
+   "payment_share_of_income_year_10_20_30": [
+    27.9,
+    25.9,
+    24.1
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 48.3,
+   "after_10_years_today": 61964,
+   "after_20_years_today": 123928,
+   "payment_growth_cut_pts": 1.78,
+   "payment_share_of_income_year_10_20_30": [
+    25.1,
+    20.9,
+    17.5
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 32.8,
+   "after_10_years_today": 42131,
+   "after_20_years_today": 84262,
+   "payment_growth_cut_pts": 1.29,
+   "payment_share_of_income_year_10_20_30": [
+    26.4,
+    23.2,
+    20.3
+   ]
+  },
+  "incomes 0.0%, costs +0.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 17.0,
+   "after_10_years_today": 21773,
+   "after_20_years_today": 43545,
+   "payment_growth_cut_pts": 0.41,
+   "payment_share_of_income_year_10_20_30": [
+    28.8,
+    27.6,
+    26.5
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 48.7,
+   "after_10_years_today": 62553,
+   "after_20_years_today": 125107,
+   "payment_growth_cut_pts": 1.63,
+   "payment_share_of_income_year_10_20_30": [
+    25.5,
+    21.6,
+    18.3
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 32.1,
+   "after_10_years_today": 41156,
+   "after_20_years_today": 82313,
+   "payment_growth_cut_pts": 1.11,
+   "payment_share_of_income_year_10_20_30": [
+    26.8,
+    24.0,
+    21.5
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 14.9,
+   "after_10_years_today": 19183,
+   "after_20_years_today": 38366,
+   "payment_growth_cut_pts": 0.43,
+   "payment_share_of_income_year_10_20_30": [
+    28.7,
+    27.5,
+    26.4
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 44.4,
+   "after_10_years_today": 57054,
+   "after_20_years_today": 114109,
+   "payment_growth_cut_pts": 1.49,
+   "payment_share_of_income_year_10_20_30": [
+    25.8,
+    22.2,
+    19.1
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 27.8,
+   "after_10_years_today": 35654,
+   "after_20_years_today": 71308,
+   "payment_growth_cut_pts": 0.98,
+   "payment_share_of_income_year_10_20_30": [
+    27.2,
+    24.6,
+    22.3
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 10.6,
+   "after_10_years_today": 13667,
+   "after_20_years_today": 27335,
+   "payment_growth_cut_pts": 0.24,
+   "payment_share_of_income_year_10_20_30": [
+    29.3,
+    28.6,
+    27.9
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 39.0,
+   "after_10_years_today": 50108,
+   "after_20_years_today": 100216,
+   "payment_growth_cut_pts": 1.33,
+   "payment_share_of_income_year_10_20_30": [
+    26.3,
+    23.0,
+    20.1
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 22.4,
+   "after_10_years_today": 28703,
+   "after_20_years_today": 57406,
+   "payment_growth_cut_pts": 0.82,
+   "payment_share_of_income_year_10_20_30": [
+    27.6,
+    25.4,
+    23.4
+   ]
+  },
+  "incomes 0.0%, costs +0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 6.2,
+   "after_10_years_today": 7934,
+   "after_20_years_today": 15867,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 42.8,
+   "after_10_years_today": 54875,
+   "after_20_years_today": 109750,
+   "payment_growth_cut_pts": 1.33,
+   "payment_share_of_income_year_10_20_30": [
+    26.2,
+    22.9,
+    20.1
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 25.3,
+   "after_10_years_today": 32461,
+   "after_20_years_today": 64922,
+   "payment_growth_cut_pts": 0.81,
+   "payment_share_of_income_year_10_20_30": [
+    27.7,
+    25.5,
+    23.5
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 9.3,
+   "after_10_years_today": 11987,
+   "after_20_years_today": 23973,
+   "payment_growth_cut_pts": 0.13,
+   "payment_share_of_income_year_10_20_30": [
+    29.6,
+    29.2,
+    28.9
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 38.5,
+   "after_10_years_today": 49373,
+   "after_20_years_today": 98745,
+   "payment_growth_cut_pts": 1.2,
+   "payment_share_of_income_year_10_20_30": [
+    26.6,
+    23.5,
+    20.9
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 21.0,
+   "after_10_years_today": 26938,
+   "after_20_years_today": 53877,
+   "payment_growth_cut_pts": 0.69,
+   "payment_share_of_income_year_10_20_30": [
+    28.0,
+    26.1,
+    24.4
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 6.3,
+   "after_10_years_today": 8076,
+   "after_20_years_today": 16152,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 33.0,
+   "after_10_years_today": 42422,
+   "after_20_years_today": 84844,
+   "payment_growth_cut_pts": 1.05,
+   "payment_share_of_income_year_10_20_30": [
+    27.0,
+    24.3,
+    21.9
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 15.6,
+   "after_10_years_today": 20087,
+   "after_20_years_today": 40175,
+   "payment_growth_cut_pts": 0.54,
+   "payment_share_of_income_year_10_20_30": [
+    28.4,
+    26.9,
+    25.5
+   ]
+  },
+  "incomes 0.0%, costs +0.8 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 3.3,
+   "after_10_years_today": 4280,
+   "after_20_years_today": 8561,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 38.6,
+   "after_10_years_today": 49511,
+   "after_20_years_today": 99023,
+   "payment_growth_cut_pts": 1.13,
+   "payment_share_of_income_year_10_20_30": [
+    26.8,
+    23.9,
+    21.3
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 20.7,
+   "after_10_years_today": 26509,
+   "after_20_years_today": 53018,
+   "payment_growth_cut_pts": 0.61,
+   "payment_share_of_income_year_10_20_30": [
+    28.2,
+    26.6,
+    25.0
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 5.2,
+   "after_10_years_today": 6615,
+   "after_20_years_today": 13229,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 34.3,
+   "after_10_years_today": 44009,
+   "after_20_years_today": 88017,
+   "payment_growth_cut_pts": 1.01,
+   "payment_share_of_income_year_10_20_30": [
+    27.1,
+    24.5,
+    22.1
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 16.8,
+   "after_10_years_today": 21542,
+   "after_20_years_today": 43084,
+   "payment_growth_cut_pts": 0.49,
+   "payment_share_of_income_year_10_20_30": [
+    28.6,
+    27.2,
+    25.9
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 3.6,
+   "after_10_years_today": 4578,
+   "after_20_years_today": 9157,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 28.9,
+   "after_10_years_today": 37045,
+   "after_20_years_today": 74091,
+   "payment_growth_cut_pts": 0.86,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.2,
+    23.2
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 12.5,
+   "after_10_years_today": 15981,
+   "after_20_years_today": 31962,
+   "payment_growth_cut_pts": 0.35,
+   "payment_share_of_income_year_10_20_30": [
+    29.0,
+    28.0,
+    27.0
+   ]
+  },
+  "incomes 0.0%, costs +1.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 26.1,
+   "after_10_years_today": 33450,
+   "after_20_years_today": 66901,
+   "payment_growth_cut_pts": 0.63,
+   "payment_share_of_income_year_10_20_30": [
+    28.2,
+    26.4,
+    24.8
+   ]
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 9.3,
+   "after_10_years_today": 11922,
+   "after_20_years_today": 23844,
+   "payment_growth_cut_pts": 0.1,
+   "payment_share_of_income_year_10_20_30": [
+    29.7,
+    29.4,
+    29.1
+   ]
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 23.3,
+   "after_10_years_today": 29965,
+   "after_20_years_today": 59931,
+   "payment_growth_cut_pts": 0.52,
+   "payment_share_of_income_year_10_20_30": [
+    28.5,
+    27.0,
+    25.7
+   ]
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 7.3,
+   "after_10_years_today": 9319,
+   "after_20_years_today": 18637,
+   "payment_growth_cut_pts": 0.0,
+   "payment_share_of_income_year_10_20_30": [
+    30.0,
+    30.0,
+    30.0
+   ]
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 19.7,
+   "after_10_years_today": 25229,
+   "after_20_years_today": 50458,
+   "payment_growth_cut_pts": 0.39,
+   "payment_share_of_income_year_10_20_30": [
+    28.9,
+    27.8,
+    26.7
+   ]
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 0.0%, costs +1.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 84.1,
+   "after_10_years_today": 95993,
+   "after_20_years_today": 173213,
+   "payment_growth_cut_pts": 3.12,
+   "payment_share_of_income_year_10_20_30": [
+    22.0,
+    16.1,
+    11.8
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 69.4,
+   "after_10_years_today": 79242,
+   "after_20_years_today": 142988,
+   "payment_growth_cut_pts": 2.51,
+   "payment_share_of_income_year_10_20_30": [
+    23.4,
+    18.2,
+    14.2
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 54.3,
+   "after_10_years_today": 61920,
+   "after_20_years_today": 111730,
+   "payment_growth_cut_pts": 1.88,
+   "payment_share_of_income_year_10_20_30": [
+    24.9,
+    20.7,
+    17.2
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 80.6,
+   "after_10_years_today": 91954,
+   "after_20_years_today": 165925,
+   "payment_growth_cut_pts": 2.98,
+   "payment_share_of_income_year_10_20_30": [
+    22.3,
+    16.6,
+    12.4
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 65.9,
+   "after_10_years_today": 75231,
+   "after_20_years_today": 135749,
+   "payment_growth_cut_pts": 2.38,
+   "payment_share_of_income_year_10_20_30": [
+    23.7,
+    18.7,
+    14.8
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 50.6,
+   "after_10_years_today": 57733,
+   "after_20_years_today": 104175,
+   "payment_growth_cut_pts": 1.75,
+   "payment_share_of_income_year_10_20_30": [
+    25.2,
+    21.2,
+    17.8
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 76.1,
+   "after_10_years_today": 86866,
+   "after_20_years_today": 156745,
+   "payment_growth_cut_pts": 2.8,
+   "payment_share_of_income_year_10_20_30": [
+    22.7,
+    17.2,
+    13.0
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 61.5,
+   "after_10_years_today": 70190,
+   "after_20_years_today": 126653,
+   "payment_growth_cut_pts": 2.23,
+   "payment_share_of_income_year_10_20_30": [
+    24.1,
+    19.3,
+    15.5
+   ]
+  },
+  "incomes 2.2%, costs -0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 45.9,
+   "after_10_years_today": 52351,
+   "after_20_years_today": 94464,
+   "payment_growth_cut_pts": 1.51,
+   "payment_share_of_income_year_10_20_30": [
+    25.9,
+    22.3,
+    19.2
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 74.5,
+   "after_10_years_today": 85042,
+   "after_20_years_today": 153453,
+   "payment_growth_cut_pts": 2.57,
+   "payment_share_of_income_year_10_20_30": [
+    23.2,
+    18.0,
+    14.0
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 58.6,
+   "after_10_years_today": 66872,
+   "after_20_years_today": 120667,
+   "payment_growth_cut_pts": 1.97,
+   "payment_share_of_income_year_10_20_30": [
+    24.7,
+    20.3,
+    16.7
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 42.3,
+   "after_10_years_today": 48237,
+   "after_20_years_today": 87041,
+   "payment_growth_cut_pts": 1.39,
+   "payment_share_of_income_year_10_20_30": [
+    26.2,
+    22.8,
+    19.9
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 71.0,
+   "after_10_years_today": 80980,
+   "after_20_years_today": 146123,
+   "payment_growth_cut_pts": 2.45,
+   "payment_share_of_income_year_10_20_30": [
+    23.5,
+    18.5,
+    14.5
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 55.1,
+   "after_10_years_today": 62815,
+   "after_20_years_today": 113346,
+   "payment_growth_cut_pts": 1.85,
+   "payment_share_of_income_year_10_20_30": [
+    25.0,
+    20.8,
+    17.3
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 38.7,
+   "after_10_years_today": 44199,
+   "after_20_years_today": 79754,
+   "payment_growth_cut_pts": 1.23,
+   "payment_share_of_income_year_10_20_30": [
+    26.6,
+    23.6,
+    20.9
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 66.5,
+   "after_10_years_today": 75848,
+   "after_20_years_today": 136863,
+   "payment_growth_cut_pts": 2.29,
+   "payment_share_of_income_year_10_20_30": [
+    23.9,
+    19.1,
+    15.2
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 50.6,
+   "after_10_years_today": 57698,
+   "after_20_years_today": 104113,
+   "payment_growth_cut_pts": 1.71,
+   "payment_share_of_income_year_10_20_30": [
+    25.3,
+    21.4,
+    18.1
+   ]
+  },
+  "incomes 2.2%, costs +0.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 34.2,
+   "after_10_years_today": 38978,
+   "after_20_years_today": 70333,
+   "payment_growth_cut_pts": 1.0,
+   "payment_share_of_income_year_10_20_30": [
+    27.2,
+    24.6,
+    22.3
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 64.1,
+   "after_10_years_today": 73167,
+   "after_20_years_today": 132026,
+   "payment_growth_cut_pts": 2.03,
+   "payment_share_of_income_year_10_20_30": [
+    24.6,
+    20.1,
+    16.4
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 46.9,
+   "after_10_years_today": 53517,
+   "after_20_years_today": 96568,
+   "payment_growth_cut_pts": 1.43,
+   "payment_share_of_income_year_10_20_30": [
+    26.1,
+    22.6,
+    19.7
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 29.2,
+   "after_10_years_today": 33346,
+   "after_20_years_today": 60170,
+   "payment_growth_cut_pts": 0.88,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.3,
+    23.2
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 60.6,
+   "after_10_years_today": 69095,
+   "after_20_years_today": 124678,
+   "payment_growth_cut_pts": 1.91,
+   "payment_share_of_income_year_10_20_30": [
+    24.8,
+    20.6,
+    17.0
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 43.3,
+   "after_10_years_today": 49445,
+   "after_20_years_today": 89219,
+   "payment_growth_cut_pts": 1.33,
+   "payment_share_of_income_year_10_20_30": [
+    26.3,
+    23.1,
+    20.3
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 25.7,
+   "after_10_years_today": 29273,
+   "after_20_years_today": 52821,
+   "payment_growth_cut_pts": 0.68,
+   "payment_share_of_income_year_10_20_30": [
+    28.1,
+    26.3,
+    24.6
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 56.0,
+   "after_10_years_today": 63951,
+   "after_20_years_today": 115396,
+   "payment_growth_cut_pts": 1.77,
+   "payment_share_of_income_year_10_20_30": [
+    25.2,
+    21.1,
+    17.7
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 38.8,
+   "after_10_years_today": 44301,
+   "after_20_years_today": 79937,
+   "payment_growth_cut_pts": 1.2,
+   "payment_share_of_income_year_10_20_30": [
+    26.7,
+    23.7,
+    21.1
+   ]
+  },
+  "incomes 2.2%, costs +0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 21.1,
+   "after_10_years_today": 24129,
+   "after_20_years_today": 43539,
+   "payment_growth_cut_pts": 0.5,
+   "payment_share_of_income_year_10_20_30": [
+    28.6,
+    27.2,
+    25.9
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 57.4,
+   "after_10_years_today": 65530,
+   "after_20_years_today": 118245,
+   "payment_growth_cut_pts": 1.7,
+   "payment_share_of_income_year_10_20_30": [
+    25.4,
+    21.5,
+    18.1
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 39.4,
+   "after_10_years_today": 44939,
+   "after_20_years_today": 81089,
+   "payment_growth_cut_pts": 1.11,
+   "payment_share_of_income_year_10_20_30": [
+    26.9,
+    24.1,
+    21.6
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 19.5,
+   "after_10_years_today": 22294,
+   "after_20_years_today": 40228,
+   "payment_growth_cut_pts": 0.56,
+   "payment_share_of_income_year_10_20_30": [
+    28.4,
+    26.9,
+    25.5
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 53.9,
+   "after_10_years_today": 61458,
+   "after_20_years_today": 110896,
+   "payment_growth_cut_pts": 1.59,
+   "payment_share_of_income_year_10_20_30": [
+    25.6,
+    21.9,
+    18.7
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 35.8,
+   "after_10_years_today": 40866,
+   "after_20_years_today": 73740,
+   "payment_growth_cut_pts": 1.01,
+   "payment_share_of_income_year_10_20_30": [
+    27.2,
+    24.6,
+    22.3
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 16.9,
+   "after_10_years_today": 19274,
+   "after_20_years_today": 34778,
+   "payment_growth_cut_pts": 0.35,
+   "payment_share_of_income_year_10_20_30": [
+    29.0,
+    28.0,
+    27.1
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 49.4,
+   "after_10_years_today": 56314,
+   "after_20_years_today": 101614,
+   "payment_growth_cut_pts": 1.46,
+   "payment_share_of_income_year_10_20_30": [
+    26.0,
+    22.5,
+    19.5
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 31.3,
+   "after_10_years_today": 35722,
+   "after_20_years_today": 64458,
+   "payment_growth_cut_pts": 0.89,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.2,
+    23.1
+   ]
+  },
+  "incomes 2.2%, costs +0.8 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 12.8,
+   "after_10_years_today": 14572,
+   "after_20_years_today": 26294,
+   "payment_growth_cut_pts": 0.2,
+   "payment_share_of_income_year_10_20_30": [
+    29.4,
+    28.9,
+    28.3
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 52.8,
+   "after_10_years_today": 60201,
+   "after_20_years_today": 108629,
+   "payment_growth_cut_pts": 1.48,
+   "payment_share_of_income_year_10_20_30": [
+    25.9,
+    22.4,
+    19.4
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 32.8,
+   "after_10_years_today": 37471,
+   "after_20_years_today": 67613,
+   "payment_growth_cut_pts": 0.89,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.2,
+    23.1
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 11.8,
+   "after_10_years_today": 13444,
+   "after_20_years_today": 24259,
+   "payment_growth_cut_pts": 0.34,
+   "payment_share_of_income_year_10_20_30": [
+    29.0,
+    28.1,
+    27.1
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 49.2,
+   "after_10_years_today": 56128,
+   "after_20_years_today": 101280,
+   "payment_growth_cut_pts": 1.38,
+   "payment_share_of_income_year_10_20_30": [
+    26.2,
+    22.9,
+    19.9
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 30.2,
+   "after_10_years_today": 34458,
+   "after_20_years_today": 62176,
+   "payment_growth_cut_pts": 0.8,
+   "payment_share_of_income_year_10_20_30": [
+    27.7,
+    25.6,
+    23.7
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 9.2,
+   "after_10_years_today": 10469,
+   "after_20_years_today": 18891,
+   "payment_growth_cut_pts": 0.13,
+   "payment_share_of_income_year_10_20_30": [
+    29.6,
+    29.3,
+    28.9
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 44.7,
+   "after_10_years_today": 50984,
+   "after_20_years_today": 91998,
+   "payment_growth_cut_pts": 1.26,
+   "payment_share_of_income_year_10_20_30": [
+    26.5,
+    23.4,
+    20.7
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 26.0,
+   "after_10_years_today": 29722,
+   "after_20_years_today": 53631,
+   "payment_growth_cut_pts": 0.68,
+   "payment_share_of_income_year_10_20_30": [
+    28.1,
+    26.2,
+    24.5
+   ]
+  },
+  "incomes 2.2%, costs +1.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 6.8,
+   "after_10_years_today": 7799,
+   "after_20_years_today": 14074,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 36.8,
+   "after_10_years_today": 41951,
+   "after_20_years_today": 75698,
+   "payment_growth_cut_pts": 0.93,
+   "payment_share_of_income_year_10_20_30": [
+    27.4,
+    25.0,
+    22.8
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 14.9,
+   "after_10_years_today": 17049,
+   "after_20_years_today": 30763,
+   "payment_growth_cut_pts": 0.35,
+   "payment_share_of_income_year_10_20_30": [
+    29.0,
+    28.0,
+    27.0
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 34.1,
+   "after_10_years_today": 38928,
+   "after_20_years_today": 70242,
+   "payment_growth_cut_pts": 0.85,
+   "payment_share_of_income_year_10_20_30": [
+    27.6,
+    25.4,
+    23.4
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 12.6,
+   "after_10_years_today": 14413,
+   "after_20_years_today": 26008,
+   "payment_growth_cut_pts": 0.27,
+   "payment_share_of_income_year_10_20_30": [
+    29.2,
+    28.5,
+    27.7
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 30.8,
+   "after_10_years_today": 35109,
+   "after_20_years_today": 63353,
+   "payment_growth_cut_pts": 0.73,
+   "payment_share_of_income_year_10_20_30": [
+    27.9,
+    26.0,
+    24.2
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 10.0,
+   "after_10_years_today": 11366,
+   "after_20_years_today": 20510,
+   "payment_growth_cut_pts": 0.17,
+   "payment_share_of_income_year_10_20_30": [
+    29.5,
+    29.0,
+    28.6
+   ]
+  },
+  "incomes 2.2%, costs +1.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 89.8,
+   "after_10_years_today": 98365,
+   "after_20_years_today": 171558,
+   "payment_growth_cut_pts": 3.25,
+   "payment_share_of_income_year_10_20_30": [
+    21.8,
+    15.8,
+    11.4
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 75.0,
+   "after_10_years_today": 82144,
+   "after_20_years_today": 143266,
+   "payment_growth_cut_pts": 2.63,
+   "payment_share_of_income_year_10_20_30": [
+    23.2,
+    17.9,
+    13.8
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 59.6,
+   "after_10_years_today": 65211,
+   "after_20_years_today": 113735,
+   "payment_growth_cut_pts": 2.03,
+   "payment_share_of_income_year_10_20_30": [
+    24.6,
+    20.2,
+    16.5
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 86.5,
+   "after_10_years_today": 94749,
+   "after_20_years_today": 165251,
+   "payment_growth_cut_pts": 3.12,
+   "payment_share_of_income_year_10_20_30": [
+    22.1,
+    16.2,
+    11.9
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 71.8,
+   "after_10_years_today": 78582,
+   "after_20_years_today": 137055,
+   "payment_growth_cut_pts": 2.51,
+   "payment_share_of_income_year_10_20_30": [
+    23.5,
+    18.3,
+    14.3
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 56.1,
+   "after_10_years_today": 61432,
+   "after_20_years_today": 107144,
+   "payment_growth_cut_pts": 1.9,
+   "payment_share_of_income_year_10_20_30": [
+    24.9,
+    20.7,
+    17.1
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 82.4,
+   "after_10_years_today": 90204,
+   "after_20_years_today": 157324,
+   "payment_growth_cut_pts": 2.96,
+   "payment_share_of_income_year_10_20_30": [
+    22.4,
+    16.8,
+    12.5
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 67.6,
+   "after_10_years_today": 74009,
+   "after_20_years_today": 129079,
+   "payment_growth_cut_pts": 2.36,
+   "payment_share_of_income_year_10_20_30": [
+    23.8,
+    18.9,
+    15.0
+   ]
+  },
+  "incomes 3.0%, costs -0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 51.7,
+   "after_10_years_today": 56571,
+   "after_20_years_today": 98666,
+   "payment_growth_cut_pts": 1.71,
+   "payment_share_of_income_year_10_20_30": [
+    25.4,
+    21.5,
+    18.2
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 79.8,
+   "after_10_years_today": 87353,
+   "after_20_years_today": 152352,
+   "payment_growth_cut_pts": 2.69,
+   "payment_share_of_income_year_10_20_30": [
+    23.0,
+    17.7,
+    13.6
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 63.7,
+   "after_10_years_today": 69708,
+   "after_20_years_today": 121577,
+   "payment_growth_cut_pts": 2.07,
+   "payment_share_of_income_year_10_20_30": [
+    24.5,
+    20.0,
+    16.3
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 47.1,
+   "after_10_years_today": 51623,
+   "after_20_years_today": 90035,
+   "payment_growth_cut_pts": 1.5,
+   "payment_share_of_income_year_10_20_30": [
+    25.9,
+    22.4,
+    19.3
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 76.4,
+   "after_10_years_today": 83691,
+   "after_20_years_today": 145965,
+   "payment_growth_cut_pts": 2.57,
+   "payment_share_of_income_year_10_20_30": [
+    23.3,
+    18.1,
+    14.0
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 60.3,
+   "after_10_years_today": 66059,
+   "after_20_years_today": 115212,
+   "payment_growth_cut_pts": 1.97,
+   "payment_share_of_income_year_10_20_30": [
+    24.7,
+    20.4,
+    16.8
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 43.8,
+   "after_10_years_today": 47948,
+   "after_20_years_today": 83626,
+   "payment_growth_cut_pts": 1.4,
+   "payment_share_of_income_year_10_20_30": [
+    26.2,
+    22.8,
+    19.9
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 72.2,
+   "after_10_years_today": 79078,
+   "after_20_years_today": 137920,
+   "payment_growth_cut_pts": 2.43,
+   "payment_share_of_income_year_10_20_30": [
+    23.6,
+    18.6,
+    14.7
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 56.1,
+   "after_10_years_today": 61468,
+   "after_20_years_today": 107206,
+   "payment_growth_cut_pts": 1.83,
+   "payment_share_of_income_year_10_20_30": [
+    25.1,
+    21.0,
+    17.5
+   ]
+  },
+  "incomes 3.0%, costs +0.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 39.4,
+   "after_10_years_today": 43183,
+   "after_20_years_today": 75316,
+   "payment_growth_cut_pts": 1.16,
+   "payment_share_of_income_year_10_20_30": [
+    26.8,
+    23.9,
+    21.4
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 68.9,
+   "after_10_years_today": 75466,
+   "after_20_years_today": 131619,
+   "payment_growth_cut_pts": 2.13,
+   "payment_share_of_income_year_10_20_30": [
+    24.3,
+    19.7,
+    16.0
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 51.5,
+   "after_10_years_today": 56361,
+   "after_20_years_today": 98299,
+   "payment_growth_cut_pts": 1.52,
+   "payment_share_of_income_year_10_20_30": [
+    25.8,
+    22.3,
+    19.2
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 33.6,
+   "after_10_years_today": 36750,
+   "after_20_years_today": 64096,
+   "payment_growth_cut_pts": 0.95,
+   "payment_share_of_income_year_10_20_30": [
+    27.3,
+    24.9,
+    22.7
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 65.6,
+   "after_10_years_today": 71789,
+   "after_20_years_today": 125207,
+   "payment_growth_cut_pts": 2.03,
+   "payment_share_of_income_year_10_20_30": [
+    24.6,
+    20.2,
+    16.5
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 48.1,
+   "after_10_years_today": 52685,
+   "after_20_years_today": 91888,
+   "payment_growth_cut_pts": 1.43,
+   "payment_share_of_income_year_10_20_30": [
+    26.1,
+    22.7,
+    19.7
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 30.2,
+   "after_10_years_today": 33074,
+   "after_20_years_today": 57684,
+   "payment_growth_cut_pts": 0.87,
+   "payment_share_of_income_year_10_20_30": [
+    27.6,
+    25.3,
+    23.3
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 61.3,
+   "after_10_years_today": 67146,
+   "after_20_years_today": 117109,
+   "payment_growth_cut_pts": 1.89,
+   "payment_share_of_income_year_10_20_30": [
+    24.9,
+    20.7,
+    17.2
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 43.9,
+   "after_10_years_today": 48042,
+   "after_20_years_today": 83790,
+   "payment_growth_cut_pts": 1.31,
+   "payment_share_of_income_year_10_20_30": [
+    26.4,
+    23.2,
+    20.5
+   ]
+  },
+  "incomes 3.0%, costs +0.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 26.0,
+   "after_10_years_today": 28434,
+   "after_20_years_today": 49592,
+   "payment_growth_cut_pts": 0.61,
+   "payment_share_of_income_year_10_20_30": [
+    28.3,
+    26.6,
+    25.1
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 62.0,
+   "after_10_years_today": 67844,
+   "after_20_years_today": 118326,
+   "payment_growth_cut_pts": 1.8,
+   "payment_share_of_income_year_10_20_30": [
+    25.2,
+    21.1,
+    17.7
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 43.7,
+   "after_10_years_today": 47820,
+   "after_20_years_today": 83403,
+   "payment_growth_cut_pts": 1.19,
+   "payment_share_of_income_year_10_20_30": [
+    26.7,
+    23.8,
+    21.1
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 22.9,
+   "after_10_years_today": 25082,
+   "after_20_years_today": 43746,
+   "payment_growth_cut_pts": 0.63,
+   "payment_share_of_income_year_10_20_30": [
+    28.2,
+    26.6,
+    25.0
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 58.6,
+   "after_10_years_today": 64166,
+   "after_20_years_today": 111912,
+   "payment_growth_cut_pts": 1.7,
+   "payment_share_of_income_year_10_20_30": [
+    25.4,
+    21.5,
+    18.2
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 40.3,
+   "after_10_years_today": 44143,
+   "after_20_years_today": 76990,
+   "payment_growth_cut_pts": 1.1,
+   "payment_share_of_income_year_10_20_30": [
+    26.9,
+    24.2,
+    21.7
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 20.4,
+   "after_10_years_today": 22347,
+   "after_20_years_today": 38976,
+   "payment_growth_cut_pts": 0.54,
+   "payment_share_of_income_year_10_20_30": [
+    28.5,
+    27.0,
+    25.6
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 54.4,
+   "after_10_years_today": 59522,
+   "after_20_years_today": 103812,
+   "payment_growth_cut_pts": 1.57,
+   "payment_share_of_income_year_10_20_30": [
+    25.7,
+    22.0,
+    18.9
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 36.1,
+   "after_10_years_today": 39499,
+   "after_20_years_today": 68889,
+   "payment_growth_cut_pts": 0.99,
+   "payment_share_of_income_year_10_20_30": [
+    27.2,
+    24.7,
+    22.5
+   ]
+  },
+  "incomes 3.0%, costs +0.8 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 17.3,
+   "after_10_years_today": 18910,
+   "after_20_years_today": 32981,
+   "payment_growth_cut_pts": 0.28,
+   "payment_share_of_income_year_10_20_30": [
+    29.2,
+    28.4,
+    27.6
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 57.1,
+   "after_10_years_today": 62535,
+   "after_20_years_today": 109067,
+   "payment_growth_cut_pts": 1.57,
+   "payment_share_of_income_year_10_20_30": [
+    25.7,
+    22.1,
+    18.9
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 36.4,
+   "after_10_years_today": 39899,
+   "after_20_years_today": 69588,
+   "payment_growth_cut_pts": 0.97,
+   "payment_share_of_income_year_10_20_30": [
+    27.3,
+    24.8,
+    22.6
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 5.0%, repairs $263": {
+   "highest_cents": 14.9,
+   "after_10_years_today": 16292,
+   "after_20_years_today": 28415,
+   "payment_growth_cut_pts": 0.41,
+   "payment_share_of_income_year_10_20_30": [
+    28.8,
+    27.7,
+    26.6
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 53.8,
+   "after_10_years_today": 58858,
+   "after_20_years_today": 102653,
+   "payment_growth_cut_pts": 1.48,
+   "payment_share_of_income_year_10_20_30": [
+    26.0,
+    22.5,
+    19.4
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 33.9,
+   "after_10_years_today": 37168,
+   "after_20_years_today": 64825,
+   "payment_growth_cut_pts": 0.89,
+   "payment_share_of_income_year_10_20_30": [
+    27.5,
+    25.2,
+    23.1
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 6.0%, repairs $263": {
+   "highest_cents": 12.4,
+   "after_10_years_today": 13558,
+   "after_20_years_today": 23646,
+   "payment_growth_cut_pts": 0.31,
+   "payment_share_of_income_year_10_20_30": [
+    29.1,
+    28.2,
+    27.4
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 49.5,
+   "after_10_years_today": 54213,
+   "after_20_years_today": 94552,
+   "payment_growth_cut_pts": 1.36,
+   "payment_share_of_income_year_10_20_30": [
+    26.3,
+    23.0,
+    20.1
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 30.6,
+   "after_10_years_today": 33538,
+   "after_20_years_today": 58494,
+   "payment_growth_cut_pts": 0.78,
+   "payment_share_of_income_year_10_20_30": [
+    27.8,
+    25.8,
+    23.9
+   ]
+  },
+  "incomes 3.0%, costs +1.0 pts, loan 7.2%, repairs $263": {
+   "highest_cents": 9.2,
+   "after_10_years_today": 10103,
+   "after_20_years_today": 17620,
+   "payment_growth_cut_pts": 0.06,
+   "payment_share_of_income_year_10_20_30": [
+    29.8,
+    29.6,
+    29.4
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 5.0%, repairs $40": {
+   "highest_cents": 40.2,
+   "after_10_years_today": 44066,
+   "after_20_years_today": 76855,
+   "payment_growth_cut_pts": 1.01,
+   "payment_share_of_income_year_10_20_30": [
+    27.2,
+    24.6,
+    22.3
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 5.0%, repairs $150": {
+   "highest_cents": 17.4,
+   "after_10_years_today": 19062,
+   "after_20_years_today": 33246,
+   "payment_growth_cut_pts": 0.43,
+   "payment_share_of_income_year_10_20_30": [
+    28.8,
+    27.6,
+    26.5
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 5.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 6.0%, repairs $40": {
+   "highest_cents": 37.7,
+   "after_10_years_today": 41331,
+   "after_20_years_today": 72086,
+   "payment_growth_cut_pts": 0.93,
+   "payment_share_of_income_year_10_20_30": [
+    27.4,
+    25.0,
+    22.9
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 6.0%, repairs $150": {
+   "highest_cents": 15.0,
+   "after_10_years_today": 16441,
+   "after_20_years_today": 28675,
+   "payment_growth_cut_pts": 0.35,
+   "payment_share_of_income_year_10_20_30": [
+    29.0,
+    28.0,
+    27.1
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 6.0%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 7.2%, repairs $40": {
+   "highest_cents": 34.6,
+   "after_10_years_today": 37876,
+   "after_20_years_today": 66060,
+   "payment_growth_cut_pts": 0.83,
+   "payment_share_of_income_year_10_20_30": [
+    27.7,
+    25.5,
+    23.6
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 7.2%, repairs $150": {
+   "highest_cents": 12.1,
+   "after_10_years_today": 13298,
+   "after_20_years_today": 23193,
+   "payment_growth_cut_pts": 0.25,
+   "payment_share_of_income_year_10_20_30": [
+    29.3,
+    28.6,
+    27.9
+   ]
+  },
+  "incomes 3.0%, costs +1.5 pts, loan 7.2%, repairs $263": {
+   "highest_cents": null,
+   "after_10_years_today": null,
+   "after_20_years_today": null,
+   "payment_growth_cut_pts": null,
+   "payment_share_of_income_year_10_20_30": null
+  }
+ },
+ "Q2_paper_basis_no_interest": 6.7,
+ "Q4": {
+  "base_payment": 1455,
+  "share_of_median_renter_income_pct": 30.6,
+  "change_a_month": {
+   "loan rate 6%": -39,
+   "loan rate 5%": -70,
+   "40-year loan": -21,
+   "property tax exemption (running costs 25% lower)": -207,
+   "running costs 10% lower": -83,
+   "repairs at $150": -125,
+   "empty homes and missed payments 3%": -30,
+   "reserves earn 2% real": -44,
+   "$10,000 more grant": -75
+  },
+  "all_together": 864,
+  "all_together_change": -591,
+  "sum_of_single": -655,
+  "share_all_pct": 18.2,
+  "no_tax_exemption_or_extra_grant": 1092,
+  "after_loan_repaid": {
+   "now": 1455,
+   "then": 1121
+  },
+  "after_loan_repaid_40_dollar_budget": {
+   "now": 1426,
+   "then": 873
+  }
+ },
+ "Q5": {
+  "cleveland_payment": 1031,
+  "cleveland_saving_today": {
+   "recent movers' rent $1171": {
+    "-1.0 pts": {
+     "5": 6553,
+     "10": 9498,
+     "20": 8269,
+     "30": 1772
+    },
+    "+0.0 pts": {
+     "5": 7808,
+     "10": 14544,
+     "20": 25366,
+     "30": 33419
+    },
+    "+0.8 pts": {
+     "5": 8831,
+     "10": 18774,
+     "20": 40512,
+     "30": 62948
+    },
+    "+1.0 pts": {
+     "5": 9089,
+     "10": 19859,
+     "20": 44520,
+     "30": 70994
+    },
+    "+2.0 pts": {
+     "5": 10394,
+     "10": 25456,
+     "20": 66000,
+     "30": 115761
+    }
+   },
+   "three-bedroom rent $1296": {
+    "-1.0 pts": {
+     "5": 13391,
+     "10": 21945,
+     "20": 29093,
+     "30": 28232
+    },
+    "+0.0 pts": {
+     "5": 14780,
+     "10": 27530,
+     "20": 48015,
+     "30": 63257
+    },
+    "+0.8 pts": {
+     "5": 15912,
+     "10": 32211,
+     "20": 64777,
+     "30": 95938
+    },
+    "+1.0 pts": {
+     "5": 16197,
+     "10": 33412,
+     "20": 69213,
+     "30": 104843
+    },
+    "+2.0 pts": {
+     "5": 17642,
+     "10": 39607,
+     "20": 92986,
+     "30": 154389
+    }
+   },
+   "long tenants' rent $931": {
+    "-1.0 pts": {
+     "5": -6575,
+     "10": -14401,
+     "20": -31712,
+     "30": -49032
+    },
+    "+0.0 pts": {
+     "5": -5577,
+     "10": -10389,
+     "20": -18119,
+     "30": -23871
+    },
+    "+0.8 pts": {
+     "5": -4765,
+     "10": -7026,
+     "20": -6077,
+     "30": -394
+    },
+    "+1.0 pts": {
+     "5": -4560,
+     "10": -6163,
+     "20": -2891,
+     "30": 6003
+    },
+    "+2.0 pts": {
+     "5": -3522,
+     "10": -1713,
+     "20": 14187,
+     "30": 41595
+    }
+   }
+  },
+  "national": {
+   "payment": 1426,
+   "rent": 1557
+  },
+  "national_saving_today": {
+   "-1.0 pts": {
+    "5": 5626,
+    "10": 6879,
+    "20": 966,
+    "30": -10856
+   },
+   "+0.0 pts": {
+    "5": 7295,
+    "10": 13588,
+    "20": 23699,
+    "30": 31223
+   },
+   "+0.8 pts": {
+    "5": 8654,
+    "10": 19212,
+    "20": 43838,
+    "30": 70485
+   },
+   "+1.0 pts": {
+    "5": 8998,
+    "10": 20655,
+    "20": 49166,
+    "30": 81184
+   },
+   "+2.0 pts": {
+    "5": 10733,
+    "10": 28098,
+    "20": 77727,
+    "30": 140708
+   }
+  },
+  "public_cost_per_household_year": {
+   "30 years, rents +0.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 7745,
+    "rent_help": 1848
+   },
+   "30 years, rents +0.8, running costs +0.0 pts, discount 3%": {
+    "pth_home": 7745,
+    "rent_help": 3481
+   },
+   "30 years, rents +0.8, running costs +0.8 pts, discount 3%": {
+    "pth_home": 8991,
+    "rent_help": 3481
+   },
+   "30 years, rents +2.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 7745,
+    "rent_help": 6401
+   },
+   "30 years, rents +2.0, running costs +0.8 pts, discount 3%": {
+    "pth_home": 8991,
+    "rent_help": 6401
+   },
+   "45 years, rents +0.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 6257,
+    "rent_help": 1848
+   },
+   "45 years, rents +0.8, running costs +0.0 pts, discount 3%": {
+    "pth_home": 6257,
+    "rent_help": 4201
+   },
+   "45 years, rents +0.8, running costs +0.8 pts, discount 3%": {
+    "pth_home": 8076,
+    "rent_help": 4201
+   },
+   "45 years, rents +2.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 6257,
+    "rent_help": 8792
+   },
+   "45 years, rents +2.0, running costs +0.8 pts, discount 3%": {
+    "pth_home": 8076,
+    "rent_help": 8792
+   },
+   "60 years, rents +0.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 5581,
+    "rent_help": 1848
+   },
+   "60 years, rents +0.8, running costs +0.0 pts, discount 3%": {
+    "pth_home": 5581,
+    "rent_help": 4827
+   },
+   "60 years, rents +0.8, running costs +0.8 pts, discount 3%": {
+    "pth_home": 7899,
+    "rent_help": 4827
+   },
+   "60 years, rents +2.0, running costs +0.0 pts, discount 3%": {
+    "pth_home": 5581,
+    "rent_help": 11139
+   },
+   "60 years, rents +2.0, running costs +0.8 pts, discount 3%": {
+    "pth_home": 7899,
+    "rent_help": 11139
+   },
+   "30 years, rents +0.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 6850,
+    "rent_help": 1848
+   },
+   "30 years, rents +0.8, running costs +0.0 pts, discount 2%": {
+    "pth_home": 6850,
+    "rent_help": 3579
+   },
+   "30 years, rents +0.8, running costs +0.8 pts, discount 2%": {
+    "pth_home": 8175,
+    "rent_help": 3579
+   },
+   "30 years, rents +2.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 6850,
+    "rent_help": 6690
+   },
+   "30 years, rents +2.0, running costs +0.8 pts, discount 2%": {
+    "pth_home": 8175,
+    "rent_help": 6690
+   },
+   "45 years, rents +0.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 5282,
+    "rent_help": 1848
+   },
+   "45 years, rents +0.8, running costs +0.0 pts, discount 2%": {
+    "pth_home": 5282,
+    "rent_help": 4426
+   },
+   "45 years, rents +0.8, running costs +0.8 pts, discount 2%": {
+    "pth_home": 7280,
+    "rent_help": 4426
+   },
+   "45 years, rents +2.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 5282,
+    "rent_help": 9515
+   },
+   "45 years, rents +2.0, running costs +0.8 pts, discount 2%": {
+    "pth_home": 7280,
+    "rent_help": 9515
+   },
+   "60 years, rents +0.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 4531,
+    "rent_help": 1848
+   },
+   "60 years, rents +0.8, running costs +0.0 pts, discount 2%": {
+    "pth_home": 4531,
+    "rent_help": 5230
+   },
+   "60 years, rents +0.8, running costs +0.8 pts, discount 2%": {
+    "pth_home": 7169,
+    "rent_help": 5230
+   },
+   "60 years, rents +2.0, running costs +0.0 pts, discount 2%": {
+    "pth_home": 4531,
+    "rent_help": 12548
+   },
+   "60 years, rents +2.0, running costs +0.8 pts, discount 2%": {
+    "pth_home": 7169,
+    "rent_help": 12548
+   }
+  }
+ },
+ "Q6_cash_lead_pct_by_monthly_saving": {
+  "0": 3.5,
+  "5": 8.0,
+  "10": 12.8,
+  "15": 18.2,
+  "20": 24.1,
+  "25": 30.6,
+  "30": 37.8,
+  "40": 55.0
+ },
+ "Q6_saving_needed_for_25pct": 20.7,
+ "Q6_as_share_of_running_costs_pct": 2.8
+}
